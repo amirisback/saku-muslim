@@ -1,0 +1,5194 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: menu-illustrations.spec.ts >> TASK-006: All-Menu Supportive Illustrations & Calm Animations E2E >> AC-06: Zero horizontal overflow (390/768/1280/1440), >=44px touch targets on 390px, zero console/page errors, and mobile visual proofs
+- Location: e2e\menu-illustrations.spec.ts:475:3
+
+# Error details
+
+```
+Error: Horizontal overflow on /quran/2 @ mobile-390 (421 > 390)
+
+expect(received).toBeLessThanOrEqual(expected)
+
+Expected: <= 390
+Received:    421
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - banner [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - link "Saku Muslim Islamic Companion" [ref=f2e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f2e10]:
+            - generic [ref=f2e11]: Saku Muslim
+            - generic [ref=f2e12]: Islamic Companion
+        - button "Buka Menu" [ref=f2e14] [cursor=pointer]
+    - main [ref=f2e17]:
+      - generic [ref=f2e19]:
+        - generic [ref=f2e20]:
+          - link "←" [ref=f2e21] [cursor=pointer]:
+            - /url: /quran
+          - generic [ref=f2e23]:
+            - link "Surah Sebelumnya" [ref=f2e24] [cursor=pointer]:
+              - /url: /quran/1
+              - text: ‹
+            - button "Al-Baqarah ▾" [ref=f2e25] [cursor=pointer]:
+              - generic [ref=f2e26]: Al-Baqarah
+              - generic [ref=f2e27]: ▾
+            - button "Pilih Ayat ▾" [ref=f2e28] [cursor=pointer]:
+              - generic [ref=f2e29]: Pilih Ayat
+              - generic [ref=f2e30]: ▾
+            - link "Surah Selanjutnya" [ref=f2e31] [cursor=pointer]:
+              - /url: /quran/3
+              - text: ›
+          - generic [ref=f2e33]:
+            - button "A" [ref=f2e34] [cursor=pointer]
+            - button "A+" [ref=f2e35] [cursor=pointer]
+            - button "A++" [ref=f2e36] [cursor=pointer]
+        - generic [ref=f2e38]:
+          - generic [ref=f2e39]:
+            - generic [ref=f2e40]: Surah Madaniyah
+            - generic [ref=f2e41]: •
+            - generic [ref=f2e42]: Juz 1 - 3
+            - generic [ref=f2e43]: •
+            - generic [ref=f2e44]: 286 Ayat
+          - generic [ref=f2e45]: البقرة
+          - heading "Surah Al-Baqarah" [level=1] [ref=f2e46]
+          - paragraph [ref=f2e47]: Sapi
+          - button "Putar Murottal Full Surah (Syeikh Mishary Rashid Alafasy)" [ref=f2e48] [cursor=pointer]
+        - generic [ref=f2e52]:
+          - generic [ref=f2e53]: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
+          - generic [ref=f2e54]: "\"Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang\""
+        - generic [ref=f2e55]:
+          - generic [ref=f2e56]:
+            - generic [ref=f2e57]:
+              - generic [ref=f2e58]:
+                - generic [ref=f2e59]: "1"
+                - generic [ref=f2e60]: "QS. Al-Baqarah: 1"
+              - generic [ref=f2e61]:
+                - button "Putar audio ayat 1" [ref=f2e62] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e65] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e68] [cursor=pointer]:
+                  - generic [ref=f2e69]: 📖
+                  - generic [ref=f2e70]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e71] [cursor=pointer]
+            - generic [ref=f2e74]:
+              - text: الۤمّۤ ۚ
+              - generic [ref=f2e75]: ۝١
+            - paragraph [ref=f2e76]: Alif lām mīm.
+            - paragraph [ref=f2e77]: Alif Lām Mīm.
+          - generic [ref=f2e78]:
+            - generic [ref=f2e79]:
+              - generic [ref=f2e80]:
+                - generic [ref=f2e81]: "2"
+                - generic [ref=f2e82]: "QS. Al-Baqarah: 2"
+              - generic [ref=f2e83]:
+                - button "Putar audio ayat 2" [ref=f2e84] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e87] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e90] [cursor=pointer]:
+                  - generic [ref=f2e91]: 📖
+                  - generic [ref=f2e92]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e93] [cursor=pointer]
+            - generic [ref=f2e96]:
+              - text: ذٰلِكَ الْكِتٰبُ لَا رَيْبَ ۛ فِيْهِ ۛ هُدًى لِّلْمُتَّقِيْنَۙ
+              - generic [ref=f2e97]: ۝٢
+            - paragraph [ref=f2e98]: Żālikal-kitābu lā raiba fīh(i), hudal lil-muttaqīn(a).
+            - paragraph [ref=f2e99]: Kitab (Al-Qur’an) ini tidak ada keraguan di dalamnya; (ia merupakan) petunjuk bagi orang-orang yang bertakwa,
+          - generic [ref=f2e100]:
+            - generic [ref=f2e101]:
+              - generic [ref=f2e102]:
+                - generic [ref=f2e103]: "3"
+                - generic [ref=f2e104]: "QS. Al-Baqarah: 3"
+              - generic [ref=f2e105]:
+                - button "Putar audio ayat 3" [ref=f2e106] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e109] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e112] [cursor=pointer]:
+                  - generic [ref=f2e113]: 📖
+                  - generic [ref=f2e114]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e115] [cursor=pointer]
+            - generic [ref=f2e118]:
+              - text: الَّذِيْنَ يُؤْمِنُوْنَ بِالْغَيْبِ وَيُقِيْمُوْنَ الصَّلٰوةَ وَمِمَّا رَزَقْنٰهُمْ يُنْفِقُوْنَ ۙ
+              - generic [ref=f2e119]: ۝٣
+            - paragraph [ref=f2e120]: Al-lażīna yu'minūna bil-gaibi wa yuqīmūnaṣ-ṣalāta wa mimmā razaqnāhum yunfiqūn(a).
+            - paragraph [ref=f2e121]: (yaitu) orang-orang yang beriman pada yang gaib, menegakkan salat, dan menginfakkan sebagian rezeki yang Kami anugerahkan kepada mereka,
+          - generic [ref=f2e122]:
+            - generic [ref=f2e123]:
+              - generic [ref=f2e124]:
+                - generic [ref=f2e125]: "4"
+                - generic [ref=f2e126]: "QS. Al-Baqarah: 4"
+              - generic [ref=f2e127]:
+                - button "Putar audio ayat 4" [ref=f2e128] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e131] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e134] [cursor=pointer]:
+                  - generic [ref=f2e135]: 📖
+                  - generic [ref=f2e136]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e137] [cursor=pointer]
+            - generic [ref=f2e140]:
+              - text: وَالَّذِيْنَ يُؤْمِنُوْنَ بِمَآ اُنْزِلَ اِلَيْكَ وَمَآ اُنْزِلَ مِنْ قَبْلِكَ ۚ وَبِالْاٰخِرَةِ هُمْ يُوْقِنُوْنَۗ
+              - generic [ref=f2e141]: ۝٤
+            - paragraph [ref=f2e142]: Wal-lażīna yu'minūna bimā unzila ilaika wa mā unzila min qablik(a), wabil-ākhirati hum yūqinūn(a).
+            - paragraph [ref=f2e143]: dan mereka yang beriman pada (Al-Qur’an) yang diturunkan kepadamu (Nabi Muhammad) dan (kitab-kitab suci) yang telah diturunkan sebelum engkau dan mereka yakin akan adanya akhirat.
+          - generic [ref=f2e144]:
+            - generic [ref=f2e145]:
+              - generic [ref=f2e146]:
+                - generic [ref=f2e147]: "5"
+                - generic [ref=f2e148]: "QS. Al-Baqarah: 5"
+              - generic [ref=f2e149]:
+                - button "Putar audio ayat 5" [ref=f2e150] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e153] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e156] [cursor=pointer]:
+                  - generic [ref=f2e157]: 📖
+                  - generic [ref=f2e158]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e159] [cursor=pointer]
+            - generic [ref=f2e162]:
+              - text: اُولٰۤىِٕكَ عَلٰى هُدًى مِّنْ رَّبِّهِمْ ۙ وَاُولٰۤىِٕكَ هُمُ الْمُفْلِحُوْنَ
+              - generic [ref=f2e163]: ۝٥
+            - paragraph [ref=f2e164]: Ulā'ika ‘alā hudam mir rabbihim wa ulā'ika humul-mufliḥūn(a).
+            - paragraph [ref=f2e165]: Merekalah yang mendapat petunjuk dari Tuhannya dan mereka itulah orang-orang yang beruntung.
+          - generic [ref=f2e166]:
+            - generic [ref=f2e167]:
+              - generic [ref=f2e168]:
+                - generic [ref=f2e169]: "6"
+                - generic [ref=f2e170]: "QS. Al-Baqarah: 6"
+              - generic [ref=f2e171]:
+                - button "Putar audio ayat 6" [ref=f2e172] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e175] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e178] [cursor=pointer]:
+                  - generic [ref=f2e179]: 📖
+                  - generic [ref=f2e180]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e181] [cursor=pointer]
+            - generic [ref=f2e184]:
+              - text: اِنَّ الَّذِيْنَ كَفَرُوْا سَوَاۤءٌ عَلَيْهِمْ ءَاَنْذَرْتَهُمْ اَمْ لَمْ تُنْذِرْهُمْ لَا يُؤْمِنُوْنَ
+              - generic [ref=f2e185]: ۝٦
+            - paragraph [ref=f2e186]: Innal-lażīna kafarū sawā'un ‘alaihim a'anżartahum am lam tunżirhum lā yu'minūn(a).
+            - paragraph [ref=f2e187]: Sesungguhnya orang-orang yang kufur itu sama saja bagi mereka, apakah engkau (Nabi Muhammad) beri peringatan atau tidak engkau beri peringatan, mereka tidak akan beriman.
+          - generic [ref=f2e188]:
+            - generic [ref=f2e189]:
+              - generic [ref=f2e190]:
+                - generic [ref=f2e191]: "7"
+                - generic [ref=f2e192]: "QS. Al-Baqarah: 7"
+              - generic [ref=f2e193]:
+                - button "Putar audio ayat 7" [ref=f2e194] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e197] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e200] [cursor=pointer]:
+                  - generic [ref=f2e201]: 📖
+                  - generic [ref=f2e202]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e203] [cursor=pointer]
+            - generic [ref=f2e206]:
+              - text: خَتَمَ اللّٰهُ عَلٰى قُلُوْبِهِمْ وَعَلٰى سَمْعِهِمْ ۗ وَعَلٰٓى اَبْصَارِهِمْ غِشَاوَةٌ وَّلَهُمْ عَذَابٌ عَظِيْمٌ ࣖ
+              - generic [ref=f2e207]: ۝٧
+            - paragraph [ref=f2e208]: Khatamallāhu ‘alā qulūbihim wa ‘alā sam‘ihim wa ‘alā abṣārihim gisyāwatuw wa lahum ‘ażābun ‘aẓīm(un).
+            - paragraph [ref=f2e209]: Allah telah mengunci hati dan pendengaran mereka. Pada penglihatan mereka ada penutup, dan bagi mereka azab yang sangat berat.
+          - generic [ref=f2e210]:
+            - generic [ref=f2e211]:
+              - generic [ref=f2e212]:
+                - generic [ref=f2e213]: "8"
+                - generic [ref=f2e214]: "QS. Al-Baqarah: 8"
+              - generic [ref=f2e215]:
+                - button "Putar audio ayat 8" [ref=f2e216] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e219] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e222] [cursor=pointer]:
+                  - generic [ref=f2e223]: 📖
+                  - generic [ref=f2e224]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e225] [cursor=pointer]
+            - generic [ref=f2e228]:
+              - text: وَمِنَ النَّاسِ مَنْ يَّقُوْلُ اٰمَنَّا بِاللّٰهِ وَبِالْيَوْمِ الْاٰخِرِ وَمَا هُمْ بِمُؤْمِنِيْنَۘ
+              - generic [ref=f2e229]: ۝٨
+            - paragraph [ref=f2e230]: Wa minan-nāsi may yaqūlu āmannā billāhi wa bil-yaumil-ākhiri wa mā hum bimu'minīn(a).
+            - paragraph [ref=f2e231]: Di antara manusia ada yang berkata, “Kami beriman kepada Allah dan hari Akhir,” padahal sesungguhnya mereka itu bukanlah orang-orang mukmin.
+          - generic [ref=f2e232]:
+            - generic [ref=f2e233]:
+              - generic [ref=f2e234]:
+                - generic [ref=f2e235]: "9"
+                - generic [ref=f2e236]: "QS. Al-Baqarah: 9"
+              - generic [ref=f2e237]:
+                - button "Putar audio ayat 9" [ref=f2e238] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e241] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e244] [cursor=pointer]:
+                  - generic [ref=f2e245]: 📖
+                  - generic [ref=f2e246]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e247] [cursor=pointer]
+            - generic [ref=f2e250]:
+              - text: يُخٰدِعُوْنَ اللّٰهَ وَالَّذِيْنَ اٰمَنُوْا ۚ وَمَا يَخْدَعُوْنَ اِلَّآ اَنْفُسَهُمْ وَمَا يَشْعُرُوْنَۗ
+              - generic [ref=f2e251]: ۝٩
+            - paragraph [ref=f2e252]: Yukhādi‘ūnallāha wal-lażīna āmanū wa mā yakhda‘ūna illā anfusahum wa mā yasy‘urūn(a).
+            - paragraph [ref=f2e253]: Mereka menipu Allah dan orang-orang yang beriman, padahal mereka hanyalah menipu diri sendiri tanpa mereka sadari.
+          - generic [ref=f2e254]:
+            - generic [ref=f2e255]:
+              - generic [ref=f2e256]:
+                - generic [ref=f2e257]: "10"
+                - generic [ref=f2e258]: "QS. Al-Baqarah: 10"
+              - generic [ref=f2e259]:
+                - button "Putar audio ayat 10" [ref=f2e260] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e263] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e266] [cursor=pointer]:
+                  - generic [ref=f2e267]: 📖
+                  - generic [ref=f2e268]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e269] [cursor=pointer]
+            - generic [ref=f2e272]:
+              - text: فِيْ قُلُوْبِهِمْ مَّرَضٌۙ فَزَادَهُمُ اللّٰهُ مَرَضًاۚ وَلَهُمْ عَذَابٌ اَلِيْمٌ ۢ ەۙ بِمَا كَانُوْا يَكْذِبُوْنَ
+              - generic [ref=f2e273]: ۝١٠
+            - paragraph [ref=f2e274]: Fī qulūbihim maraḍun fa zādahumullāhu maraḍā(n), wa lahum ‘ażābun alīmum bimā kānū yakżibūn(a).
+            - paragraph [ref=f2e275]: Dalam hati mereka ada penyakit, lalu Allah menambah penyakitnya dan mereka mendapat azab yang sangat pedih karena mereka selalu berdusta.
+          - generic [ref=f2e276]:
+            - generic [ref=f2e277]:
+              - generic [ref=f2e278]:
+                - generic [ref=f2e279]: "11"
+                - generic [ref=f2e280]: "QS. Al-Baqarah: 11"
+              - generic [ref=f2e281]:
+                - button "Putar audio ayat 11" [ref=f2e282] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e285] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e288] [cursor=pointer]:
+                  - generic [ref=f2e289]: 📖
+                  - generic [ref=f2e290]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e291] [cursor=pointer]
+            - generic [ref=f2e294]:
+              - text: وَاِذَا قِيْلَ لَهُمْ لَا تُفْسِدُوْا فِى الْاَرْضِۙ قَالُوْٓا اِنَّمَا نَحْنُ مُصْلِحُوْنَ
+              - generic [ref=f2e295]: ۝١١
+            - paragraph [ref=f2e296]: Wa iżā qīla lahum lā tufsidū fil-arḍ(i), qālū innamā naḥnu muṣliḥūn(a).
+            - paragraph [ref=f2e297]: Apabila dikatakan kepada mereka, “Janganlah berbuat kerusakan di bumi,” mereka menjawab, “Sesungguhnya kami hanyalah orang-orang yang melakukan perbaikan.”
+          - generic [ref=f2e298]:
+            - generic [ref=f2e299]:
+              - generic [ref=f2e300]:
+                - generic [ref=f2e301]: "12"
+                - generic [ref=f2e302]: "QS. Al-Baqarah: 12"
+              - generic [ref=f2e303]:
+                - button "Putar audio ayat 12" [ref=f2e304] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e307] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e310] [cursor=pointer]:
+                  - generic [ref=f2e311]: 📖
+                  - generic [ref=f2e312]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e313] [cursor=pointer]
+            - generic [ref=f2e316]:
+              - text: اَلَآ اِنَّهُمْ هُمُ الْمُفْسِدُوْنَ وَلٰكِنْ لَّا يَشْعُرُوْنَ
+              - generic [ref=f2e317]: ۝١٢
+            - paragraph [ref=f2e318]: Alā innahum humul-mufsidūna wa lākil lā yasy‘urūn(a).
+            - paragraph [ref=f2e319]: Ingatlah, sesungguhnya merekalah yang berbuat kerusakan, tetapi mereka tidak menyadari.
+          - generic [ref=f2e320]:
+            - generic [ref=f2e321]:
+              - generic [ref=f2e322]:
+                - generic [ref=f2e323]: "13"
+                - generic [ref=f2e324]: "QS. Al-Baqarah: 13"
+              - generic [ref=f2e325]:
+                - button "Putar audio ayat 13" [ref=f2e326] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e329] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e332] [cursor=pointer]:
+                  - generic [ref=f2e333]: 📖
+                  - generic [ref=f2e334]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e335] [cursor=pointer]
+            - generic [ref=f2e338]:
+              - text: وَاِذَا قِيْلَ لَهُمْ اٰمِنُوْا كَمَآ اٰمَنَ النَّاسُ قَالُوْٓا اَنُؤْمِنُ كَمَآ اٰمَنَ السُّفَهَاۤءُ ۗ اَلَآ اِنَّهُمْ هُمُ السُّفَهَاۤءُ وَلٰكِنْ لَّا يَعْلَمُوْنَ
+              - generic [ref=f2e339]: ۝١٣
+            - paragraph [ref=f2e340]: Wa iżā qīla lahum āminū kamā āmanan nāsu qālū anu'minu kamā āmanas-sufahā'(u), alā innahum humus-sufahā'u wa lākil lā ya‘lamūn(a).
+            - paragraph [ref=f2e341]: Apabila dikatakan kepada mereka, “Berimanlah kamu sebagaimana orang lain telah beriman,” mereka menjawab, “Apakah kami akan beriman seperti orang-orang yang picik akalnya itu beriman?” Ingatlah, sesungguhnya mereka itulah orang-orang yang picik akalnya, tetapi mereka tidak tahu.
+          - generic [ref=f2e342]:
+            - generic [ref=f2e343]:
+              - generic [ref=f2e344]:
+                - generic [ref=f2e345]: "14"
+                - generic [ref=f2e346]: "QS. Al-Baqarah: 14"
+              - generic [ref=f2e347]:
+                - button "Putar audio ayat 14" [ref=f2e348] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e351] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e354] [cursor=pointer]:
+                  - generic [ref=f2e355]: 📖
+                  - generic [ref=f2e356]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e357] [cursor=pointer]
+            - generic [ref=f2e360]:
+              - text: وَاِذَا لَقُوا الَّذِيْنَ اٰمَنُوْا قَالُوْٓا اٰمَنَّا ۚ وَاِذَا خَلَوْا اِلٰى شَيٰطِيْنِهِمْ ۙ قَالُوْٓا اِنَّا مَعَكُمْ ۙاِنَّمَا نَحْنُ مُسْتَهْزِءُوْنَ
+              - generic [ref=f2e361]: ۝١٤
+            - paragraph [ref=f2e362]: Wa iżā laqul-lażīna āmanū qālū āmannā, wa iżā khalau ilā syayāṭīnihim qālū innā ma‘akum, innamā naḥnu mustahzi'ūn(a).
+            - paragraph [ref=f2e363]: Apabila mereka berjumpa dengan orang yang beriman, mereka berkata, “Kami telah beriman.” Akan tetapi apabila mereka menyendiri dengan setan-setan (para pemimpin) mereka, mereka berkata, “Sesungguhnya kami bersama kamu, kami hanya pengolok-olok.”
+          - generic [ref=f2e364]:
+            - generic [ref=f2e365]:
+              - generic [ref=f2e366]:
+                - generic [ref=f2e367]: "15"
+                - generic [ref=f2e368]: "QS. Al-Baqarah: 15"
+              - generic [ref=f2e369]:
+                - button "Putar audio ayat 15" [ref=f2e370] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e373] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e376] [cursor=pointer]:
+                  - generic [ref=f2e377]: 📖
+                  - generic [ref=f2e378]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e379] [cursor=pointer]
+            - generic [ref=f2e382]:
+              - text: اَللّٰهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِيْ طُغْيَانِهِمْ يَعْمَهُوْنَ
+              - generic [ref=f2e383]: ۝١٥
+            - paragraph [ref=f2e384]: Allāhu yastahzi'u bihim wa yamudduhum fī ṭugyānihim ya‘mahūn(a).
+            - paragraph [ref=f2e385]: Allah akan memperolok-olokkan dan membiarkan mereka terombang-ambing dalam kesesatan.
+          - generic [ref=f2e386]:
+            - generic [ref=f2e387]:
+              - generic [ref=f2e388]:
+                - generic [ref=f2e389]: "16"
+                - generic [ref=f2e390]: "QS. Al-Baqarah: 16"
+              - generic [ref=f2e391]:
+                - button "Putar audio ayat 16" [ref=f2e392] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e395] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e398] [cursor=pointer]:
+                  - generic [ref=f2e399]: 📖
+                  - generic [ref=f2e400]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e401] [cursor=pointer]
+            - generic [ref=f2e404]:
+              - text: اُولٰۤىِٕكَ الَّذِيْنَ اشْتَرَوُا الضَّلٰلَةَ بِالْهُدٰىۖ فَمَا رَبِحَتْ تِّجَارَتُهُمْ وَمَا كَانُوْا مُهْتَدِيْنَ
+              - generic [ref=f2e405]: ۝١٦
+            - paragraph [ref=f2e406]: Ulā'ikal-lażīnasytarawuḍ-ḍalālata bil-hudā, famā rabiḥat tijāratuhum wa mā kānū muhtadīn(a).
+            - paragraph [ref=f2e407]: Mereka itulah orang-orang yang membeli kesesatan dengan petunjuk. Maka, tidaklah beruntung perniagaannya dan mereka bukanlah orang-orang yang mendapatkan petunjuk.
+          - generic [ref=f2e408]:
+            - generic [ref=f2e409]:
+              - generic [ref=f2e410]:
+                - generic [ref=f2e411]: "17"
+                - generic [ref=f2e412]: "QS. Al-Baqarah: 17"
+              - generic [ref=f2e413]:
+                - button "Putar audio ayat 17" [ref=f2e414] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e417] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e420] [cursor=pointer]:
+                  - generic [ref=f2e421]: 📖
+                  - generic [ref=f2e422]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e423] [cursor=pointer]
+            - generic [ref=f2e426]:
+              - text: مَثَلُهُمْ كَمَثَلِ الَّذِى اسْتَوْقَدَ نَارًا ۚ فَلَمَّآ اَضَاۤءَتْ مَا حَوْلَهٗ ذَهَبَ اللّٰهُ بِنُوْرِهِمْ وَتَرَكَهُمْ فِيْ ظُلُمٰتٍ لَّا يُبْصِرُوْنَ
+              - generic [ref=f2e427]: ۝١٧
+            - paragraph [ref=f2e428]: Maṡaluhum kamaṡalil-lażistauqada nārā(n), falammā aḍā'at mā ḥaulahūū żahaballāhu binūrihim wa tarakahum fī ẓulumātil lā yubṣirūn(a).
+            - paragraph [ref=f2e429]: Perumpamaan mereka seperti orang yang menyalakan api. Setelah (api itu) menerangi sekelilingnya, Allah melenyapkan cahaya (yang menyinari) mereka dan membiarkan mereka dalam kegelapan, tidak dapat melihat.
+          - generic [ref=f2e430]:
+            - generic [ref=f2e431]:
+              - generic [ref=f2e432]:
+                - generic [ref=f2e433]: "18"
+                - generic [ref=f2e434]: "QS. Al-Baqarah: 18"
+              - generic [ref=f2e435]:
+                - button "Putar audio ayat 18" [ref=f2e436] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e439] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e442] [cursor=pointer]:
+                  - generic [ref=f2e443]: 📖
+                  - generic [ref=f2e444]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e445] [cursor=pointer]
+            - generic [ref=f2e448]:
+              - text: صُمٌّ ۢ بُكْمٌ عُمْيٌ فَهُمْ لَا يَرْجِعُوْنَۙ
+              - generic [ref=f2e449]: ۝١٨
+            - paragraph [ref=f2e450]: Ṣummum bukmun ‘umyun fahum lā yarji‘ūn(a).
+            - paragraph [ref=f2e451]: (Mereka) tuli, bisu, lagi buta, sehingga mereka tidak dapat kembali.
+          - generic [ref=f2e452]:
+            - generic [ref=f2e453]:
+              - generic [ref=f2e454]:
+                - generic [ref=f2e455]: "19"
+                - generic [ref=f2e456]: "QS. Al-Baqarah: 19"
+              - generic [ref=f2e457]:
+                - button "Putar audio ayat 19" [ref=f2e458] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e461] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e464] [cursor=pointer]:
+                  - generic [ref=f2e465]: 📖
+                  - generic [ref=f2e466]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e467] [cursor=pointer]
+            - generic [ref=f2e470]:
+              - text: اَوْ كَصَيِّبٍ مِّنَ السَّمَاۤءِ فِيْهِ ظُلُمٰتٌ وَّرَعْدٌ وَّبَرْقٌۚ يَجْعَلُوْنَ اَصَابِعَهُمْ فِيْٓ اٰذَانِهِمْ مِّنَ الصَّوَاعِقِ حَذَرَ الْمَوْتِۗ وَاللّٰهُ مُحِيْطٌۢ بِالْكٰفِرِيْنَ
+              - generic [ref=f2e471]: ۝١٩
+            - paragraph [ref=f2e472]: Au kaṣayyibim minas-samā'i fīhi ẓulumātuw wa ra‘duw wa barq(un), yaj‘alūna aṣābi‘ahum fī āżānihim minaṣ-ṣawā‘iqi ḥażaral-maut(i), wallāhu muḥīṭum bil- kāfirīn(a).
+            - paragraph [ref=f2e473]: Atau, seperti (orang yang ditimpa) hujan lebat dari langit yang disertai berbagai kegelapan, petir, dan kilat. Mereka menyumbat telinga dengan jari-jarinya (untuk menghindari) suara petir itu karena takut mati. Allah meliputi orang-orang yang kafir.
+          - generic [ref=f2e474]:
+            - generic [ref=f2e475]:
+              - generic [ref=f2e476]:
+                - generic [ref=f2e477]: "20"
+                - generic [ref=f2e478]: "QS. Al-Baqarah: 20"
+              - generic [ref=f2e479]:
+                - button "Putar audio ayat 20" [ref=f2e480] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e483] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e486] [cursor=pointer]:
+                  - generic [ref=f2e487]: 📖
+                  - generic [ref=f2e488]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e489] [cursor=pointer]
+            - generic [ref=f2e492]:
+              - text: يَكَادُ الْبَرْقُ يَخْطَفُ اَبْصَارَهُمْ ۗ كُلَّمَآ اَضَاۤءَ لَهُمْ مَّشَوْا فِيْهِ ۙ وَاِذَآ اَظْلَمَ عَلَيْهِمْ قَامُوْا ۗوَلَوْ شَاۤءَ اللّٰهُ لَذَهَبَ بِسَمْعِهِمْ وَاَبْصَارِهِمْ ۗ اِنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ ࣖ
+              - generic [ref=f2e493]: ۝٢٠
+            - paragraph [ref=f2e494]: Yakādul-barqu yakhṭafu abṣārahum, kullamā aḍā'a lahum masyau fīh(i), wa iżā aẓlama ‘alaihim qāmū, wa lau syā'allāhu lażahaba bisam‘ihim wa abṣārihim, innallāha ‘alā kulli syai'in qadīr(un).
+            - paragraph [ref=f2e495]: Hampir saja kilat itu menyambar penglihatan mereka. Setiap kali (kilat itu) menyinari, mereka berjalan di bawah (sinar) itu. Apabila gelap menerpa mereka, mereka berdiri (tidak bergerak). Sekiranya Allah menghendaki, niscaya Dia menghilangkan pendengaran dan penglihatan mereka. Sesungguhnya Allah Maha Kuasa atas segala sesuatu.
+          - generic [ref=f2e496]:
+            - generic [ref=f2e497]:
+              - generic [ref=f2e498]:
+                - generic [ref=f2e499]: "21"
+                - generic [ref=f2e500]: "QS. Al-Baqarah: 21"
+              - generic [ref=f2e501]:
+                - button "Putar audio ayat 21" [ref=f2e502] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e505] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e508] [cursor=pointer]:
+                  - generic [ref=f2e509]: 📖
+                  - generic [ref=f2e510]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e511] [cursor=pointer]
+            - generic [ref=f2e514]:
+              - text: يٰٓاَيُّهَا النَّاسُ اعْبُدُوْا رَبَّكُمُ الَّذِيْ خَلَقَكُمْ وَالَّذِيْنَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُوْنَۙ
+              - generic [ref=f2e515]: ۝٢١
+            - paragraph [ref=f2e516]: Yā ayyuhan-nāsu‘budū rabbakumul-lażī khalaqakum wal-lażīna min qablikum la‘allakum tattaqūn(a).
+            - paragraph [ref=f2e517]: Wahai manusia, sembahlah Tuhanmu yang telah menciptakan kamu dan orang-orang yang sebelum kamu agar kamu bertakwa.
+          - generic [ref=f2e518]:
+            - generic [ref=f2e519]:
+              - generic [ref=f2e520]:
+                - generic [ref=f2e521]: "22"
+                - generic [ref=f2e522]: "QS. Al-Baqarah: 22"
+              - generic [ref=f2e523]:
+                - button "Putar audio ayat 22" [ref=f2e524] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e527] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e530] [cursor=pointer]:
+                  - generic [ref=f2e531]: 📖
+                  - generic [ref=f2e532]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e533] [cursor=pointer]
+            - generic [ref=f2e536]:
+              - text: الَّذِيْ جَعَلَ لَكُمُ الْاَرْضَ فِرَاشًا وَّالسَّمَاۤءَ بِنَاۤءً ۖوَّاَنْزَلَ مِنَ السَّمَاۤءِ مَاۤءً فَاَخْرَجَ بِهٖ مِنَ الثَّمَرٰتِ رِزْقًا لَّكُمْ ۚ فَلَا تَجْعَلُوْا لِلّٰهِ اَنْدَادًا وَّاَنْتُمْ تَعْلَمُوْنَ
+              - generic [ref=f2e537]: ۝٢٢
+            - paragraph [ref=f2e538]: Allażī ja‘ala lakumul-arḍa firāsyaw was-samā'a binā'ā(n), wa anzala minas-samā'i mā'an fa akhraja bihī minaṡ-ṡamarāti rizqal lakum, falā taj‘alū lillāhi andādaw wa antum ta‘lamūn(a).
+            - paragraph [ref=f2e539]: (Dialah) yang menjadikan bagimu bumi (sebagai) hamparan dan langit sebagai atap, dan Dialah yang menurunkan air (hujan) dari langit, lalu Dia menghasilkan dengan (hujan) itu buah-buahan sebagai rezeki untuk kamu. Oleh karena itu, janganlah kamu mengadakan tandingan-tandingan bagi Allah, padahal kamu mengetahui.
+          - generic [ref=f2e540]:
+            - generic [ref=f2e541]:
+              - generic [ref=f2e542]:
+                - generic [ref=f2e543]: "23"
+                - generic [ref=f2e544]: "QS. Al-Baqarah: 23"
+              - generic [ref=f2e545]:
+                - button "Putar audio ayat 23" [ref=f2e546] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e549] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e552] [cursor=pointer]:
+                  - generic [ref=f2e553]: 📖
+                  - generic [ref=f2e554]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e555] [cursor=pointer]
+            - generic [ref=f2e558]:
+              - text: وَاِنْ كُنْتُمْ فِيْ رَيْبٍ مِّمَّا نَزَّلْنَا عَلٰى عَبْدِنَا فَأْتُوْا بِسُوْرَةٍ مِّنْ مِّثْلِهٖ ۖ وَادْعُوْا شُهَدَاۤءَكُمْ مِّنْ دُوْنِ اللّٰهِ اِنْ كُنْتُمْ صٰدِقِيْنَ
+              - generic [ref=f2e559]: ۝٢٣
+            - paragraph [ref=f2e560]: Wa in kuntum fī raibim mimmā nazzalnā ‘alā ‘abdinā fa'tū bisūratim mim miṡlih(ī), wad‘ū syuhadā'akum min dūnillāhi in kuntum ṣādiqīn(a).
+            - paragraph [ref=f2e561]: Jika kamu (tetap) dalam keraguan tentang apa (Al-Qur’an) yang Kami turunkan kepada hamba Kami (Nabi Muhammad), buatlah satu surah yang semisal dengannya dan ajaklah penolong-penolongmu selain Allah, jika kamu orang-orang yang benar.
+          - generic [ref=f2e562]:
+            - generic [ref=f2e563]:
+              - generic [ref=f2e564]:
+                - generic [ref=f2e565]: "24"
+                - generic [ref=f2e566]: "QS. Al-Baqarah: 24"
+              - generic [ref=f2e567]:
+                - button "Putar audio ayat 24" [ref=f2e568] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e571] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e574] [cursor=pointer]:
+                  - generic [ref=f2e575]: 📖
+                  - generic [ref=f2e576]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e577] [cursor=pointer]
+            - generic [ref=f2e580]:
+              - text: فَاِنْ لَّمْ تَفْعَلُوْا وَلَنْ تَفْعَلُوْا فَاتَّقُوا النَّارَ الَّتِيْ وَقُوْدُهَا النَّاسُ وَالْحِجَارَةُ ۖ اُعِدَّتْ لِلْكٰفِرِيْنَ
+              - generic [ref=f2e581]: ۝٢٤
+            - paragraph [ref=f2e582]: Fa'illam taf‘alū wa lan taf‘alū fattaqun-nāral-latī waqūduhan-nāsu wal-ḥijārah(tu), u‘iddat lil-kāfirīn(a).
+            - paragraph [ref=f2e583]: Jika kamu tidak (mampu) membuat(-nya) dan (pasti) kamu tidak akan (mampu) membuat(-nya), takutlah pada api neraka yang bahan bakarnya adalah manusia dan batu yang disediakan bagi orang-orang kafir.
+          - generic [ref=f2e584]:
+            - generic [ref=f2e585]:
+              - generic [ref=f2e586]:
+                - generic [ref=f2e587]: "25"
+                - generic [ref=f2e588]: "QS. Al-Baqarah: 25"
+              - generic [ref=f2e589]:
+                - button "Putar audio ayat 25" [ref=f2e590] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e593] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e596] [cursor=pointer]:
+                  - generic [ref=f2e597]: 📖
+                  - generic [ref=f2e598]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e599] [cursor=pointer]
+            - generic [ref=f2e602]:
+              - text: وَبَشِّرِ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ اَنَّ لَهُمْ جَنّٰتٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ ۗ كُلَّمَا رُزِقُوْا مِنْهَا مِنْ ثَمَرَةٍ رِّزْقًا ۙ قَالُوْا هٰذَا الَّذِيْ رُزِقْنَا مِنْ قَبْلُ وَاُتُوْا بِهٖ مُتَشَابِهًا ۗوَلَهُمْ فِيْهَآ اَزْوَاجٌ مُّطَهَّرَةٌ وَّهُمْ فِيْهَا خٰلِدُوْنَ
+              - generic [ref=f2e603]: ۝٢٥
+            - paragraph [ref=f2e604]: Wa basysyiril-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti anna lahum jannātin tajrī min taḥtihal- anhār(u), kullamā ruziqū minhā min ṡamaratir rizqā(n), qālū hāżal-lażī ruziqnā min qablu wa utū bihī mutasyābihā(n), wa lahum fīhā azwājum muṭahharatuw wa hum fīhā khālidūn(a).
+            - paragraph [ref=f2e605]: Sampaikanlah kabar gembira kepada orang-orang yang beriman dan beramal saleh bahwa untuk mereka (disediakan) surga-surga yang di bawahnya mengalir sungai-sungai. Setiap kali diberi rezeki buah-buahan darinya, mereka berkata, “Inilah rezeki yang diberikan kepada kami sebelumnya.” Mereka telah diberi (buah-buahan) yang serupa dan di sana mereka (memperoleh) pasangan-pasangan yang disucikan. Mereka kekal di dalamnya.
+          - generic [ref=f2e606]:
+            - generic [ref=f2e607]:
+              - generic [ref=f2e608]:
+                - generic [ref=f2e609]: "26"
+                - generic [ref=f2e610]: "QS. Al-Baqarah: 26"
+              - generic [ref=f2e611]:
+                - button "Putar audio ayat 26" [ref=f2e612] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e615] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e618] [cursor=pointer]:
+                  - generic [ref=f2e619]: 📖
+                  - generic [ref=f2e620]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e621] [cursor=pointer]
+            - generic [ref=f2e624]:
+              - text: ۞ اِنَّ اللّٰهَ لَا يَسْتَحْيٖٓ اَنْ يَّضْرِبَ مَثَلًا مَّا بَعُوْضَةً فَمَا فَوْقَهَا ۗ فَاَمَّا الَّذِيْنَ اٰمَنُوْا فَيَعْلَمُوْنَ اَنَّهُ الْحَقُّ مِنْ رَّبِّهِمْ ۚ وَاَمَّا الَّذِيْنَ كَفَرُوْا فَيَقُوْلُوْنَ مَاذَآ اَرَادَ اللّٰهُ بِهٰذَا مَثَلًا ۘ يُضِلُّ بِهٖ كَثِيْرًا وَّيَهْدِيْ بِهٖ كَثِيْرًا ۗ وَمَا يُضِلُّ بِهٖٓ اِلَّا الْفٰسِقِيْنَۙ
+              - generic [ref=f2e625]: ۝٢٦
+            - paragraph [ref=f2e626]: Innallāha lā yastaḥyī ay yaḍriba maṡalam mā ba‘ūḍatan famā fauqahā, fa'ammal- lażīna āmanū faya‘lamūna annahul-ḥaqqu mir rabbihim, wa ammal-lażīna kafarū fayaqūlūna māżā arādallāhu bihāżā maṡalā(n), yuḍillu bihī kaṡīraw wa yahdī bihī kaṡīrā(n), wa mā yuḍillu bihī illal-fāsiqīn(a).
+            - paragraph [ref=f2e627]: Sesungguhnya Allah tidak segan membuat perumpamaan seekor nyamuk atau yang lebih kecil daripada itu. Adapun orang-orang yang beriman mengetahui bahwa itu kebenaran dari Tuhannya. Akan tetapi, orang-orang kafir berkata, “Apa maksud Allah dengan perumpamaan ini?” Dengan (perumpamaan) itu banyak orang yang disesatkan-Nya. Dengan itu pula banyak orang yang diberi-Nya petunjuk. Namun, tidak ada yang Dia sesatkan dengan (perumpamaan) itu, selain orang-orang fasik,
+          - generic [ref=f2e628]:
+            - generic [ref=f2e629]:
+              - generic [ref=f2e630]:
+                - generic [ref=f2e631]: "27"
+                - generic [ref=f2e632]: "QS. Al-Baqarah: 27"
+              - generic [ref=f2e633]:
+                - button "Putar audio ayat 27" [ref=f2e634] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e637] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e640] [cursor=pointer]:
+                  - generic [ref=f2e641]: 📖
+                  - generic [ref=f2e642]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e643] [cursor=pointer]
+            - generic [ref=f2e646]:
+              - text: الَّذِيْنَ يَنْقُضُوْنَ عَهْدَ اللّٰهِ مِنْۢ بَعْدِ مِيْثَاقِهٖۖ وَيَقْطَعُوْنَ مَآ اَمَرَ اللّٰهُ بِهٖٓ اَنْ يُّوْصَلَ وَيُفْسِدُوْنَ فِى الْاَرْضِۗ اُولٰۤىِٕكَ هُمُ الْخٰسِرُوْنَ
+              - generic [ref=f2e647]: ۝٢٧
+            - paragraph [ref=f2e648]: Allażīna yanquḍūna ‘ahdallāhi mim ba‘di mīṡāqih(ī), wa yaqṭa‘ūna mā amarallāhu bihī ay yūṣala wa yufsidūna fil-arḍ(i), ulā'ika humul-khāsirūn(a).
+            - paragraph [ref=f2e649]: (yaitu) orang-orang yang melanggar perjanjian Allah setelah (perjanjian) itu diteguhkan, memutuskan apa yang diperintahkan Allah untuk disambungkan (silaturahmi), dan berbuat kerusakan di bumi. Mereka itulah orang-orang yang rugi.
+          - generic [ref=f2e650]:
+            - generic [ref=f2e651]:
+              - generic [ref=f2e652]:
+                - generic [ref=f2e653]: "28"
+                - generic [ref=f2e654]: "QS. Al-Baqarah: 28"
+              - generic [ref=f2e655]:
+                - button "Putar audio ayat 28" [ref=f2e656] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e659] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e662] [cursor=pointer]:
+                  - generic [ref=f2e663]: 📖
+                  - generic [ref=f2e664]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e665] [cursor=pointer]
+            - generic [ref=f2e668]:
+              - text: كَيْفَ تَكْفُرُوْنَ بِاللّٰهِ وَكُنْتُمْ اَمْوَاتًا فَاَحْيَاكُمْۚ ثُمَّ يُمِيْتُكُمْ ثُمَّ يُحْيِيْكُمْ ثُمَّ اِلَيْهِ تُرْجَعُوْنَ
+              - generic [ref=f2e669]: ۝٢٨
+            - paragraph [ref=f2e670]: Kaifa takfurūna billāhi wa kuntum amwātan fa'aḥyākum, ṡumma yumītukum ṡumma yuḥyīkum ṡumma ilaihi turja‘ūn(a).
+            - paragraph [ref=f2e671]: Bagaimana kamu ingkar kepada Allah, padahal kamu (tadinya) mati, lalu Dia menghidupkan kamu, kemudian Dia akan mematikan kamu, Dia akan menghidupkan kamu kembali, dan kepada-Nyalah kamu dikembalikan?
+          - generic [ref=f2e672]:
+            - generic [ref=f2e673]:
+              - generic [ref=f2e674]:
+                - generic [ref=f2e675]: "29"
+                - generic [ref=f2e676]: "QS. Al-Baqarah: 29"
+              - generic [ref=f2e677]:
+                - button "Putar audio ayat 29" [ref=f2e678] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e681] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e684] [cursor=pointer]:
+                  - generic [ref=f2e685]: 📖
+                  - generic [ref=f2e686]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e687] [cursor=pointer]
+            - generic [ref=f2e690]:
+              - text: هُوَ الَّذِيْ خَلَقَ لَكُمْ مَّا فِى الْاَرْضِ جَمِيْعًا ثُمَّ اسْتَوٰٓى اِلَى السَّمَاۤءِ فَسَوّٰىهُنَّ سَبْعَ سَمٰوٰتٍ ۗ وَهُوَ بِكُلِّ شَيْءٍ عَلِيْمٌ ࣖ
+              - generic [ref=f2e691]: ۝٢٩
+            - paragraph [ref=f2e692]: Huwal-lażī khalaqa lakum mā fil-arḍi jamī‘ā(n), ṡummastawā ilas-samā'i fasawwāhunna sab‘a samāwāt(in), wa huwa bikulli syai'in ‘alīm(un).
+            - paragraph [ref=f2e693]: Dialah (Allah) yang menciptakan segala yang ada di bumi untukmu, kemudian Dia menuju ke langit, lalu Dia menyempurnakannya menjadi tujuh langit. Dia Maha Mengetahui segala sesuatu.
+          - generic [ref=f2e694]:
+            - generic [ref=f2e695]:
+              - generic [ref=f2e696]:
+                - generic [ref=f2e697]: "30"
+                - generic [ref=f2e698]: "QS. Al-Baqarah: 30"
+              - generic [ref=f2e699]:
+                - button "Putar audio ayat 30" [ref=f2e700] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e703] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e706] [cursor=pointer]:
+                  - generic [ref=f2e707]: 📖
+                  - generic [ref=f2e708]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e709] [cursor=pointer]
+            - generic [ref=f2e712]:
+              - text: وَاِذْ قَالَ رَبُّكَ لِلْمَلٰۤىِٕكَةِ اِنِّيْ جَاعِلٌ فِى الْاَرْضِ خَلِيْفَةً ۗ قَالُوْٓا اَتَجْعَلُ فِيْهَا مَنْ يُّفْسِدُ فِيْهَا وَيَسْفِكُ الدِّمَاۤءَۚ وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ ۗ قَالَ اِنِّيْٓ اَعْلَمُ مَا لَا تَعْلَمُوْنَ
+              - generic [ref=f2e713]: ۝٣٠
+            - paragraph [ref=f2e714]: Wa iż qāla rabbuka lil-malā'ikati innī jā‘ilun fil-arḍi khalīfah(tan), qālū ataj‘alu fīhā may yufsidu fīhā wa yasfikud-dimā'(a), wa naḥnu nusabbiḥu biḥamdika wa nuqaddisu lak(a), qāla innī a‘lamu mā lā ta‘lamūn(a).
+            - paragraph [ref=f2e715]: (Ingatlah) ketika Tuhanmu berfirman kepada para malaikat, “Aku hendak menjadikan khalifah di bumi.” Mereka berkata, “Apakah Engkau hendak menjadikan orang yang merusak dan menumpahkan darah di sana, sedangkan kami bertasbih memuji-Mu dan menyucikan nama-Mu?” Dia berfirman, “Sesungguhnya Aku mengetahui apa yang tidak kamu ketahui.”
+          - generic [ref=f2e716]:
+            - generic [ref=f2e717]:
+              - generic [ref=f2e718]:
+                - generic [ref=f2e719]: "31"
+                - generic [ref=f2e720]: "QS. Al-Baqarah: 31"
+              - generic [ref=f2e721]:
+                - button "Putar audio ayat 31" [ref=f2e722] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e725] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e728] [cursor=pointer]:
+                  - generic [ref=f2e729]: 📖
+                  - generic [ref=f2e730]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e731] [cursor=pointer]
+            - generic [ref=f2e734]:
+              - text: وَعَلَّمَ اٰدَمَ الْاَسْمَاۤءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى الْمَلٰۤىِٕكَةِ فَقَالَ اَنْۢبِـُٔوْنِيْ بِاَسْمَاۤءِ هٰٓؤُلَاۤءِ اِنْ كُنْتُمْ صٰدِقِيْنَ
+              - generic [ref=f2e735]: ۝٣١
+            - paragraph [ref=f2e736]: Wa ‘allama ādamal-asmā'a kullahā ṡumma ‘araḍahum ‘alal-malā'ikati faqāla ambi'ūnī bi'asmā'i hā'ulā'i in kuntum ṣādiqīn(a).
+            - paragraph [ref=f2e737]: Dia mengajarkan kepada Adam nama-nama (benda) seluruhnya, kemudian Dia memperlihatkannya kepada para malaikat, seraya berfirman, “Sebutkan kepada-Ku nama-nama (benda) ini jika kamu benar!”
+          - generic [ref=f2e738]:
+            - generic [ref=f2e739]:
+              - generic [ref=f2e740]:
+                - generic [ref=f2e741]: "32"
+                - generic [ref=f2e742]: "QS. Al-Baqarah: 32"
+              - generic [ref=f2e743]:
+                - button "Putar audio ayat 32" [ref=f2e744] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e747] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e750] [cursor=pointer]:
+                  - generic [ref=f2e751]: 📖
+                  - generic [ref=f2e752]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e753] [cursor=pointer]
+            - generic [ref=f2e756]:
+              - text: قَالُوْا سُبْحٰنَكَ لَا عِلْمَ لَنَآ اِلَّا مَا عَلَّمْتَنَا ۗاِنَّكَ اَنْتَ الْعَلِيْمُ الْحَكِيْمُ
+              - generic [ref=f2e757]: ۝٣٢
+            - paragraph [ref=f2e758]: Qālū subḥānaka lā ‘ilma lanā illā mā ‘allamtanā, innaka antal-‘alīmul-ḥakīm(u).
+            - paragraph [ref=f2e759]: Mereka menjawab, “Maha Suci Engkau. Tidak ada pengetahuan bagi kami, selain yang telah Engkau ajarkan kepada kami. Sesungguhnya Engkaulah Yang Maha Mengetahui lagi Maha Bijaksana.”
+          - generic [ref=f2e760]:
+            - generic [ref=f2e761]:
+              - generic [ref=f2e762]:
+                - generic [ref=f2e763]: "33"
+                - generic [ref=f2e764]: "QS. Al-Baqarah: 33"
+              - generic [ref=f2e765]:
+                - button "Putar audio ayat 33" [ref=f2e766] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e769] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e772] [cursor=pointer]:
+                  - generic [ref=f2e773]: 📖
+                  - generic [ref=f2e774]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e775] [cursor=pointer]
+            - generic [ref=f2e778]:
+              - text: قَالَ يٰٓاٰدَمُ اَنْۢبِئْهُمْ بِاَسْمَاۤىِٕهِمْ ۚ فَلَمَّآ اَنْۢبَاَهُمْ بِاَسْمَاۤىِٕهِمْۙ قَالَ اَلَمْ اَقُلْ لَّكُمْ اِنِّيْٓ اَعْلَمُ غَيْبَ السَّمٰوٰتِ وَالْاَرْضِۙ وَاَعْلَمُ مَا تُبْدُوْنَ وَمَا كُنْتُمْ تَكْتُمُوْنَ
+              - generic [ref=f2e779]: ۝٣٣
+            - paragraph [ref=f2e780]: Qāla yā ādamu ambi'hum bi'asmā'ihim, falammā amba'ahum bi'asmā'ihim, qāla alam aqul lakum innī a‘lamu gaibas-samāwāti wal-arḍ(i), wa a‘lamu mā tubdūna wa mā kuntum taktumūn(a).
+            - paragraph [ref=f2e781]: Dia (Allah) berfirman, “Wahai Adam, beri tahukanlah kepada mereka nama-nama benda itu!” Setelah dia (Adam) menyebutkan nama-nama itu, Dia berfirman, “Bukankah telah Kukatakan kepadamu bahwa Aku mengetahui rahasia langit dan bumi, dan Aku mengetahui apa yang kamu nyatakan dan apa yang selalu kamu sembunyikan?”
+          - generic [ref=f2e782]:
+            - generic [ref=f2e783]:
+              - generic [ref=f2e784]:
+                - generic [ref=f2e785]: "34"
+                - generic [ref=f2e786]: "QS. Al-Baqarah: 34"
+              - generic [ref=f2e787]:
+                - button "Putar audio ayat 34" [ref=f2e788] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e791] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e794] [cursor=pointer]:
+                  - generic [ref=f2e795]: 📖
+                  - generic [ref=f2e796]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e797] [cursor=pointer]
+            - generic [ref=f2e800]:
+              - text: وَاِذْ قُلْنَا لِلْمَلٰۤىِٕكَةِ اسْجُدُوْا لِاٰدَمَ فَسَجَدُوْٓا اِلَّآ اِبْلِيْسَۗ اَبٰى وَاسْتَكْبَرَۖ وَكَانَ مِنَ الْكٰفِرِيْنَ
+              - generic [ref=f2e801]: ۝٣٤
+            - paragraph [ref=f2e802]: Wa iż qulnā lil-malā'ikatisjudū li ādama fasajadū illā iblīs(a), abā wastakbara wa kāna minal-kāfirīn(a).
+            - paragraph [ref=f2e803]: (Ingatlah) ketika Kami berfirman kepada para malaikat, “Sujudlah kamu kepada Adam!” Maka, mereka pun sujud, kecuali Iblis. Ia menolaknya dan menyombongkan diri, dan ia termasuk golongan kafir.
+          - generic [ref=f2e804]:
+            - generic [ref=f2e805]:
+              - generic [ref=f2e806]:
+                - generic [ref=f2e807]: "35"
+                - generic [ref=f2e808]: "QS. Al-Baqarah: 35"
+              - generic [ref=f2e809]:
+                - button "Putar audio ayat 35" [ref=f2e810] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e813] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e816] [cursor=pointer]:
+                  - generic [ref=f2e817]: 📖
+                  - generic [ref=f2e818]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e819] [cursor=pointer]
+            - generic [ref=f2e822]:
+              - text: وَقُلْنَا يٰٓاٰدَمُ اسْكُنْ اَنْتَ وَزَوْجُكَ الْجَنَّةَ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَاۖ وَلَا تَقْرَبَا هٰذِهِ الشَّجَرَةَ فَتَكُوْنَا مِنَ الظّٰلِمِيْنَ
+              - generic [ref=f2e823]: ۝٣٥
+            - paragraph [ref=f2e824]: Wa qulnā yā ādamuskun anta wa zaujukal-jannata wa kulā minhā ragadan ḥaiṡu syi'tumā, wa lā taqrabā hāżihisy-syajarata fa takūnā minaẓ-ẓālimīn(a).
+            - paragraph [ref=f2e825]: Kami berfirman, “Wahai Adam, tinggallah engkau dan istrimu di dalam surga, makanlah dengan nikmat (berbagai makanan) yang ada di sana sesukamu, dan janganlah kamu dekati pohon ini, sehingga kamu termasuk orang-orang zalim!”
+          - generic [ref=f2e826]:
+            - generic [ref=f2e827]:
+              - generic [ref=f2e828]:
+                - generic [ref=f2e829]: "36"
+                - generic [ref=f2e830]: "QS. Al-Baqarah: 36"
+              - generic [ref=f2e831]:
+                - button "Putar audio ayat 36" [ref=f2e832] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e835] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e838] [cursor=pointer]:
+                  - generic [ref=f2e839]: 📖
+                  - generic [ref=f2e840]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e841] [cursor=pointer]
+            - generic [ref=f2e844]:
+              - text: فَاَزَلَّهُمَا الشَّيْطٰنُ عَنْهَا فَاَخْرَجَهُمَا مِمَّا كَانَا فِيْهِ ۖ وَقُلْنَا اهْبِطُوْا بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۚ وَلَكُمْ فِى الْاَرْضِ مُسْتَقَرٌّ وَّمَتَاعٌ اِلٰى حِيْنٍ
+              - generic [ref=f2e845]: ۝٣٦
+            - paragraph [ref=f2e846]: Fa'azallahumasy-syaiṭānu ‘anhā fa akhrajahumā mimmā kānā fīh(i), wa qulnahbiṭū ba‘ḍukum liba‘ḍin ‘aduww(un), wa lakum fil-arḍi mustaqarruw wa matā‘un ilā ḥīn(in).
+            - paragraph [ref=f2e847]: Lalu, setan menggelincirkan keduanya darinya sehingga keduanya dikeluarkan dari segala kenikmatan ketika keduanya ada di sana (surga). Kami berfirman, “Turunlah kamu! Sebagian kamu menjadi musuh bagi yang lain serta bagi kamu ada tempat tinggal dan kesenangan di bumi sampai waktu yang ditentukan.”
+          - generic [ref=f2e848]:
+            - generic [ref=f2e849]:
+              - generic [ref=f2e850]:
+                - generic [ref=f2e851]: "37"
+                - generic [ref=f2e852]: "QS. Al-Baqarah: 37"
+              - generic [ref=f2e853]:
+                - button "Putar audio ayat 37" [ref=f2e854] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e857] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e860] [cursor=pointer]:
+                  - generic [ref=f2e861]: 📖
+                  - generic [ref=f2e862]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e863] [cursor=pointer]
+            - generic [ref=f2e866]:
+              - text: فَتَلَقّٰٓى اٰدَمُ مِنْ رَّبِّهٖ كَلِمٰتٍ فَتَابَ عَلَيْهِ ۗ اِنَّهٗ هُوَ التَّوَّابُ الرَّحِيْمُ
+              - generic [ref=f2e867]: ۝٣٧
+            - paragraph [ref=f2e868]: Fatalaqqā ādamu mir rabbihī kalimātin fatāba ‘alaih(i), innahū huwat-tawwābur- raḥīm(u).
+            - paragraph [ref=f2e869]: Kemudian, Adam menerima beberapa kalimat dari Tuhannya, lalu Dia pun menerima tobatnya. Sesungguhnya Dialah Yang Maha Penerima tobat lagi Maha Penyayang.
+          - generic [ref=f2e870]:
+            - generic [ref=f2e871]:
+              - generic [ref=f2e872]:
+                - generic [ref=f2e873]: "38"
+                - generic [ref=f2e874]: "QS. Al-Baqarah: 38"
+              - generic [ref=f2e875]:
+                - button "Putar audio ayat 38" [ref=f2e876] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e879] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e882] [cursor=pointer]:
+                  - generic [ref=f2e883]: 📖
+                  - generic [ref=f2e884]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e885] [cursor=pointer]
+            - generic [ref=f2e888]:
+              - text: قُلْنَا اهْبِطُوْا مِنْهَا جَمِيْعًا ۚ فَاِمَّا يَأْتِيَنَّكُمْ مِّنِّيْ هُدًى فَمَنْ تَبِعَ هُدَايَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُوْنَ
+              - generic [ref=f2e889]: ۝٣٨
+            - paragraph [ref=f2e890]: Qulnahbiṭū minhā jamī‘ā(n), fa'immā ya'tiyannakum minnī hudan faman tabi‘a hudāya falā khaufun ‘alaihim wa lā hum yaḥzanūn(a).
+            - paragraph [ref=f2e891]: Kami berfirman, “Turunlah kamu semua dari surga! Lalu, jika benar-benar datang petunjuk-Ku kepadamu, siapa saja yang mengikuti petunjuk-Ku tidak ada rasa takut yang menimpa mereka dan mereka pun tidak bersedih hati.”
+          - generic [ref=f2e892]:
+            - generic [ref=f2e893]:
+              - generic [ref=f2e894]:
+                - generic [ref=f2e895]: "39"
+                - generic [ref=f2e896]: "QS. Al-Baqarah: 39"
+              - generic [ref=f2e897]:
+                - button "Putar audio ayat 39" [ref=f2e898] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e901] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e904] [cursor=pointer]:
+                  - generic [ref=f2e905]: 📖
+                  - generic [ref=f2e906]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e907] [cursor=pointer]
+            - generic [ref=f2e910]:
+              - text: وَالَّذِيْنَ كَفَرُوْا وَكَذَّبُوْا بِاٰيٰتِنَآ اُولٰۤىِٕكَ اَصْحٰبُ النَّارِ ۚ هُمْ فِيْهَا خٰلِدُوْنَ ࣖ
+              - generic [ref=f2e911]: ۝٣٩
+            - paragraph [ref=f2e912]: Wal-lażīna kafarū wa każżabū bi'āyātinā ulā'ika aṣḥābun-nār(i), hum fīhā khālidūn(a).
+            - paragraph [ref=f2e913]: (Sementara itu,) orang-orang yang mengingkari dan mendustakan ayat-ayat Kami, mereka itulah penghuni neraka. Mereka kekal di dalamnya.
+          - generic [ref=f2e914]:
+            - generic [ref=f2e915]:
+              - generic [ref=f2e916]:
+                - generic [ref=f2e917]: "40"
+                - generic [ref=f2e918]: "QS. Al-Baqarah: 40"
+              - generic [ref=f2e919]:
+                - button "Putar audio ayat 40" [ref=f2e920] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e923] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e926] [cursor=pointer]:
+                  - generic [ref=f2e927]: 📖
+                  - generic [ref=f2e928]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e929] [cursor=pointer]
+            - generic [ref=f2e932]:
+              - text: يٰبَنِيْٓ اِسْرَاۤءِيْلَ اذْكُرُوْا نِعْمَتِيَ الَّتِيْٓ اَنْعَمْتُ عَلَيْكُمْ وَاَوْفُوْا بِعَهْدِيْٓ اُوْفِ بِعَهْدِكُمْۚ وَاِيَّايَ فَارْهَبُوْنِ
+              - generic [ref=f2e933]: ۝٤٠
+            - paragraph [ref=f2e934]: Yā banī isrā'īlażkurū ni‘matiyal-latī an‘amtu ‘alaikum wa aufū bi‘ahdī ūfi bi‘ahdikum, wa iyyāya farhabūn(i).
+            - paragraph [ref=f2e935]: Wahai Bani Israil, ingatlah nikmat-Ku yang telah Aku berikan kepadamu dan penuhilah janjimu kepada-Ku, niscaya Aku penuhi janji-Ku kepadamu. Hanya kepada-Ku hendaknya kamu takut.
+          - generic [ref=f2e936]:
+            - generic [ref=f2e937]:
+              - generic [ref=f2e938]:
+                - generic [ref=f2e939]: "41"
+                - generic [ref=f2e940]: "QS. Al-Baqarah: 41"
+              - generic [ref=f2e941]:
+                - button "Putar audio ayat 41" [ref=f2e942] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e945] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e948] [cursor=pointer]:
+                  - generic [ref=f2e949]: 📖
+                  - generic [ref=f2e950]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e951] [cursor=pointer]
+            - generic [ref=f2e954]:
+              - text: وَاٰمِنُوْا بِمَآ اَنْزَلْتُ مُصَدِّقًا لِّمَا مَعَكُمْ وَلَا تَكُوْنُوْٓا اَوَّلَ كَافِرٍۢ بِهٖ ۖ وَلَا تَشْتَرُوْا بِاٰيٰتِيْ ثَمَنًا قَلِيْلًا ۖوَّاِيَّايَ فَاتَّقُوْنِ
+              - generic [ref=f2e955]: ۝٤١
+            - paragraph [ref=f2e956]: Wa āminū bimā anzaltu muṣaddiqal limā ma‘akum wa lā takūnū awwala kāfirim bih(ī), wa lā tasytarū bi'āyātī ṡamanan qalīlā(n), wa iyyāya fattaqūn(i).
+            - paragraph [ref=f2e957]: Berimanlah kamu kepada apa (Al-Qur’an) yang telah Aku turunkan sebagai pembenar bagi apa yang ada pada kamu (Taurat) dan janganlah kamu menjadi orang yang pertama kafir kepadanya. Janganlah kamu menukarkan ayat-ayat-Ku dengan harga murah dan bertakwalah hanya kepada-Ku.
+          - generic [ref=f2e958]:
+            - generic [ref=f2e959]:
+              - generic [ref=f2e960]:
+                - generic [ref=f2e961]: "42"
+                - generic [ref=f2e962]: "QS. Al-Baqarah: 42"
+              - generic [ref=f2e963]:
+                - button "Putar audio ayat 42" [ref=f2e964] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e967] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e970] [cursor=pointer]:
+                  - generic [ref=f2e971]: 📖
+                  - generic [ref=f2e972]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e973] [cursor=pointer]
+            - generic [ref=f2e976]:
+              - text: وَلَا تَلْبِسُوا الْحَقَّ بِالْبَاطِلِ وَتَكْتُمُوا الْحَقَّ وَاَنْتُمْ تَعْلَمُوْنَ
+              - generic [ref=f2e977]: ۝٤٢
+            - paragraph [ref=f2e978]: Wa lā talbisul-ḥaqqa bil-bāṭili wa taktumul-ḥaqqa wa antum ta‘lamūn(a).
+            - paragraph [ref=f2e979]: Janganlah kamu campuradukkan kebenaran dengan kebatilan dan (jangan pula) kamu sembunyikan kebenaran, sedangkan kamu mengetahui(-nya).
+          - generic [ref=f2e980]:
+            - generic [ref=f2e981]:
+              - generic [ref=f2e982]:
+                - generic [ref=f2e983]: "43"
+                - generic [ref=f2e984]: "QS. Al-Baqarah: 43"
+              - generic [ref=f2e985]:
+                - button "Putar audio ayat 43" [ref=f2e986] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e989] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e992] [cursor=pointer]:
+                  - generic [ref=f2e993]: 📖
+                  - generic [ref=f2e994]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e995] [cursor=pointer]
+            - generic [ref=f2e998]:
+              - text: وَاَقِيْمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ وَارْكَعُوْا مَعَ الرّٰكِعِيْنَ
+              - generic [ref=f2e999]: ۝٤٣
+            - paragraph [ref=f2e1000]: Wa aqīmuṣ-ṣalāta wa ātuz-zakāta warka‘ū ma‘ar-rāki‘īn(a).
+            - paragraph [ref=f2e1001]: Tegakkanlah salat, tunaikanlah zakat, dan rukuklah beserta orang-orang yang rukuk.
+          - generic [ref=f2e1002]:
+            - generic [ref=f2e1003]:
+              - generic [ref=f2e1004]:
+                - generic [ref=f2e1005]: "44"
+                - generic [ref=f2e1006]: "QS. Al-Baqarah: 44"
+              - generic [ref=f2e1007]:
+                - button "Putar audio ayat 44" [ref=f2e1008] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1011] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1014] [cursor=pointer]:
+                  - generic [ref=f2e1015]: 📖
+                  - generic [ref=f2e1016]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1017] [cursor=pointer]
+            - generic [ref=f2e1020]:
+              - text: ۞ اَتَأْمُرُوْنَ النَّاسَ بِالْبِرِّ وَتَنْسَوْنَ اَنْفُسَكُمْ وَاَنْتُمْ تَتْلُوْنَ الْكِتٰبَ ۗ اَفَلَا تَعْقِلُوْنَ
+              - generic [ref=f2e1021]: ۝٤٤
+            - paragraph [ref=f2e1022]: Ata'murūnan-nāsa bil-birri wa tansauna anfusakum wa antum tatlūnal-kitāb(a), afalā ta‘qilūn(a).
+            - paragraph [ref=f2e1023]: Mengapa kamu menyuruh orang lain untuk (mengerjakan) kebajikan, sedangkan kamu melupakan dirimu sendiri, padahal kamu membaca kitab suci (Taurat)? Tidakkah kamu mengerti?
+          - generic [ref=f2e1024]:
+            - generic [ref=f2e1025]:
+              - generic [ref=f2e1026]:
+                - generic [ref=f2e1027]: "45"
+                - generic [ref=f2e1028]: "QS. Al-Baqarah: 45"
+              - generic [ref=f2e1029]:
+                - button "Putar audio ayat 45" [ref=f2e1030] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1033] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1036] [cursor=pointer]:
+                  - generic [ref=f2e1037]: 📖
+                  - generic [ref=f2e1038]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1039] [cursor=pointer]
+            - generic [ref=f2e1042]:
+              - text: وَاسْتَعِيْنُوْا بِالصَّبْرِ وَالصَّلٰوةِ ۗ وَاِنَّهَا لَكَبِيْرَةٌ اِلَّا عَلَى الْخٰشِعِيْنَۙ
+              - generic [ref=f2e1043]: ۝٤٥
+            - paragraph [ref=f2e1044]: Wasta‘īnū biṣ-ṣabri waṣ-ṣalāh(ti), wa innahā lakabīratun illā ‘alal-khāsyi‘īn(a).
+            - paragraph [ref=f2e1045]: Mohonlah pertolongan (kepada Allah) dengan sabar dan salat. Sesungguhnya (salat) itu benar-benar berat, kecuali bagi orang-orang yang khusyuk,
+          - generic [ref=f2e1046]:
+            - generic [ref=f2e1047]:
+              - generic [ref=f2e1048]:
+                - generic [ref=f2e1049]: "46"
+                - generic [ref=f2e1050]: "QS. Al-Baqarah: 46"
+              - generic [ref=f2e1051]:
+                - button "Putar audio ayat 46" [ref=f2e1052] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1055] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1058] [cursor=pointer]:
+                  - generic [ref=f2e1059]: 📖
+                  - generic [ref=f2e1060]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1061] [cursor=pointer]
+            - generic [ref=f2e1064]:
+              - text: الَّذِيْنَ يَظُنُّوْنَ اَنَّهُمْ مُّلٰقُوْا رَبِّهِمْ وَاَنَّهُمْ اِلَيْهِ رٰجِعُوْنَ ࣖ
+              - generic [ref=f2e1065]: ۝٤٦
+            - paragraph [ref=f2e1066]: Allażīna yaẓunnūna annahum mulāqū rabbihim wa annahum ilaihi rāji‘ūn(a).
+            - paragraph [ref=f2e1067]: (yaitu) orang-orang yang meyakini bahwa mereka akan menemui Tuhannya dan hanya kepada-Nya mereka kembali.
+          - generic [ref=f2e1068]:
+            - generic [ref=f2e1069]:
+              - generic [ref=f2e1070]:
+                - generic [ref=f2e1071]: "47"
+                - generic [ref=f2e1072]: "QS. Al-Baqarah: 47"
+              - generic [ref=f2e1073]:
+                - button "Putar audio ayat 47" [ref=f2e1074] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1077] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1080] [cursor=pointer]:
+                  - generic [ref=f2e1081]: 📖
+                  - generic [ref=f2e1082]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1083] [cursor=pointer]
+            - generic [ref=f2e1086]:
+              - text: يٰبَنِيْٓ اِسْرَاۤءِيْلَ اذْكُرُوْا نِعْمَتِيَ الَّتِيْٓ اَنْعَمْتُ عَلَيْكُمْ وَاَنِّيْ فَضَّلْتُكُمْ عَلَى الْعٰلَمِيْنَ
+              - generic [ref=f2e1087]: ۝٤٧
+            - paragraph [ref=f2e1088]: Yā banī isrā'īlażkurū ni‘matiyal-latī an‘amtu ‘alaikum wa annī faḍḍaltukum ‘alal- ‘ālamīn(a).
+            - paragraph [ref=f2e1089]: Wahai Bani Israil, ingatlah nikmat-Ku yang telah Aku anugerahkan kepadamu dan sesungguhnya Aku telah melebihkan kamu daripada semua umat di alam ini (pada masa itu).
+          - generic [ref=f2e1090]:
+            - generic [ref=f2e1091]:
+              - generic [ref=f2e1092]:
+                - generic [ref=f2e1093]: "48"
+                - generic [ref=f2e1094]: "QS. Al-Baqarah: 48"
+              - generic [ref=f2e1095]:
+                - button "Putar audio ayat 48" [ref=f2e1096] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1099] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1102] [cursor=pointer]:
+                  - generic [ref=f2e1103]: 📖
+                  - generic [ref=f2e1104]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1105] [cursor=pointer]
+            - generic [ref=f2e1108]:
+              - text: وَاتَّقُوْا يَوْمًا لَّا تَجْزِيْ نَفْسٌ عَنْ نَّفْسٍ شَيْـًٔا وَّلَا يُقْبَلُ مِنْهَا شَفَاعَةٌ وَّلَا يُؤْخَذُ مِنْهَا عَدْلٌ وَّلَا هُمْ يُنْصَرُوْنَ
+              - generic [ref=f2e1109]: ۝٤٨
+            - paragraph [ref=f2e1110]: Wattaqū yaumal lā tajzī nafsun ‘an nafsin syai'aw wa lā yuqbalu minhā syafā‘atuw wa lā yu'khażu minhā ‘adluw wa lā hum yunṣarūn(a).
+            - paragraph [ref=f2e1111]: Takutlah kamu pada suatu hari (kiamat) yang seseorang tidak dapat membela orang lain sedikit pun, syafaat dan tebusan apa pun darinya tidak diterima, dan mereka tidak akan ditolong.
+          - generic [ref=f2e1112]:
+            - generic [ref=f2e1113]:
+              - generic [ref=f2e1114]:
+                - generic [ref=f2e1115]: "49"
+                - generic [ref=f2e1116]: "QS. Al-Baqarah: 49"
+              - generic [ref=f2e1117]:
+                - button "Putar audio ayat 49" [ref=f2e1118] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1121] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1124] [cursor=pointer]:
+                  - generic [ref=f2e1125]: 📖
+                  - generic [ref=f2e1126]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1127] [cursor=pointer]
+            - generic [ref=f2e1130]:
+              - text: وَاِذْ نَجَّيْنٰكُمْ مِّنْ اٰلِ فِرْعَوْنَ يَسُوْمُوْنَكُمْ سُوْۤءَ الْعَذَابِ يُذَبِّحُوْنَ اَبْنَاۤءَكُمْ وَيَسْتَحْيُوْنَ نِسَاۤءَكُمْ ۗ وَفِيْ ذٰلِكُمْ بَلَاۤءٌ مِّنْ رَّبِّكُمْ عَظِيْمٌ
+              - generic [ref=f2e1131]: ۝٤٩
+            - paragraph [ref=f2e1132]: Wa iż najjainākum min āli fir‘auna yasūmūnakum sū'al-‘ażābi yużabbiḥūna abnā'akum wa yastaḥyūna nisā'akum, wa fī żālikum balā'um mir rabbikum ‘aẓīm(un).
+            - paragraph [ref=f2e1133]: (Ingatlah) ketika Kami menyelamatkan kamu dari (Fir‘aun dan) pengikut-pengikut Fir‘aun. Mereka menimpakan siksaan yang sangat berat kepadamu. Mereka menyembelih anak-anak laki-lakimu dan membiarkan hidup anak-anak perempuanmu. Pada yang demikian terdapat cobaan yang sangat besar dari Tuhanmu.
+          - generic [ref=f2e1134]:
+            - generic [ref=f2e1135]:
+              - generic [ref=f2e1136]:
+                - generic [ref=f2e1137]: "50"
+                - generic [ref=f2e1138]: "QS. Al-Baqarah: 50"
+              - generic [ref=f2e1139]:
+                - button "Putar audio ayat 50" [ref=f2e1140] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1143] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1146] [cursor=pointer]:
+                  - generic [ref=f2e1147]: 📖
+                  - generic [ref=f2e1148]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1149] [cursor=pointer]
+            - generic [ref=f2e1152]:
+              - text: وَاِذْ فَرَقْنَا بِكُمُ الْبَحْرَ فَاَنْجَيْنٰكُمْ وَاَغْرَقْنَآ اٰلَ فِرْعَوْنَ وَاَنْتُمْ تَنْظُرُوْنَ
+              - generic [ref=f2e1153]: ۝٥٠
+            - paragraph [ref=f2e1154]: Wa iż faraqnā bikumul-baḥra fa'anjainākum wa agraqnā āla fir‘auna wa antum tanẓurūn(a).
+            - paragraph [ref=f2e1155]: (Ingatlah) ketika Kami membelah laut untukmu, lalu Kami menyelamatkanmu dan menenggelamkan (Fir‘aun dan) pengikut-pengikut Fir‘aun, sedangkan kamu menyaksikan(-nya).
+          - generic [ref=f2e1156]:
+            - generic [ref=f2e1157]:
+              - generic [ref=f2e1158]:
+                - generic [ref=f2e1159]: "51"
+                - generic [ref=f2e1160]: "QS. Al-Baqarah: 51"
+              - generic [ref=f2e1161]:
+                - button "Putar audio ayat 51" [ref=f2e1162] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1165] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1168] [cursor=pointer]:
+                  - generic [ref=f2e1169]: 📖
+                  - generic [ref=f2e1170]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1171] [cursor=pointer]
+            - generic [ref=f2e1174]:
+              - text: وَاِذْ وٰعَدْنَا مُوْسٰىٓ اَرْبَعِيْنَ لَيْلَةً ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِنْۢ بَعْدِهٖ وَاَنْتُمْ ظٰلِمُوْنَ
+              - generic [ref=f2e1175]: ۝٥١
+            - paragraph [ref=f2e1176]: Wa iż wā‘adnā mūsā arba‘īna lailatan ṡummattakhażtumul-‘ijla mim ba‘dihī wa antum ẓālimūn(a).
+            - paragraph [ref=f2e1177]: (Ingatlah) ketika Kami menjanjikan (petunjuk Taurat) kepada Musa (melalui munajat selama) empat puluh malam. Kemudian, kamu (Bani Israil) menjadikan (patung) anak sapi (sebagai sembahan) setelah (kepergian)-nya, dan kamu (menjadi) orang-orang zalim.
+          - generic [ref=f2e1178]:
+            - generic [ref=f2e1179]:
+              - generic [ref=f2e1180]:
+                - generic [ref=f2e1181]: "52"
+                - generic [ref=f2e1182]: "QS. Al-Baqarah: 52"
+              - generic [ref=f2e1183]:
+                - button "Putar audio ayat 52" [ref=f2e1184] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1187] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1190] [cursor=pointer]:
+                  - generic [ref=f2e1191]: 📖
+                  - generic [ref=f2e1192]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1193] [cursor=pointer]
+            - generic [ref=f2e1196]:
+              - text: ثُمَّ عَفَوْنَا عَنْكُمْ مِّنْۢ بَعْدِ ذٰلِكَ لَعَلَّكُمْ تَشْكُرُوْنَ
+              - generic [ref=f2e1197]: ۝٥٢
+            - paragraph [ref=f2e1198]: Ṡumma ‘afaunā ‘ankum mim ba‘di żālika la‘allakum tasykurūn(a).
+            - paragraph [ref=f2e1199]: Setelah itu, Kami memaafkan kamu agar kamu bersyukur.
+          - generic [ref=f2e1200]:
+            - generic [ref=f2e1201]:
+              - generic [ref=f2e1202]:
+                - generic [ref=f2e1203]: "53"
+                - generic [ref=f2e1204]: "QS. Al-Baqarah: 53"
+              - generic [ref=f2e1205]:
+                - button "Putar audio ayat 53" [ref=f2e1206] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1209] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1212] [cursor=pointer]:
+                  - generic [ref=f2e1213]: 📖
+                  - generic [ref=f2e1214]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1215] [cursor=pointer]
+            - generic [ref=f2e1218]:
+              - text: وَاِذْ اٰتَيْنَا مُوْسَى الْكِتٰبَ وَالْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُوْنَ
+              - generic [ref=f2e1219]: ۝٥٣
+            - paragraph [ref=f2e1220]: Wa iż ātainā mūsal-kitāba wal-furqāna la‘allakum tahtadūn(a).
+            - paragraph [ref=f2e1221]: (Ingatlah) ketika Kami memberikan kitab (Taurat) dan furqān kepada Musa agar kamu memperoleh petunjuk.
+          - generic [ref=f2e1222]:
+            - generic [ref=f2e1223]:
+              - generic [ref=f2e1224]:
+                - generic [ref=f2e1225]: "54"
+                - generic [ref=f2e1226]: "QS. Al-Baqarah: 54"
+              - generic [ref=f2e1227]:
+                - button "Putar audio ayat 54" [ref=f2e1228] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1231] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1234] [cursor=pointer]:
+                  - generic [ref=f2e1235]: 📖
+                  - generic [ref=f2e1236]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1237] [cursor=pointer]
+            - generic [ref=f2e1240]:
+              - text: وَاِذْ قَالَ مُوْسٰى لِقَوْمِهٖ يٰقَوْمِ اِنَّكُمْ ظَلَمْتُمْ اَنْفُسَكُمْ بِاتِّخَاذِكُمُ الْعِجْلَ فَتُوْبُوْٓا اِلٰى بَارِىِٕكُمْ فَاقْتُلُوْٓا اَنْفُسَكُمْۗ ذٰلِكُمْ خَيْرٌ لَّكُمْ عِنْدَ بَارِىِٕكُمْۗ فَتَابَ عَلَيْكُمْ ۗ اِنَّهٗ هُوَ التَّوَّابُ الرَّحِيْمُ
+              - generic [ref=f2e1241]: ۝٥٤
+            - paragraph [ref=f2e1242]: Wa iż qāla mūsā liqaumihī yā qaumi innakum ẓalamtum anfusakum bittikhāżikumul- ‘ijla fatūbū ilā bāri'ikum faqtulū anfusakum, żālikum khairul lakum ‘inda bāri'ikum, fatāba ‘alaikum, innahū huwat-tawwābur-raḥīm(u).
+            - paragraph [ref=f2e1243]: (Ingatlah) ketika Musa berkata kepada kaumnya, “Wahai kaumku, sesungguhnya kamu telah menzalimi dirimu sendiri dengan menjadikan (patung) anak sapi (sebagai sembahan). Oleh karena itu, bertobatlah kepada Penciptamu dan bunuhlah dirimu. Itu lebih baik bagimu dalam pandangan Penciptamu. Dia akan menerima tobatmu. Sesungguhnya Dialah Yang Maha Penerima Tobat lagi Maha Penyayang.
+          - generic [ref=f2e1244]:
+            - generic [ref=f2e1245]:
+              - generic [ref=f2e1246]:
+                - generic [ref=f2e1247]: "55"
+                - generic [ref=f2e1248]: "QS. Al-Baqarah: 55"
+              - generic [ref=f2e1249]:
+                - button "Putar audio ayat 55" [ref=f2e1250] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1253] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1256] [cursor=pointer]:
+                  - generic [ref=f2e1257]: 📖
+                  - generic [ref=f2e1258]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1259] [cursor=pointer]
+            - generic [ref=f2e1262]:
+              - text: وَاِذْ قُلْتُمْ يٰمُوْسٰى لَنْ نُّؤْمِنَ لَكَ حَتّٰى نَرَى اللّٰهَ جَهْرَةً فَاَخَذَتْكُمُ الصّٰعِقَةُ وَاَنْتُمْ تَنْظُرُوْنَ
+              - generic [ref=f2e1263]: ۝٥٥
+            - paragraph [ref=f2e1264]: Wa iż qultum yā mūsā lan nu'mina laka ḥattā narallāha jahratan fa'akhażatkumuṣ-ṣā‘iqatu wa antum tanẓurūn(a).
+            - paragraph [ref=f2e1265]: (Ingatlah) ketika kamu berkata, “Wahai Musa, kami tidak akan beriman kepadamu sebelum melihat Allah dengan jelas.” Maka, halilintar menyambarmu dan kamu menyaksikan(-nya).
+          - generic [ref=f2e1266]:
+            - generic [ref=f2e1267]:
+              - generic [ref=f2e1268]:
+                - generic [ref=f2e1269]: "56"
+                - generic [ref=f2e1270]: "QS. Al-Baqarah: 56"
+              - generic [ref=f2e1271]:
+                - button "Putar audio ayat 56" [ref=f2e1272] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1275] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1278] [cursor=pointer]:
+                  - generic [ref=f2e1279]: 📖
+                  - generic [ref=f2e1280]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1281] [cursor=pointer]
+            - generic [ref=f2e1284]:
+              - text: ثُمَّ بَعَثْنٰكُمْ مِّنْۢ بَعْدِ مَوْتِكُمْ لَعَلَّكُمْ تَشْكُرُوْنَ
+              - generic [ref=f2e1285]: ۝٥٦
+            - paragraph [ref=f2e1286]: Ṡumma ba‘aṡnākum mim ba‘di mautikum la‘allakum tasykurūn(a).
+            - paragraph [ref=f2e1287]: Kemudian, Kami membangkitkan kamu setelah kematianmu agar kamu bersyukur.
+          - generic [ref=f2e1288]:
+            - generic [ref=f2e1289]:
+              - generic [ref=f2e1290]:
+                - generic [ref=f2e1291]: "57"
+                - generic [ref=f2e1292]: "QS. Al-Baqarah: 57"
+              - generic [ref=f2e1293]:
+                - button "Putar audio ayat 57" [ref=f2e1294] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1297] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1300] [cursor=pointer]:
+                  - generic [ref=f2e1301]: 📖
+                  - generic [ref=f2e1302]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1303] [cursor=pointer]
+            - generic [ref=f2e1306]:
+              - text: وَظَلَّلْنَا عَلَيْكُمُ الْغَمَامَ وَاَنْزَلْنَا عَلَيْكُمُ الْمَنَّ وَالسَّلْوٰى ۗ كُلُوْا مِنْ طَيِّبٰتِ مَا رَزَقْنٰكُمْ ۗ وَمَا ظَلَمُوْنَا وَلٰكِنْ كَانُوْٓا اَنْفُسَهُمْ يَظْلِمُوْنَ
+              - generic [ref=f2e1307]: ۝٥٧
+            - paragraph [ref=f2e1308]: Wa ẓallalnā ‘alaikumul-gamāma wa anzalnā ‘alaikumul-manna was-salwā, kulū min ṭayyibāti mā razaqnākum, wa mā ẓalamūnā wa lākin kānū anfusahum yaẓlimūn(a).
+            - paragraph [ref=f2e1309]: Kami menaungi kamu dengan awan dan Kami menurunkan kepadamu manna dan salwa. Makanlah (makanan) yang baik-baik dari rezeki yang telah Kami berikan kepadamu. Mereka tidak menzalimi Kami, tetapi justru merekalah yang menzalimi diri sendiri.
+          - generic [ref=f2e1310]:
+            - generic [ref=f2e1311]:
+              - generic [ref=f2e1312]:
+                - generic [ref=f2e1313]: "58"
+                - generic [ref=f2e1314]: "QS. Al-Baqarah: 58"
+              - generic [ref=f2e1315]:
+                - button "Putar audio ayat 58" [ref=f2e1316] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1319] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1322] [cursor=pointer]:
+                  - generic [ref=f2e1323]: 📖
+                  - generic [ref=f2e1324]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1325] [cursor=pointer]
+            - generic [ref=f2e1328]:
+              - text: وَاِذْ قُلْنَا ادْخُلُوْا هٰذِهِ الْقَرْيَةَ فَكُلُوْا مِنْهَا حَيْثُ شِئْتُمْ رَغَدًا وَّادْخُلُوا الْبَابَ سُجَّدًا وَّقُوْلُوْا حِطَّةٌ نَّغْفِرْ لَكُمْ خَطٰيٰكُمْ ۗ وَسَنَزِيْدُ الْمُحْسِنِيْنَ
+              - generic [ref=f2e1329]: ۝٥٨
+            - paragraph [ref=f2e1330]: Wa iż qulnadkhulū hāżihil-qaryata fakulū minhā ḥaiṡu syi'tum ragadaw wadkhulul- bāba sujjadaw wa qūlū ḥiṭṭatun nagfir lakum khaṭāyākum, wa sanazīdul-muḥsinīn(a).
+            - paragraph [ref=f2e1331]: (Ingatlah) ketika Kami berfirman, “Masuklah ke negeri ini (Baitulmaqdis). Lalu, makanlah dengan nikmat (berbagai makanan) yang ada di sana sesukamu. Masukilah pintu gerbangnya sambil membungkuk dan katakanlah, ‘Bebaskanlah kami (dari dosa-dosa kami),’ niscaya Kami mengampuni kesalahan-kesalahanmu. Kami akan menambah (karunia) kepada orang-orang yang berbuat kebaikan.”
+          - generic [ref=f2e1332]:
+            - generic [ref=f2e1333]:
+              - generic [ref=f2e1334]:
+                - generic [ref=f2e1335]: "59"
+                - generic [ref=f2e1336]: "QS. Al-Baqarah: 59"
+              - generic [ref=f2e1337]:
+                - button "Putar audio ayat 59" [ref=f2e1338] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1341] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1344] [cursor=pointer]:
+                  - generic [ref=f2e1345]: 📖
+                  - generic [ref=f2e1346]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1347] [cursor=pointer]
+            - generic [ref=f2e1350]:
+              - text: فَبَدَّلَ الَّذِيْنَ ظَلَمُوْا قَوْلًا غَيْرَ الَّذِيْ قِيْلَ لَهُمْ فَاَنْزَلْنَا عَلَى الَّذِيْنَ ظَلَمُوْا رِجْزًا مِّنَ السَّمَاۤءِ بِمَا كَانُوْا يَفْسُقُوْنَ ࣖ
+              - generic [ref=f2e1351]: ۝٥٩
+            - paragraph [ref=f2e1352]: Fabaddalal-lażīna ẓalamū qaulan gairal-lażī qīla lahum fa anzalnā ‘alal-lażīna ẓalamū rijzam minas-samā'i bimā kānū yafsuqūn(a).
+            - paragraph [ref=f2e1353]: Lalu, orang-orang yang zalim mengganti perintah dengan (perintah lain) yang tidak diperintahkan kepada mereka. Maka, Kami menurunkan malapetaka dari langit kepada orang-orang yang zalim itu karena mereka selalu berbuat fasik.
+          - generic [ref=f2e1354]:
+            - generic [ref=f2e1355]:
+              - generic [ref=f2e1356]:
+                - generic [ref=f2e1357]: "60"
+                - generic [ref=f2e1358]: "QS. Al-Baqarah: 60"
+              - generic [ref=f2e1359]:
+                - button "Putar audio ayat 60" [ref=f2e1360] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1363] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1366] [cursor=pointer]:
+                  - generic [ref=f2e1367]: 📖
+                  - generic [ref=f2e1368]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1369] [cursor=pointer]
+            - generic [ref=f2e1372]:
+              - text: ۞ وَاِذِ اسْتَسْقٰى مُوْسٰى لِقَوْمِهٖ فَقُلْنَا اضْرِبْ بِّعَصَاكَ الْحَجَرَۗ فَانْفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا ۗ قَدْ عَلِمَ كُلُّ اُنَاسٍ مَّشْرَبَهُمْ ۗ كُلُوْا وَاشْرَبُوْا مِنْ رِّزْقِ اللّٰهِ وَلَا تَعْثَوْا فِى الْاَرْضِ مُفْسِدِيْنَ
+              - generic [ref=f2e1373]: ۝٦٠
+            - paragraph [ref=f2e1374]: Wa iżistasqā mūsā liqaumihī faqulnaḍrib bi‘aṣākal-ḥajar(a), fanfajarat minhuṡnatā ‘asyrata ‘ainā(n), qad ‘alima kullu unāsim masyrabahum, kulū wasyrabū mir rizqillāhi wa lā ta‘ṡau fil-arḍi mufsidīn(a).
+            - paragraph [ref=f2e1375]: (Ingatlah) ketika Musa memohon (curahan) air untuk kaumnya. Lalu, Kami berfirman, “Pukullah batu itu dengan tongkatmu!” Maka, memancarlah darinya (batu itu) dua belas mata air. Setiap suku telah mengetahui tempat minumnya (masing-masing). Makan dan minumlah rezeki (yang diberikan) Allah dan janganlah melakukan kejahatan di bumi dengan berbuat kerusakan.
+          - generic [ref=f2e1376]:
+            - generic [ref=f2e1377]:
+              - generic [ref=f2e1378]:
+                - generic [ref=f2e1379]: "61"
+                - generic [ref=f2e1380]: "QS. Al-Baqarah: 61"
+              - generic [ref=f2e1381]:
+                - button "Putar audio ayat 61" [ref=f2e1382] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1385] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1388] [cursor=pointer]:
+                  - generic [ref=f2e1389]: 📖
+                  - generic [ref=f2e1390]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1391] [cursor=pointer]
+            - generic [ref=f2e1394]:
+              - text: وَاِذْ قُلْتُمْ يٰمُوْسٰى لَنْ نَّصْبِرَ عَلٰى طَعَامٍ وَّاحِدٍ فَادْعُ لَنَا رَبَّكَ يُخْرِجْ لَنَا مِمَّا تُنْۢبِتُ الْاَرْضُ مِنْۢ بَقْلِهَا وَقِثَّاۤىِٕهَا وَفُوْمِهَا وَعَدَسِهَا وَبَصَلِهَا ۗ قَالَ اَتَسْتَبْدِلُوْنَ الَّذِيْ هُوَ اَدْنٰى بِالَّذِيْ هُوَ خَيْرٌ ۗ اِهْبِطُوْا مِصْرًا فَاِنَّ لَكُمْ مَّا سَاَلْتُمْ ۗ وَضُرِبَتْ عَلَيْهِمُ الذِّلَّةُ وَالْمَسْكَنَةُ وَبَاۤءُوْ بِغَضَبٍ مِّنَ اللّٰهِ ۗ ذٰلِكَ بِاَنَّهُمْ كَانُوْا يَكْفُرُوْنَ بِاٰيٰتِ اللّٰهِ وَيَقْتُلُوْنَ النَّبِيّٖنَ بِغَيْرِ الْحَقِّ ۗ ذٰلِكَ بِمَا عَصَوْا وَّكَانُوْا يَعْتَدُوْنَ ࣖ
+              - generic [ref=f2e1395]: ۝٦١
+            - paragraph [ref=f2e1396]: Wa iż qultum yā mūsā lan naṣbira ‘alā ṭa‘āmiw wāḥidin fad‘u lanā rabbaka yukhrij lanā mimmā tumbitul-arḍu mim baqlihā wa qiṡṡā'ihā wa fūmihā wa ‘adasihā wa baṣalihā, qāla atastabdilūnal-lażī huwa adnā bil-lażī huwa khair(un), ihbiṭū miṣran fa inna lakum mā sa'altum, wa ḍuribat ‘alaihimuż-żillatu wal-maskanatu wa bā'ū bigaḍabim minallāh(i), żālika bi'annahum kānū yakfurūna bi'āyātillāhi wa yaqtulūnan- nabiyyīna bi gairil-ḥaqq(i), żālika bimā ‘aṣaw wa kānū ya‘tadūn(a).
+            - paragraph [ref=f2e1397]: (Ingatlah) ketika kamu berkata, “Wahai Musa, kami tidak tahan hanya (makan) dengan satu macam makanan. Maka, mohonkanlah kepada Tuhanmu untuk kami agar Dia memberi kami apa yang ditumbuhkan bumi, seperti sayur-mayur, mentimun, bawang putih, kacang adas, dan bawang merah.” Dia (Musa) menjawab, “Apakah kamu meminta sesuatu yang buruk sebagai ganti dari sesuatu yang baik? Pergilah ke suatu kota. Pasti kamu akan memperoleh apa yang kamu minta.” Kemudian, mereka ditimpa kenistaan dan kemiskinan, dan mereka (kembali) mendapat kemurkaan dari Allah. Hal itu (terjadi) karena sesungguhnya mereka selalu mengingkari ayat-ayat Allah dan membunuh para nabi tanpa hak (alasan yang benar). Yang demikian itu ditimpakan karena mereka durhaka dan selalu melampaui batas.
+          - generic [ref=f2e1398]:
+            - generic [ref=f2e1399]:
+              - generic [ref=f2e1400]:
+                - generic [ref=f2e1401]: "62"
+                - generic [ref=f2e1402]: "QS. Al-Baqarah: 62"
+              - generic [ref=f2e1403]:
+                - button "Putar audio ayat 62" [ref=f2e1404] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1407] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1410] [cursor=pointer]:
+                  - generic [ref=f2e1411]: 📖
+                  - generic [ref=f2e1412]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1413] [cursor=pointer]
+            - generic [ref=f2e1416]:
+              - text: اِنَّ الَّذِيْنَ اٰمَنُوْا وَالَّذِيْنَ هَادُوْا وَالنَّصٰرٰى وَالصَّابِــِٕيْنَ مَنْ اٰمَنَ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِ وَعَمِلَ صَالِحًا فَلَهُمْ اَجْرُهُمْ عِنْدَ رَبِّهِمْۚ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُوْنَ
+              - generic [ref=f2e1417]: ۝٦٢
+            - paragraph [ref=f2e1418]: Innal-lażīna āmanū wal-lażīna hādū wan-naṣārā waṣ-ṣābi'īna man āmana billāhi wal- yaumil-ākhiri wa ‘amila ṣāliḥan fa lahum ajruhum ‘inda rabbihim, wa lā khaufun ‘alaihim wa lā hum yaḥzanūn(a).
+            - paragraph [ref=f2e1419]: Sesungguhnya orang-orang yang beriman, orang-orang Yahudi, orang-orang Nasrani, dan orang-orang Sabiin, siapa saja (di antara mereka) yang beriman kepada Allah dan hari Akhir serta melakukan kebajikan (pasti) mendapat pahala dari Tuhannya, tidak ada rasa takut yang menimpa mereka dan mereka pun tidak bersedih hati.
+          - generic [ref=f2e1420]:
+            - generic [ref=f2e1421]:
+              - generic [ref=f2e1422]:
+                - generic [ref=f2e1423]: "63"
+                - generic [ref=f2e1424]: "QS. Al-Baqarah: 63"
+              - generic [ref=f2e1425]:
+                - button "Putar audio ayat 63" [ref=f2e1426] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1429] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1432] [cursor=pointer]:
+                  - generic [ref=f2e1433]: 📖
+                  - generic [ref=f2e1434]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1435] [cursor=pointer]
+            - generic [ref=f2e1438]:
+              - text: وَاِذْ اَخَذْنَا مِيْثَاقَكُمْ وَرَفَعْنَا فَوْقَكُمُ الطُّوْرَۗ خُذُوْا مَآ اٰتَيْنٰكُمْ بِقُوَّةٍ وَّاذْكُرُوْا مَا فِيْهِ لَعَلَّكُمْ تَتَّقُوْنَ
+              - generic [ref=f2e1439]: ۝٦٣
+            - paragraph [ref=f2e1440]: Wa iż akhażnā mīṡāqakum wa rafa‘nā fauqakumuṭ-ṭūr(a), khużū mā ātainākum biquwwatiw ważkurū mā fīhi la‘allakum tattaqūn(a).
+            - paragraph [ref=f2e1441]: (Ingatlah) ketika Kami mengambil janjimu dan Kami angkat gunung (Sinai) di atasmu (seraya berfirman), “Pegang teguhlah apa yang telah Kami berikan kepadamu dan ingatlah apa yang ada di dalamnya agar kamu bertakwa.”
+          - generic [ref=f2e1442]:
+            - generic [ref=f2e1443]:
+              - generic [ref=f2e1444]:
+                - generic [ref=f2e1445]: "64"
+                - generic [ref=f2e1446]: "QS. Al-Baqarah: 64"
+              - generic [ref=f2e1447]:
+                - button "Putar audio ayat 64" [ref=f2e1448] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1451] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1454] [cursor=pointer]:
+                  - generic [ref=f2e1455]: 📖
+                  - generic [ref=f2e1456]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1457] [cursor=pointer]
+            - generic [ref=f2e1460]:
+              - text: ثُمَّ تَوَلَّيْتُمْ مِّنْۢ بَعْدِ ذٰلِكَ فَلَوْلَا فَضْلُ اللّٰهِ عَلَيْكُمْ وَرَحْمَتُهٗ لَكُنْتُمْ مِّنَ الْخٰسِرِيْنَ
+              - generic [ref=f2e1461]: ۝٦٤
+            - paragraph [ref=f2e1462]: Ṡumma tawallaitum mim ba‘di żālika falau lā faḍlullāhi ‘alaikum wa raḥmatuhū lakuntum minal-khāsirīn(a).
+            - paragraph [ref=f2e1463]: Setelah itu, kamu berpaling. Maka, seandainya bukan karena karunia Allah dan rahmat-Nya kepadamu, pasti kamu termasuk orang yang rugi.
+          - generic [ref=f2e1464]:
+            - generic [ref=f2e1465]:
+              - generic [ref=f2e1466]:
+                - generic [ref=f2e1467]: "65"
+                - generic [ref=f2e1468]: "QS. Al-Baqarah: 65"
+              - generic [ref=f2e1469]:
+                - button "Putar audio ayat 65" [ref=f2e1470] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1473] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1476] [cursor=pointer]:
+                  - generic [ref=f2e1477]: 📖
+                  - generic [ref=f2e1478]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1479] [cursor=pointer]
+            - generic [ref=f2e1482]:
+              - text: وَلَقَدْ عَلِمْتُمُ الَّذِيْنَ اعْتَدَوْا مِنْكُمْ فِى السَّبْتِ فَقُلْنَا لَهُمْ كُوْنُوْا قِرَدَةً خٰسِـِٕيْنَ
+              - generic [ref=f2e1483]: ۝٦٥
+            - paragraph [ref=f2e1484]: Wa laqad ‘alimtumul-lażīna‘tadau minkum fis-sabti faqulnā lahum kūnū qiradatan khāsi'īn(a).
+            - paragraph [ref=f2e1485]: Sungguh, kamu benar-benar telah mengetahui orang-orang yang melakukan pelanggaran di antara kamu pada hari Sabat, lalu Kami katakan kepada mereka, “Jadilah kamu kera yang hina!”
+          - generic [ref=f2e1486]:
+            - generic [ref=f2e1487]:
+              - generic [ref=f2e1488]:
+                - generic [ref=f2e1489]: "66"
+                - generic [ref=f2e1490]: "QS. Al-Baqarah: 66"
+              - generic [ref=f2e1491]:
+                - button "Putar audio ayat 66" [ref=f2e1492] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1495] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1498] [cursor=pointer]:
+                  - generic [ref=f2e1499]: 📖
+                  - generic [ref=f2e1500]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1501] [cursor=pointer]
+            - generic [ref=f2e1504]:
+              - text: فَجَعَلْنٰهَا نَكَالًا لِّمَا بَيْنَ يَدَيْهَا وَمَا خَلْفَهَا وَمَوْعِظَةً لِّلْمُتَّقِيْنَ
+              - generic [ref=f2e1505]: ۝٦٦
+            - paragraph [ref=f2e1506]: Faja‘alnāhā nakālal limā baina yadaihā wa mā khalfahā wa mau‘iẓatal lil-muttaqīn(a).
+            - paragraph [ref=f2e1507]: Maka, Kami jadikan (yang demikian) itu sebagai peringatan bagi orang-orang pada masa itu dan bagi mereka yang datang kemudian, serta menjadi pelajaran bagi orang-orang yang bertakwa.
+          - generic [ref=f2e1508]:
+            - generic [ref=f2e1509]:
+              - generic [ref=f2e1510]:
+                - generic [ref=f2e1511]: "67"
+                - generic [ref=f2e1512]: "QS. Al-Baqarah: 67"
+              - generic [ref=f2e1513]:
+                - button "Putar audio ayat 67" [ref=f2e1514] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1517] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1520] [cursor=pointer]:
+                  - generic [ref=f2e1521]: 📖
+                  - generic [ref=f2e1522]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1523] [cursor=pointer]
+            - generic [ref=f2e1526]:
+              - text: وَاِذْ قَالَ مُوْسٰى لِقَوْمِهٖٓ اِنَّ اللّٰهَ يَأْمُرُكُمْ اَنْ تَذْبَحُوْا بَقَرَةً ۗ قَالُوْٓا اَتَتَّخِذُنَا هُزُوًا ۗ قَالَ اَعُوْذُ بِاللّٰهِ اَنْ اَكُوْنَ مِنَ الْجٰهِلِيْنَ
+              - generic [ref=f2e1527]: ۝٦٧
+            - paragraph [ref=f2e1528]: Wa iż qāla mūsā liqaumihī innallāha ya'murukum an tażbaḥū baqarah(tan), qālū atattakhiżunā huzuwā(n), qāla a‘ūżu billāhi an akūna minal-jāhilīn(a).
+            - paragraph [ref=f2e1529]: (Ingatlah) ketika Musa berkata kepada kaumnya, “Allah memerintahkan kamu agar menyembelih seekor sapi.” Mereka bertanya, “Apakah engkau akan menjadikan kami sebagai ejekan?” Dia menjawab, “Aku berlindung kepada Allah agar tidak termasuk orang-orang yang jahil.”
+          - generic [ref=f2e1530]:
+            - generic [ref=f2e1531]:
+              - generic [ref=f2e1532]:
+                - generic [ref=f2e1533]: "68"
+                - generic [ref=f2e1534]: "QS. Al-Baqarah: 68"
+              - generic [ref=f2e1535]:
+                - button "Putar audio ayat 68" [ref=f2e1536] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1539] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1542] [cursor=pointer]:
+                  - generic [ref=f2e1543]: 📖
+                  - generic [ref=f2e1544]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1545] [cursor=pointer]
+            - generic [ref=f2e1548]:
+              - text: قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّنْ لَّنَا مَا هِيَ ۗ قَالَ اِنَّهٗ يَقُوْلُ اِنَّهَا بَقَرَةٌ لَّا فَارِضٌ وَّلَا بِكْرٌۗ عَوَانٌۢ بَيْنَ ذٰلِكَ ۗ فَافْعَلُوْا مَا تُؤْمَرُوْنَ
+              - generic [ref=f2e1549]: ۝٦٨
+            - paragraph [ref=f2e1550]: Qālud‘u lanā rabbaka yubayyil lanā mā hiy(a), qāla innahū yaqūlu innahā baqaratul lā fāriḍuw wa lā bikr(un), ‘awānum baina żālik(a), faf‘alū mā tu'marūn(a).
+            - paragraph [ref=f2e1551]: Mereka berkata, “Mohonkanlah kepada Tuhanmu untuk kami agar Dia menjelaskan kepada kami tentang (sapi) itu.” Dia (Musa) menjawab, “Dia (Allah) berfirman bahwa sapi itu tidak tua dan tidak muda, (tetapi) pertengahan antara itu. Maka, kerjakanlah apa yang diperintahkan kepadamu.”
+          - generic [ref=f2e1552]:
+            - generic [ref=f2e1553]:
+              - generic [ref=f2e1554]:
+                - generic [ref=f2e1555]: "69"
+                - generic [ref=f2e1556]: "QS. Al-Baqarah: 69"
+              - generic [ref=f2e1557]:
+                - button "Putar audio ayat 69" [ref=f2e1558] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1561] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1564] [cursor=pointer]:
+                  - generic [ref=f2e1565]: 📖
+                  - generic [ref=f2e1566]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1567] [cursor=pointer]
+            - generic [ref=f2e1570]:
+              - text: قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّنْ لَّنَا مَا لَوْنُهَا ۗ قَالَ اِنَّهٗ يَقُوْلُ اِنَّهَا بَقَرَةٌ صَفْرَاۤءُ فَاقِعٌ لَّوْنُهَا تَسُرُّ النّٰظِرِيْنَ
+              - generic [ref=f2e1571]: ۝٦٩
+            - paragraph [ref=f2e1572]: Qālud‘u lanā rabbaka yubayyil lanā mā launuhā, qāla innahū yaqūlu innahā baqaratun ṣafrā'u fāqi‘ul launuhā tasurrun-nāẓirīn(a).
+            - paragraph [ref=f2e1573]: Mereka berkata, “Mohonkanlah kepada Tuhanmu untuk kami agar Dia menjelaskan kepada kami apa warnanya.” Dia (Musa) menjawab, “Dia (Allah) berfirman bahwa (sapi) itu adalah sapi yang warnanya kuning tua, yang menyenangkan orang-orang yang memandang(-nya).”
+          - generic [ref=f2e1574]:
+            - generic [ref=f2e1575]:
+              - generic [ref=f2e1576]:
+                - generic [ref=f2e1577]: "70"
+                - generic [ref=f2e1578]: "QS. Al-Baqarah: 70"
+              - generic [ref=f2e1579]:
+                - button "Putar audio ayat 70" [ref=f2e1580] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1583] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1586] [cursor=pointer]:
+                  - generic [ref=f2e1587]: 📖
+                  - generic [ref=f2e1588]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1589] [cursor=pointer]
+            - generic [ref=f2e1592]:
+              - text: قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّنْ لَّنَا مَا هِيَۙ اِنَّ الْبَقَرَ تَشٰبَهَ عَلَيْنَاۗ وَاِنَّآ اِنْ شَاۤءَ اللّٰهُ لَمُهْتَدُوْنَ
+              - generic [ref=f2e1593]: ۝٧٠
+            - paragraph [ref=f2e1594]: Qālud‘u lanā rabbaka yubayyil lanā mā hiy(a), innal-baqara tasyābaha ‘alainā, wa innā in syā'allāhu lamuhtadūn(a).
+            - paragraph [ref=f2e1595]: Mereka berkata, “Mohonkanlah kepada Tuhanmu untuk kami agar Dia menjelaskan kepada kami tentang (sapi) itu. (Karena) sesungguhnya sapi itu belum jelas bagi kami, dan jika Allah menghendakinya, niscaya kami mendapat petunjuk.”
+          - generic [ref=f2e1596]:
+            - generic [ref=f2e1597]:
+              - generic [ref=f2e1598]:
+                - generic [ref=f2e1599]: "71"
+                - generic [ref=f2e1600]: "QS. Al-Baqarah: 71"
+              - generic [ref=f2e1601]:
+                - button "Putar audio ayat 71" [ref=f2e1602] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1605] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1608] [cursor=pointer]:
+                  - generic [ref=f2e1609]: 📖
+                  - generic [ref=f2e1610]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1611] [cursor=pointer]
+            - generic [ref=f2e1614]:
+              - text: قَالَ اِنَّهٗ يَقُوْلُ اِنَّهَا بَقَرَةٌ لَّا ذَلُوْلٌ تُثِيْرُ الْاَرْضَ وَلَا تَسْقِى الْحَرْثَۚ مُسَلَّمَةٌ لَّاشِيَةَ فِيْهَا ۗ قَالُوا الْـٰٔنَ جِئْتَ بِالْحَقِّ فَذَبَحُوْهَا وَمَا كَادُوْا يَفْعَلُوْنَ ࣖ
+              - generic [ref=f2e1615]: ۝٧١
+            - paragraph [ref=f2e1616]: Qāla innahū yaqūlu innahā baqaratul lā żalūlun tuṡīrul-arḍa wa lā tasqil-ḥarṡ(a), musallamatul lā syiyata fīhā, qālul-'āna ji'ta bil-ḥaqqi fażabaḥūhā wa mā kādū yaf‘alūn(a).
+            - paragraph [ref=f2e1617]: Dia (Musa) menjawab, “Dia (Allah) berfirman bahwa (sapi) itu adalah sapi yang belum pernah dipakai untuk membajak tanah dan tidak (pula) untuk mengairi tanaman, sehat, dan tanpa belang.” Mereka berkata, “Sekarang barulah engkau menerangkan (hal) yang sebenarnya.” Lalu, mereka menyembelihnya, dan hampir saja mereka tidak melaksanakan (perintah) itu.
+          - generic [ref=f2e1618]:
+            - generic [ref=f2e1619]:
+              - generic [ref=f2e1620]:
+                - generic [ref=f2e1621]: "72"
+                - generic [ref=f2e1622]: "QS. Al-Baqarah: 72"
+              - generic [ref=f2e1623]:
+                - button "Putar audio ayat 72" [ref=f2e1624] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1627] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1630] [cursor=pointer]:
+                  - generic [ref=f2e1631]: 📖
+                  - generic [ref=f2e1632]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1633] [cursor=pointer]
+            - generic [ref=f2e1636]:
+              - text: وَاِذْ قَتَلْتُمْ نَفْسًا فَادّٰرَءْتُمْ فِيْهَا ۗ وَاللّٰهُ مُخْرِجٌ مَّا كُنْتُمْ تَكْتُمُوْنَ ۚ
+              - generic [ref=f2e1637]: ۝٧٢
+            - paragraph [ref=f2e1638]: Wa iż qultum nafsan faddāra'tum fīhā, wallāhu mukhrijum mā kuntum taktumūn(a).
+            - paragraph [ref=f2e1639]: (Ingatlah) ketika kamu membunuh seseorang lalu kamu saling tuduh tentang itu. Akan tetapi, Allah menyingkapkan apa yang selalu kamu sembunyikan.
+          - generic [ref=f2e1640]:
+            - generic [ref=f2e1641]:
+              - generic [ref=f2e1642]:
+                - generic [ref=f2e1643]: "73"
+                - generic [ref=f2e1644]: "QS. Al-Baqarah: 73"
+              - generic [ref=f2e1645]:
+                - button "Putar audio ayat 73" [ref=f2e1646] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1649] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1652] [cursor=pointer]:
+                  - generic [ref=f2e1653]: 📖
+                  - generic [ref=f2e1654]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1655] [cursor=pointer]
+            - generic [ref=f2e1658]:
+              - text: فَقُلْنَا اضْرِبُوْهُ بِبَعْضِهَاۗ كَذٰلِكَ يُحْيِ اللّٰهُ الْمَوْتٰى وَيُرِيْكُمْ اٰيٰتِهٖ لَعَلَّكُمْ تَعْقِلُوْنَ
+              - generic [ref=f2e1659]: ۝٧٣
+            - paragraph [ref=f2e1660]: Faqulnaḍribūhu biba‘ḍihā, każālika yuḥyillāhul-mautā wa yurīkum āyātihī la‘allakum ta‘qilūn(a).
+            - paragraph [ref=f2e1661]: Lalu, Kami berfirman, “Pukullah (mayat) itu dengan bagian dari (sapi) itu!” Demikianlah Allah menghidupkan (orang) yang telah mati, dan Dia memperlihatkan kepadamu tanda-tanda (kekuasaan-Nya) agar kamu mengerti.
+          - generic [ref=f2e1662]:
+            - generic [ref=f2e1663]:
+              - generic [ref=f2e1664]:
+                - generic [ref=f2e1665]: "74"
+                - generic [ref=f2e1666]: "QS. Al-Baqarah: 74"
+              - generic [ref=f2e1667]:
+                - button "Putar audio ayat 74" [ref=f2e1668] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1671] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1674] [cursor=pointer]:
+                  - generic [ref=f2e1675]: 📖
+                  - generic [ref=f2e1676]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1677] [cursor=pointer]
+            - generic [ref=f2e1680]:
+              - text: ثُمَّ قَسَتْ قُلُوْبُكُمْ مِّنْۢ بَعْدِ ذٰلِكَ فَهِيَ كَالْحِجَارَةِ اَوْ اَشَدُّ قَسْوَةً ۗ وَاِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْاَنْهٰرُ ۗ وَاِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَاۤءُ ۗوَاِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللّٰهِ ۗوَمَا اللّٰهُ بِغَافِلٍ عَمَّا تَعْمَلُوْنَ
+              - generic [ref=f2e1681]: ۝٧٤
+            - paragraph [ref=f2e1682]: Ṡumma qasat qulūbukum mim ba‘di żālika fahiya kal-ḥijārati au asyaddu qaswah(tan), wa inna minal-ḥijārati lamā yatafajjaru minhul-anhār(u), wa inna minhā lamā yasysyaqqaqu fayakhruju minhul-mā'(u), wa inna minhā lamā yahbiṭu min khasy-yatillāh(i), wa mallāhu bigāfilin ‘ammā ta‘malūn(a).
+            - paragraph [ref=f2e1683]: Setelah itu, hatimu menjadi keras sehingga ia (hatimu) seperti batu, bahkan lebih keras. Padahal, dari batu-batu itu pasti ada sungai-sungai yang (airnya) memancar. Ada pula yang terbelah, lalu keluarlah mata air darinya, dan ada lagi yang meluncur jatuh karena takut kepada Allah. Allah tidaklah lengah terhadap apa yang kamu kerjakan.
+          - generic [ref=f2e1684]:
+            - generic [ref=f2e1685]:
+              - generic [ref=f2e1686]:
+                - generic [ref=f2e1687]: "75"
+                - generic [ref=f2e1688]: "QS. Al-Baqarah: 75"
+              - generic [ref=f2e1689]:
+                - button "Putar audio ayat 75" [ref=f2e1690] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1693] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1696] [cursor=pointer]:
+                  - generic [ref=f2e1697]: 📖
+                  - generic [ref=f2e1698]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1699] [cursor=pointer]
+            - generic [ref=f2e1702]:
+              - text: ۞ اَفَتَطْمَعُوْنَ اَنْ يُّؤْمِنُوْا لَكُمْ وَقَدْ كَانَ فَرِيْقٌ مِّنْهُمْ يَسْمَعُوْنَ كَلَامَ اللّٰهِ ثُمَّ يُحَرِّفُوْنَهٗ مِنْۢ بَعْدِ مَا عَقَلُوْهُ وَهُمْ يَعْلَمُوْنَ
+              - generic [ref=f2e1703]: ۝٧٥
+            - paragraph [ref=f2e1704]: Afa taṭma‘ūna ay yu'minū lakum wa qad kāna farīqum minhum yasma‘ūna kalāmallāhi ṡumma yuḥarrifūnahū mim ba‘di mā ‘aqalūhu wa hum ya‘lamūn(a).
+            - paragraph [ref=f2e1705]: Maka, apakah kamu (muslimin) sangat mengharapkan mereka agar percaya kepadamu, sedangkan segolongan mereka mendengar firman Allah lalu mereka mengubahnya setelah memahaminya, padahal mereka mengetahui(-nya)?
+          - generic [ref=f2e1706]:
+            - generic [ref=f2e1707]:
+              - generic [ref=f2e1708]:
+                - generic [ref=f2e1709]: "76"
+                - generic [ref=f2e1710]: "QS. Al-Baqarah: 76"
+              - generic [ref=f2e1711]:
+                - button "Putar audio ayat 76" [ref=f2e1712] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1715] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1718] [cursor=pointer]:
+                  - generic [ref=f2e1719]: 📖
+                  - generic [ref=f2e1720]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1721] [cursor=pointer]
+            - generic [ref=f2e1724]:
+              - text: وَاِذَا لَقُوا الَّذِيْنَ اٰمَنُوْا قَالُوْٓا اٰمَنَّاۚ وَاِذَا خَلَا بَعْضُهُمْ اِلٰى بَعْضٍ قَالُوْٓا اَتُحَدِّثُوْنَهُمْ بِمَا فَتَحَ اللّٰهُ عَلَيْكُمْ لِيُحَاۤجُّوْكُمْ بِهٖ عِنْدَ رَبِّكُمْ ۗ اَفَلَا تَعْقِلُوْنَ
+              - generic [ref=f2e1725]: ۝٧٦
+            - paragraph [ref=f2e1726]: Wa iżā laqul-lażīna āmanū qālū āmannā, wa iżā khalā ba‘ḍuhum ilā ba‘ḍin qālū atuḥaddiṡūnahum bimā fataḥallāhu ‘alaikum liyuḥājjūkum bihī ‘inda rabbikum, afalā ta‘qilūn(a).
+            - paragraph [ref=f2e1727]: Apabila berjumpa dengan orang-orang yang beriman, mereka berkata, “Kami telah beriman.” Akan tetapi, apabila kembali kepada sesamanya, mereka bertanya, “Apakah akan kamu ceritakan kepada mereka apa yang telah diterangkan Allah kepadamu sehingga mereka dapat menyanggah kamu di hadapan Tuhanmu? Apakah kamu tidak mengerti?”
+          - generic [ref=f2e1728]:
+            - generic [ref=f2e1729]:
+              - generic [ref=f2e1730]:
+                - generic [ref=f2e1731]: "77"
+                - generic [ref=f2e1732]: "QS. Al-Baqarah: 77"
+              - generic [ref=f2e1733]:
+                - button "Putar audio ayat 77" [ref=f2e1734] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1737] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1740] [cursor=pointer]:
+                  - generic [ref=f2e1741]: 📖
+                  - generic [ref=f2e1742]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1743] [cursor=pointer]
+            - generic [ref=f2e1746]:
+              - text: اَوَلَا يَعْلَمُوْنَ اَنَّ اللّٰهَ يَعْلَمُ مَا يُسِرُّوْنَ وَمَا يُعْلِنُوْنَ
+              - generic [ref=f2e1747]: ۝٧٧
+            - paragraph [ref=f2e1748]: Awalā ya‘lamūna annallāha ya‘lamu mā yusirrūna wa mā yu‘linūn(a).
+            - paragraph [ref=f2e1749]: Tidakkah mereka tahu bahwa Allah mengetahui apa yang mereka sembunyikan dan apa yang mereka nyatakan?
+          - generic [ref=f2e1750]:
+            - generic [ref=f2e1751]:
+              - generic [ref=f2e1752]:
+                - generic [ref=f2e1753]: "78"
+                - generic [ref=f2e1754]: "QS. Al-Baqarah: 78"
+              - generic [ref=f2e1755]:
+                - button "Putar audio ayat 78" [ref=f2e1756] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1759] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1762] [cursor=pointer]:
+                  - generic [ref=f2e1763]: 📖
+                  - generic [ref=f2e1764]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1765] [cursor=pointer]
+            - generic [ref=f2e1768]:
+              - text: وَمِنْهُمْ اُمِّيُّوْنَ لَا يَعْلَمُوْنَ الْكِتٰبَ اِلَّآ اَمَانِيَّ وَاِنْ هُمْ اِلَّا يَظُنُّوْنَ
+              - generic [ref=f2e1769]: ۝٧٨
+            - paragraph [ref=f2e1770]: Wa minhum umiyyūna lā ya‘lamūnal-kitāba illā amāniyya wa in hum illā yaẓunnūn(a).
+            - paragraph [ref=f2e1771]: Di antara mereka ada yang umi (buta huruf), tidak memahami Kitab (Taurat), kecuali hanya berangan-angan dan mereka hanya menduga-duga.
+          - generic [ref=f2e1772]:
+            - generic [ref=f2e1773]:
+              - generic [ref=f2e1774]:
+                - generic [ref=f2e1775]: "79"
+                - generic [ref=f2e1776]: "QS. Al-Baqarah: 79"
+              - generic [ref=f2e1777]:
+                - button "Putar audio ayat 79" [ref=f2e1778] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1781] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1784] [cursor=pointer]:
+                  - generic [ref=f2e1785]: 📖
+                  - generic [ref=f2e1786]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1787] [cursor=pointer]
+            - generic [ref=f2e1790]:
+              - text: فَوَيْلٌ لِّلَّذِيْنَ يَكْتُبُوْنَ الْكِتٰبَ بِاَيْدِيْهِمْ ثُمَّ يَقُوْلُوْنَ هٰذَا مِنْ عِنْدِ اللّٰهِ لِيَشْتَرُوْا بِهٖ ثَمَنًا قَلِيْلًا ۗفَوَيْلٌ لَّهُمْ مِّمَّا كَتَبَتْ اَيْدِيْهِمْ وَوَيْلٌ لَّهُمْ مِّمَّا يَكْسِبُوْنَ
+              - generic [ref=f2e1791]: ۝٧٩
+            - paragraph [ref=f2e1792]: Fawailul lil-lażīna yaktubūnal-kitāba bi'aidīhim ṡumma yaqūlūna hāżā min ‘indillāhi liyasytarū bihī ṡamanan qalīlā(n), fawailul lahum mimmā katabat aidīhim wa wailul lahum mimmā yaksibūn(a).
+            - paragraph [ref=f2e1793]: Celakalah orang-orang yang menulis kitab dengan tangan mereka (sendiri), kemudian berkata, “Ini dari Allah,” (dengan maksud) untuk menjualnya dengan harga murah. Maka, celakalah mereka karena tulisan tangan mereka dan celakalah mereka karena apa yang mereka perbuat.
+          - generic [ref=f2e1794]:
+            - generic [ref=f2e1795]:
+              - generic [ref=f2e1796]:
+                - generic [ref=f2e1797]: "80"
+                - generic [ref=f2e1798]: "QS. Al-Baqarah: 80"
+              - generic [ref=f2e1799]:
+                - button "Putar audio ayat 80" [ref=f2e1800] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1803] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1806] [cursor=pointer]:
+                  - generic [ref=f2e1807]: 📖
+                  - generic [ref=f2e1808]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1809] [cursor=pointer]
+            - generic [ref=f2e1812]:
+              - text: وَقَالُوْا لَنْ تَمَسَّنَا النَّارُ اِلَّآ اَيَّامًا مَّعْدُوْدَةً ۗ قُلْ اَتَّخَذْتُمْ عِنْدَ اللّٰهِ عَهْدًا فَلَنْ يُّخْلِفَ اللّٰهُ عَهْدَهٗٓ اَمْ تَقُوْلُوْنَ عَلَى اللّٰهِ مَا لَا تَعْلَمُوْنَ
+              - generic [ref=f2e1813]: ۝٨٠
+            - paragraph [ref=f2e1814]: Wa qālū lan tamassanan-nāru illā ayyāmam ma‘dūdah (tan), qul attakhażtum ‘indallāhi ‘ahdan falay yukhlifallāhu ‘ahdahū am taqūlūna ‘alallāhi mā lā ta‘lamūn(a).
+            - paragraph [ref=f2e1815]: Mereka berkata, “Neraka tidak akan menyentuh kami, kecuali beberapa hari saja.” Katakanlah, “Sudahkah kamu menerima janji dari Allah sehingga Allah tidak akan mengingkari janji-Nya ataukah kamu berkata tentang Allah sesuatu yang tidak kamu ketahui?”
+          - generic [ref=f2e1816]:
+            - generic [ref=f2e1817]:
+              - generic [ref=f2e1818]:
+                - generic [ref=f2e1819]: "81"
+                - generic [ref=f2e1820]: "QS. Al-Baqarah: 81"
+              - generic [ref=f2e1821]:
+                - button "Putar audio ayat 81" [ref=f2e1822] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1825] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1828] [cursor=pointer]:
+                  - generic [ref=f2e1829]: 📖
+                  - generic [ref=f2e1830]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1831] [cursor=pointer]
+            - generic [ref=f2e1834]:
+              - text: بَلٰى مَنْ كَسَبَ سَيِّئَةً وَّاَحَاطَتْ بِهٖ خَطِيْۤـَٔتُهٗ فَاُولٰۤىِٕكَ اَصْحٰبُ النَّارِ ۚ هُمْ فِيْهَا خٰلِدُوْنَ
+              - generic [ref=f2e1835]: ۝٨١
+            - paragraph [ref=f2e1836]: Balā man kasaba sayyi'ataw wa aḥāṭat bihī khaṭī'atuhū fa ulā'ika aṣḥābun-nār(i), hum fīhā khālidūn(a).
+            - paragraph [ref=f2e1837]: Bukan demikian! Siapa yang berbuat keburukan dan dosanya telah menenggelamkannya, mereka itulah penghuni neraka. Mereka kekal di dalamnya.
+          - generic [ref=f2e1838]:
+            - generic [ref=f2e1839]:
+              - generic [ref=f2e1840]:
+                - generic [ref=f2e1841]: "82"
+                - generic [ref=f2e1842]: "QS. Al-Baqarah: 82"
+              - generic [ref=f2e1843]:
+                - button "Putar audio ayat 82" [ref=f2e1844] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1847] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1850] [cursor=pointer]:
+                  - generic [ref=f2e1851]: 📖
+                  - generic [ref=f2e1852]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1853] [cursor=pointer]
+            - generic [ref=f2e1856]:
+              - text: وَالَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ اُولٰۤىِٕكَ اَصْحٰبُ الْجَنَّةِ ۚ هُمْ فِيْهَا خٰلِدُوْنَ ࣖ
+              - generic [ref=f2e1857]: ۝٨٢
+            - paragraph [ref=f2e1858]: Wal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti ulā'ika aṣḥābul-jannah(ti), hum fīhā khālidūn(a).
+            - paragraph [ref=f2e1859]: Adapun orang-orang yang beriman dan beramal saleh, mereka itulah penghuni surga. Mereka kekal di dalamnya.
+          - generic [ref=f2e1860]:
+            - generic [ref=f2e1861]:
+              - generic [ref=f2e1862]:
+                - generic [ref=f2e1863]: "83"
+                - generic [ref=f2e1864]: "QS. Al-Baqarah: 83"
+              - generic [ref=f2e1865]:
+                - button "Putar audio ayat 83" [ref=f2e1866] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1869] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1872] [cursor=pointer]:
+                  - generic [ref=f2e1873]: 📖
+                  - generic [ref=f2e1874]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1875] [cursor=pointer]
+            - generic [ref=f2e1878]:
+              - text: وَاِذْ اَخَذْنَا مِيْثَاقَ بَنِيْٓ اِسْرَاۤءِيْلَ لَا تَعْبُدُوْنَ اِلَّا اللّٰهَ وَبِالْوَالِدَيْنِ اِحْسَانًا وَّذِى الْقُرْبٰى وَالْيَتٰمٰى وَالْمَسٰكِيْنِ وَقُوْلُوْا لِلنَّاسِ حُسْنًا وَّاَقِيْمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَۗ ثُمَّ تَوَلَّيْتُمْ اِلَّا قَلِيْلًا مِّنْكُمْ وَاَنْتُمْ مُّعْرِضُوْنَ
+              - generic [ref=f2e1879]: ۝٨٣
+            - paragraph [ref=f2e1880]: Wa iż akhażnā mīṡāqa banī isrā'īla lā ta‘budūna illallāha wa bil-wālidaini iḥsānaw wa żil-qurbā wal-yatāmā wal-masākīni wa qūlū lin-nāsi ḥusnaw wa aqīmuṣ-ṣalāta wa ātuz-zakāh(ta), ṡumma tawallaitum illā qalīlam minkum wa antum mu‘riḍūn(a).
+            - paragraph [ref=f2e1881]: (Ingatlah) ketika Kami mengambil perjanjian dari Bani Israil, “Janganlah kamu menyembah selain Allah, dan berbuatbaiklah kepada kedua orang tua, kerabat, anak-anak yatim, dan orang-orang miskin. Selain itu, bertutur katalah yang baik kepada manusia, laksanakanlah salat, dan tunaikanlah zakat.” Akan tetapi, kamu berpaling (mengingkarinya), kecuali sebagian kecil darimu, dan kamu (masih menjadi) pembangkang.
+          - generic [ref=f2e1882]:
+            - generic [ref=f2e1883]:
+              - generic [ref=f2e1884]:
+                - generic [ref=f2e1885]: "84"
+                - generic [ref=f2e1886]: "QS. Al-Baqarah: 84"
+              - generic [ref=f2e1887]:
+                - button "Putar audio ayat 84" [ref=f2e1888] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1891] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1894] [cursor=pointer]:
+                  - generic [ref=f2e1895]: 📖
+                  - generic [ref=f2e1896]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1897] [cursor=pointer]
+            - generic [ref=f2e1900]:
+              - text: وَاِذْ اَخَذْنَا مِيْثَاقَكُمْ لَا تَسْفِكُوْنَ دِمَاۤءَكُمْ وَلَا تُخْرِجُوْنَ اَنْفُسَكُمْ مِّنْ دِيَارِكُمْ ۖ ثُمَّ اَقْرَرْتُمْ وَاَنْتُمْ تَشْهَدُوْنَ
+              - generic [ref=f2e1901]: ۝٨٤
+            - paragraph [ref=f2e1902]: Wa iż akhażnā mīṡāqakum lā tasfikūna dimā'akum wa lā tukhrijūna anfusakum min diyārikum ṡumma aqrartum wa antum tasyhadūn(a).
+            - paragraph [ref=f2e1903]: (Ingatlah) ketika Kami mengambil perjanjianmu (agar) kamu tidak menumpahkan darahmu (membunuh orang) dan mengusir dirimu (saudara sebangsamu) dari kampung halamanmu. Kemudian, kamu berikrar dan bersaksi.
+          - generic [ref=f2e1904]:
+            - generic [ref=f2e1905]:
+              - generic [ref=f2e1906]:
+                - generic [ref=f2e1907]: "85"
+                - generic [ref=f2e1908]: "QS. Al-Baqarah: 85"
+              - generic [ref=f2e1909]:
+                - button "Putar audio ayat 85" [ref=f2e1910] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1913] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1916] [cursor=pointer]:
+                  - generic [ref=f2e1917]: 📖
+                  - generic [ref=f2e1918]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1919] [cursor=pointer]
+            - generic [ref=f2e1922]:
+              - text: ثُمَّ اَنْتُمْ هٰٓؤُلَاۤءِ تَقْتُلُوْنَ اَنْفُسَكُمْ وَتُخْرِجُوْنَ فَرِيْقًا مِّنْكُمْ مِّنْ دِيَارِهِمْۖ تَظٰهَرُوْنَ عَلَيْهِمْ بِالْاِثْمِ وَالْعُدْوَانِۗ وَاِنْ يَّأْتُوْكُمْ اُسٰرٰى تُفٰدُوْهُمْ وَهُوَ مُحَرَّمٌ عَلَيْكُمْ اِخْرَاجُهُمْ ۗ اَفَتُؤْمِنُوْنَ بِبَعْضِ الْكِتٰبِ وَتَكْفُرُوْنَ بِبَعْضٍۚ فَمَا جَزَاۤءُ مَنْ يَّفْعَلُ ذٰلِكَ مِنْكُمْ اِلَّا خِزْيٌ فِى الْحَيٰوةِ الدُّنْيَا ۚوَيَوْمَ الْقِيٰمَةِ يُرَدُّوْنَ اِلٰٓى اَشَدِّ الْعَذَابِۗ وَمَا اللّٰهُ بِغَافِلٍ عَمَّا تَعْمَلُوْنَ
+              - generic [ref=f2e1923]: ۝٨٥
+            - paragraph [ref=f2e1924]: Ṡumma antum hā'ulā'i taqtulūna anfusakum wa tukhrijūna farīqam minkum min diyārihim taẓāharūna ‘alaihim bil-iṡmi wal-‘udwān(i), wa iy ya'tūkum usārā tufādūhum wa huwa muḥarramun ‘alaikum ikhrājuhum, afa tu'minūna biba‘ḍil-kitābi wa takfurūna bi ba‘ḍ(in), famā jazā'u may yaf‘alu żālika minkum illā khizyun fil-ḥayātid-dun-yā, wa yaumal-qiyāmati yuraddūna ilā asyaddil-‘ażāb(i), wa mallāhu bigāfilin ‘ammā ta‘malūn(a).
+            - paragraph [ref=f2e1925]: Kemudian, kamu (Bani Israil) membunuh dirimu (sesamamu) dan mengusir segolongan darimu dari kampung halamannya. Kamu saling membantu (menghadapi) mereka dalam kejahatan dan permusuhan. Jika mereka datang kepadamu sebagai tawanan, kamu tebus mereka, padahal kamu dilarang mengusir mereka. Apakah kamu beriman pada sebagian Kitab (Taurat) dan ingkar pada sebagian (yang lain)? Maka, tidak ada balasan (yang pantas) bagi orang yang berbuat demikian di antaramu, selain kenistaan dalam kehidupan dunia dan pada hari Kiamat mereka dikembalikan pada azab yang paling berat. Allah tidak lengah terhadap apa yang kamu kerjakan.
+          - generic [ref=f2e1926]:
+            - generic [ref=f2e1927]:
+              - generic [ref=f2e1928]:
+                - generic [ref=f2e1929]: "86"
+                - generic [ref=f2e1930]: "QS. Al-Baqarah: 86"
+              - generic [ref=f2e1931]:
+                - button "Putar audio ayat 86" [ref=f2e1932] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1935] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1938] [cursor=pointer]:
+                  - generic [ref=f2e1939]: 📖
+                  - generic [ref=f2e1940]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1941] [cursor=pointer]
+            - generic [ref=f2e1944]:
+              - text: اُولٰۤىِٕكَ الَّذِيْنَ اشْتَرَوُا الْحَيٰوةَ الدُّنْيَا بِالْاٰخِرَةِ ۖ فَلَا يُخَفَّفُ عَنْهُمُ الْعَذَابُ وَلَا هُمْ يُنْصَرُوْنَ ࣖ
+              - generic [ref=f2e1945]: ۝٨٦
+            - paragraph [ref=f2e1946]: Ulā'ikal-lażīnasytarawul-ḥayātad-dun-yā bil-ākhirah(ti), falā yukhaffafu ‘anhumul-‘ażābu wa lā hum yunṣarūn(a).
+            - paragraph [ref=f2e1947]: Mereka itulah orang-orang yang membeli kehidupan dunia dengan (kehidupan) akhirat. Maka, azabnya tidak akan diringankan dan mereka tidak akan ditolong.
+          - generic [ref=f2e1948]:
+            - generic [ref=f2e1949]:
+              - generic [ref=f2e1950]:
+                - generic [ref=f2e1951]: "87"
+                - generic [ref=f2e1952]: "QS. Al-Baqarah: 87"
+              - generic [ref=f2e1953]:
+                - button "Putar audio ayat 87" [ref=f2e1954] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1957] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1960] [cursor=pointer]:
+                  - generic [ref=f2e1961]: 📖
+                  - generic [ref=f2e1962]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1963] [cursor=pointer]
+            - generic [ref=f2e1966]:
+              - text: وَلَقَدْ اٰتَيْنَا مُوْسَى الْكِتٰبَ وَقَفَّيْنَا مِنْۢ بَعْدِهٖ بِالرُّسُلِ ۖ وَاٰتَيْنَا عِيْسَى ابْنَ مَرْيَمَ الْبَيِّنٰتِ وَاَيَّدْنٰهُ بِرُوْحِ الْقُدُسِۗ اَفَكُلَّمَا جَاۤءَكُمْ رَسُوْلٌۢ بِمَا لَا تَهْوٰىٓ اَنْفُسُكُمُ اسْتَكْبَرْتُمْ ۚ فَفَرِيْقًا كَذَّبْتُمْ وَفَرِيْقًا تَقْتُلُوْنَ
+              - generic [ref=f2e1967]: ۝٨٧
+            - paragraph [ref=f2e1968]: Wa laqad ātainā mūsal-kitāba wa qaffainā mim ba‘dihī bir-rusul(i), wa ātainā ‘īsabna maryamal-bayyināti wa ayyadnāhu birūḥil-qudus(i), afakullamā jā'akum rasūlum bimā lā tahwā anfusukumustakbartum, fafarīqan każżabtum wa farīqan taqtulūn(a).
+            - paragraph [ref=f2e1969]: Sungguh, Kami benar-benar telah menganugerahkan Kitab (Taurat) kepada Musa dan Kami menyusulkan setelahnya rasul-rasul. Kami juga telah menganugerahkan kepada Isa, putra Maryam, bukti-bukti kebenaran, serta Kami perkuat dia dengan Ruhulkudus (Jibril). Mengapa setiap kali rasul datang kepadamu (membawa) sesuatu (pelajaran) yang tidak kamu inginkan, kamu menyombongkan diri? Lalu, sebagian(-nya) kamu dustakan dan sebagian (yang lain) kamu bunuh?
+          - generic [ref=f2e1970]:
+            - generic [ref=f2e1971]:
+              - generic [ref=f2e1972]:
+                - generic [ref=f2e1973]: "88"
+                - generic [ref=f2e1974]: "QS. Al-Baqarah: 88"
+              - generic [ref=f2e1975]:
+                - button "Putar audio ayat 88" [ref=f2e1976] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e1979] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e1982] [cursor=pointer]:
+                  - generic [ref=f2e1983]: 📖
+                  - generic [ref=f2e1984]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e1985] [cursor=pointer]
+            - generic [ref=f2e1988]:
+              - text: وَقَالُوْا قُلُوْبُنَا غُلْفٌ ۗ بَلْ لَّعَنَهُمُ اللّٰهُ بِكُفْرِهِمْ فَقَلِيْلًا مَّا يُؤْمِنُوْنَ
+              - generic [ref=f2e1989]: ۝٨٨
+            - paragraph [ref=f2e1990]: Wa qālū qulūbunā gulf(un), bal la‘anahumullāhu bikufrihim faqalīlam mā yu'minūn(a).
+            - paragraph [ref=f2e1991]: Mereka berkata, “Hati kami tertutup.” Tidak! Allah telah melaknat mereka itu karena keingkaran mereka, tetapi sedikit sekali mereka yang beriman.
+          - generic [ref=f2e1992]:
+            - generic [ref=f2e1993]:
+              - generic [ref=f2e1994]:
+                - generic [ref=f2e1995]: "89"
+                - generic [ref=f2e1996]: "QS. Al-Baqarah: 89"
+              - generic [ref=f2e1997]:
+                - button "Putar audio ayat 89" [ref=f2e1998] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2001] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2004] [cursor=pointer]:
+                  - generic [ref=f2e2005]: 📖
+                  - generic [ref=f2e2006]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2007] [cursor=pointer]
+            - generic [ref=f2e2010]:
+              - text: وَلَمَّا جَاۤءَهُمْ كِتٰبٌ مِّنْ عِنْدِ اللّٰهِ مُصَدِّقٌ لِّمَا مَعَهُمْۙ وَكَانُوْا مِنْ قَبْلُ يَسْتَفْتِحُوْنَ عَلَى الَّذِيْنَ كَفَرُوْاۚ فَلَمَّا جَاۤءَهُمْ مَّا عَرَفُوْا كَفَرُوْا بِهٖ ۖ فَلَعْنَةُ اللّٰهِ عَلَى الْكٰفِرِيْنَ
+              - generic [ref=f2e2011]: ۝٨٩
+            - paragraph [ref=f2e2012]: Wa lammā jā'akum kitābum min ‘indillāhi muṣaddiqul limā ma‘ahum, wa kānū min qablu yastaftiḥūna ‘alal-lażīna kafarū, falammā jā'ahum mā ‘arafū kafarū bih(ī), fala‘natullāhi ‘alal-kāfirīn(a).
+            - paragraph [ref=f2e2013]: Setelah sampai kepada mereka Kitab (Al-Qur’an) dari Allah yang membenarkan apa yang ada pada mereka, sedangkan sebelumnya mereka memohon kemenangan atas orang-orang kafir, ternyata setelah sampai kepada mereka apa yang telah mereka ketahui itu, mereka mengingkarinya. Maka, laknat Allahlah terhadap orang-orang yang ingkar.
+          - generic [ref=f2e2014]:
+            - generic [ref=f2e2015]:
+              - generic [ref=f2e2016]:
+                - generic [ref=f2e2017]: "90"
+                - generic [ref=f2e2018]: "QS. Al-Baqarah: 90"
+              - generic [ref=f2e2019]:
+                - button "Putar audio ayat 90" [ref=f2e2020] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2023] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2026] [cursor=pointer]:
+                  - generic [ref=f2e2027]: 📖
+                  - generic [ref=f2e2028]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2029] [cursor=pointer]
+            - generic [ref=f2e2032]:
+              - text: بِئْسَمَا اشْتَرَوْا بِهٖٓ اَنْفُسَهُمْ اَنْ يَّكْفُرُوْا بِمَآ اَنْزَلَ اللّٰهُ بَغْيًا اَنْ يُّنَزِّلَ اللّٰهُ مِنْ فَضْلِهٖ عَلٰى مَنْ يَّشَاۤءُ مِنْ عِبَادِهٖ ۚ فَبَاۤءُوْ بِغَضَبٍ عَلٰى غَضَبٍۗ وَلِلْكٰفِرِيْنَ عَذَابٌ مُّهِيْنٌ
+              - generic [ref=f2e2033]: ۝٩٠
+            - paragraph [ref=f2e2034]: Bi'samasytarau bihī anfusahum ay yakfurū bimā anzalallāhu bagyan ay yunazzilallāhu min faḍlihī ‘alā may yasyā'u min ‘ibādih(ī), fabā'ū bigaḍabin ‘alā gaḍab(in), wa lil-kāfirīna ‘ażābum muhīn(un).
+            - paragraph [ref=f2e2035]: Buruk sekali (perbuatan) mereka menjual dirinya dengan mengingkari apa yang diturunkan Allah karena dengki bahwa Allah menurunkan karunia-Nya kepada siapa yang Dia kehendaki di antara hamba-hamba-Nya. Oleh karena itu, mereka menanggung kemurkaan demi kemurkaan. Kepada orang-orang kafir (ditimpakan) azab yang menghinakan.
+          - generic [ref=f2e2036]:
+            - generic [ref=f2e2037]:
+              - generic [ref=f2e2038]:
+                - generic [ref=f2e2039]: "91"
+                - generic [ref=f2e2040]: "QS. Al-Baqarah: 91"
+              - generic [ref=f2e2041]:
+                - button "Putar audio ayat 91" [ref=f2e2042] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2045] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2048] [cursor=pointer]:
+                  - generic [ref=f2e2049]: 📖
+                  - generic [ref=f2e2050]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2051] [cursor=pointer]
+            - generic [ref=f2e2054]:
+              - text: وَاِذَا قِيْلَ لَهُمْ اٰمِنُوْا بِمَآ اَنْزَلَ اللّٰهُ قَالُوْا نُؤْمِنُ بِمَآ اُنْزِلَ عَلَيْنَا وَيَكْفُرُوْنَ بِمَا وَرَاۤءَهٗ وَهُوَ الْحَقُّ مُصَدِّقًا لِّمَا مَعَهُمْ ۗ قُلْ فَلِمَ تَقْتُلُوْنَ اَنْۢبِيَاۤءَ اللّٰهِ مِنْ قَبْلُ اِنْ كُنْتُمْ مُّؤْمِنِيْنَ
+              - generic [ref=f2e2055]: ۝٩١
+            - paragraph [ref=f2e2056]: Wa iżā qīla lahum āminū bimā anzalallāhu qālū nu'minu bimā unzila ‘alainā wa yakfurūna bimā warā'ah(ū), wa huwal-ḥaqqu muṣaddiqal limā ma‘ahum, qul falima taqtulūna ambiyā'allāhi min qablu in kuntum mu'minīn(a).
+            - paragraph [ref=f2e2057]: Apabila dikatakan kepada mereka, “Berimanlah pada apa yang diturunkan Allah (Al-Qur’an),” mereka menjawab, “Kami beriman pada apa yang diturunkan kepada kami.” Mereka ingkar pada apa yang setelahnya, padahal (Al-Qur’an) itu adalah kebenaran yang membenarkan apa yang ada pada mereka. Katakanlah (Nabi Muhammad), “Mengapa kamu dahulu membunuh nabi-nabi Allah jika kamu orang-orang mukmin?”
+          - generic [ref=f2e2058]:
+            - generic [ref=f2e2059]:
+              - generic [ref=f2e2060]:
+                - generic [ref=f2e2061]: "92"
+                - generic [ref=f2e2062]: "QS. Al-Baqarah: 92"
+              - generic [ref=f2e2063]:
+                - button "Putar audio ayat 92" [ref=f2e2064] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2067] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2070] [cursor=pointer]:
+                  - generic [ref=f2e2071]: 📖
+                  - generic [ref=f2e2072]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2073] [cursor=pointer]
+            - generic [ref=f2e2076]:
+              - text: ۞ وَلَقَدْ جَاۤءَكُمْ مُّوْسٰى بِالْبَيِّنٰتِ ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِنْۢ بَعْدِهٖ وَاَنْتُمْ ظٰلِمُوْنَ
+              - generic [ref=f2e2077]: ۝٩٢
+            - paragraph [ref=f2e2078]: Wa laqad jā'akum mūsā bil-bayyināti ṡummattakhażtumul-‘ijla mim ba‘dihī wa antum ẓālimūn(a).
+            - paragraph [ref=f2e2079]: Sungguh, Musa benar-benar telah datang kepadamu dengan bukti-bukti kebenaran. Kemudian, kamu mengambil (patung) anak sapi (sebagai sembahan) setelah (kepergian)-nya dan kamu (menjadi) orang-orang zalim.
+          - generic [ref=f2e2080]:
+            - generic [ref=f2e2081]:
+              - generic [ref=f2e2082]:
+                - generic [ref=f2e2083]: "93"
+                - generic [ref=f2e2084]: "QS. Al-Baqarah: 93"
+              - generic [ref=f2e2085]:
+                - button "Putar audio ayat 93" [ref=f2e2086] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2089] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2092] [cursor=pointer]:
+                  - generic [ref=f2e2093]: 📖
+                  - generic [ref=f2e2094]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2095] [cursor=pointer]
+            - generic [ref=f2e2098]:
+              - text: وَاِذْ اَخَذْنَا مِيْثَاقَكُمْ وَرَفَعْنَا فَوْقَكُمُ الطُّوْرَۗ خُذُوْا مَآ اٰتَيْنٰكُمْ بِقُوَّةٍ وَّاسْمَعُوْا ۗ قَالُوْا سَمِعْنَا وَعَصَيْنَا وَاُشْرِبُوْا فِيْ قُلُوْبِهِمُ الْعِجْلَ بِكُفْرِهِمْ ۗ قُلْ بِئْسَمَا يَأْمُرُكُمْ بِهٖٓ اِيْمَانُكُمْ اِنْ كُنْتُمْ مُّؤْمِنِيْنَ
+              - generic [ref=f2e2099]: ۝٩٣
+            - paragraph [ref=f2e2100]: Wa iż akhażnā mīṡāqakum wa rafa‘nā fauqakumuṭ-ṭūr(a), khużū mā ātainākum biquwwatiw wasma‘ū, qālū sami‘nā wa ‘aṣainā, wa usyribū fī qulūbihimul-‘ijla bikufrihim, qul bi'samā ya'murukum bihī īmānukum in kuntum mu'minīn(a).
+            - paragraph [ref=f2e2101]: (Ingatlah) ketika Kami mengambil janjimu dan Kami angkat gunung (Sinai) di atasmu (seraya berfirman), “Pegang teguhlah apa yang Kami berikan kepadamu dan dengarkanlah!” Mereka menjawab, “Kami mendengarkannya, tetapi kami tidak menaatinya.” Diresapkanlah ke dalam hati mereka itu (kecintaan menyembah patung) anak sapi karena kekufuran mereka. Katakanlah, “Sangat buruk apa yang diperintahkan oleh keimananmu kepadamu jika kamu orang-orang mukmin!”
+          - generic [ref=f2e2102]:
+            - generic [ref=f2e2103]:
+              - generic [ref=f2e2104]:
+                - generic [ref=f2e2105]: "94"
+                - generic [ref=f2e2106]: "QS. Al-Baqarah: 94"
+              - generic [ref=f2e2107]:
+                - button "Putar audio ayat 94" [ref=f2e2108] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2111] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2114] [cursor=pointer]:
+                  - generic [ref=f2e2115]: 📖
+                  - generic [ref=f2e2116]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2117] [cursor=pointer]
+            - generic [ref=f2e2120]:
+              - text: قُلْ اِنْ كَانَتْ لَكُمُ الدَّارُ الْاٰخِرَةُ عِنْدَ اللّٰهِ خَالِصَةً مِّنْ دُوْنِ النَّاسِ فَتَمَنَّوُا الْمَوْتَ اِنْ كُنْتُمْ صٰدِقِيْنَ
+              - generic [ref=f2e2121]: ۝٩٤
+            - paragraph [ref=f2e2122]: Qul in kānat lakumud-dārul-ākhiratu ‘indallāhi khāliṣatam min dūnin-nāsi fatamannawul-mauta in kuntum ṣādiqīn(a).
+            - paragraph [ref=f2e2123]: Katakanlah (Nabi Muhammad), “Jika negeri akhirat di sisi Allah khusus untukmu, bukan untuk orang lain, mintalah kematian jika kamu orang-orang benar.”
+          - generic [ref=f2e2124]:
+            - generic [ref=f2e2125]:
+              - generic [ref=f2e2126]:
+                - generic [ref=f2e2127]: "95"
+                - generic [ref=f2e2128]: "QS. Al-Baqarah: 95"
+              - generic [ref=f2e2129]:
+                - button "Putar audio ayat 95" [ref=f2e2130] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2133] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2136] [cursor=pointer]:
+                  - generic [ref=f2e2137]: 📖
+                  - generic [ref=f2e2138]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2139] [cursor=pointer]
+            - generic [ref=f2e2142]:
+              - text: وَلَنْ يَّتَمَنَّوْهُ اَبَدًاۢ بِمَا قَدَّمَتْ اَيْدِيْهِمْ ۗ وَاللّٰهُ عَلِيْمٌ ۢ بِالظّٰلِمِيْنَ
+              - generic [ref=f2e2143]: ۝٩٥
+            - paragraph [ref=f2e2144]: Wa lay yatamannauhu abadam bima qaddamat aidīhim, wallāhu ‘alīmum biẓ-ẓālimīn(a).
+            - paragraph [ref=f2e2145]: Akan tetapi, mereka tidak akan menginginkan kematian itu sama sekali karena (dosa-dosa) yang telah dilakukan oleh tangan-tangan mereka. Allah Maha Mengetahui orang-orang zalim.
+          - generic [ref=f2e2146]:
+            - generic [ref=f2e2147]:
+              - generic [ref=f2e2148]:
+                - generic [ref=f2e2149]: "96"
+                - generic [ref=f2e2150]: "QS. Al-Baqarah: 96"
+              - generic [ref=f2e2151]:
+                - button "Putar audio ayat 96" [ref=f2e2152] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2155] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2158] [cursor=pointer]:
+                  - generic [ref=f2e2159]: 📖
+                  - generic [ref=f2e2160]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2161] [cursor=pointer]
+            - generic [ref=f2e2164]:
+              - text: وَلَتَجِدَنَّهُمْ اَحْرَصَ النَّاسِ عَلٰى حَيٰوةٍ ۛوَمِنَ الَّذِيْنَ اَشْرَكُوْا ۛيَوَدُّ اَحَدُهُمْ لَوْ يُعَمَّرُ اَلْفَ سَنَةٍۚ وَمَا هُوَ بِمُزَحْزِحِهٖ مِنَ الْعَذَابِ اَنْ يُّعَمَّرَۗ وَاللّٰهُ بَصِيْرٌۢ بِمَا يَعْمَلُوْنَ ࣖ
+              - generic [ref=f2e2165]: ۝٩٦
+            - paragraph [ref=f2e2166]: Wa latajidannahum aḥraṣan-nāsi ‘alā ḥayāh(tin), wa minal-lażīna asyrakū, yawaddu aḥaduhum lau yu‘ammaru alfa sanah(tin), wa mā huwa bi muzaḥziḥihī minal-‘ażābi ay yu‘ammar(a), wallāhu baṣīrum bimā ya‘malūn(a).
+            - paragraph [ref=f2e2167]: Engkau (Nabi Muhammad) sungguh-sungguh akan mendapati mereka (orang-orang Yahudi) sebagai manusia yang paling tamak akan kehidupan (dunia), bahkan (lebih tamak) daripada orang-orang musyrik. Tiap-tiap orang (dari) mereka ingin diberi umur seribu tahun, padahal umur panjang itu tidak akan menjauhkan mereka dari azab. Allah Maha Melihat apa yang mereka kerjakan.
+          - generic [ref=f2e2168]:
+            - generic [ref=f2e2169]:
+              - generic [ref=f2e2170]:
+                - generic [ref=f2e2171]: "97"
+                - generic [ref=f2e2172]: "QS. Al-Baqarah: 97"
+              - generic [ref=f2e2173]:
+                - button "Putar audio ayat 97" [ref=f2e2174] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2177] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2180] [cursor=pointer]:
+                  - generic [ref=f2e2181]: 📖
+                  - generic [ref=f2e2182]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2183] [cursor=pointer]
+            - generic [ref=f2e2186]:
+              - text: قُلْ مَنْ كَانَ عَدُوًّا لِّجِبْرِيْلَ فَاِنَّهٗ نَزَّلَهٗ عَلٰى قَلْبِكَ بِاِذْنِ اللّٰهِ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ وَهُدًى وَّبُشْرٰى لِلْمُؤْمِنِيْنَ
+              - generic [ref=f2e2187]: ۝٩٧
+            - paragraph [ref=f2e2188]: Qul man kāna ‘aduwwal lijibrīla fa'innahū nazzalahū ‘alā qalbika bi iżnillāhi muṣaddiqal limā baina yadaihi wa hudaw wa busyrā lil-mu'minīn(a).
+            - paragraph [ref=f2e2189]: Katakanlah (Nabi Muhammad), “Siapa yang menjadi musuh Jibril?” Padahal, dialah yang telah menurunkan (Al-Qur’an) ke dalam hatimu dengan izin Allah sebagai pembenaran terhadap apa (kitab-kitab) yang terdahulu, dan petunjuk serta berita gembira bagi orang-orang beriman.”
+          - generic [ref=f2e2190]:
+            - generic [ref=f2e2191]:
+              - generic [ref=f2e2192]:
+                - generic [ref=f2e2193]: "98"
+                - generic [ref=f2e2194]: "QS. Al-Baqarah: 98"
+              - generic [ref=f2e2195]:
+                - button "Putar audio ayat 98" [ref=f2e2196] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2199] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2202] [cursor=pointer]:
+                  - generic [ref=f2e2203]: 📖
+                  - generic [ref=f2e2204]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2205] [cursor=pointer]
+            - generic [ref=f2e2208]:
+              - text: مَنْ كَانَ عَدُوًّا لِّلّٰهِ وَمَلٰۤىِٕكَتِهٖ وَرُسُلِهٖ وَجِبْرِيْلَ وَمِيْكٰىلَ فَاِنَّ اللّٰهَ عَدُوٌّ لِّلْكٰفِرِيْنَ
+              - generic [ref=f2e2209]: ۝٩٨
+            - paragraph [ref=f2e2210]: Man kāna ‘aduwwal lillāhi wa malā'ikatihī wa rusulihī wa jibrīla wa mīkāla fa innallāha ‘aduwwul lil-kāfirīn(a).
+            - paragraph [ref=f2e2211]: Siapa yang menjadi musuh Allah, malaikat-malaikat-Nya, rasul-rasul-Nya, Jibril, dan Mikail, sesungguhnya Allah adalah musuh orang-orang kafir.
+          - generic [ref=f2e2212]:
+            - generic [ref=f2e2213]:
+              - generic [ref=f2e2214]:
+                - generic [ref=f2e2215]: "99"
+                - generic [ref=f2e2216]: "QS. Al-Baqarah: 99"
+              - generic [ref=f2e2217]:
+                - button "Putar audio ayat 99" [ref=f2e2218] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2221] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2224] [cursor=pointer]:
+                  - generic [ref=f2e2225]: 📖
+                  - generic [ref=f2e2226]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2227] [cursor=pointer]
+            - generic [ref=f2e2230]:
+              - text: وَلَقَدْ اَنْزَلْنَآ اِلَيْكَ اٰيٰتٍۢ بَيِّنٰتٍۚ وَمَا يَكْفُرُ بِهَآ اِلَّا الْفٰسِقُوْنَ
+              - generic [ref=f2e2231]: ۝٩٩
+            - paragraph [ref=f2e2232]: Wa laqad anzalnā ilaika āyātim bayyināt(in), wa mā yakfuru bihā illal-fāsiqūn(a).
+            - paragraph [ref=f2e2233]: Sungguh, Kami benar-benar telah menurunkan ayat-ayat yang jelas kepadamu (Nabi Muhammad), dan tidaklah ada yang mengingkarinya selain orang-orang fasik.
+          - generic [ref=f2e2234]:
+            - generic [ref=f2e2235]:
+              - generic [ref=f2e2236]:
+                - generic [ref=f2e2237]: "100"
+                - generic [ref=f2e2238]: "QS. Al-Baqarah: 100"
+              - generic [ref=f2e2239]:
+                - button "Putar audio ayat 100" [ref=f2e2240] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2243] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2246] [cursor=pointer]:
+                  - generic [ref=f2e2247]: 📖
+                  - generic [ref=f2e2248]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2249] [cursor=pointer]
+            - generic [ref=f2e2252]:
+              - text: اَوَكُلَّمَا عٰهَدُوْا عَهْدًا نَّبَذَهٗ فَرِيْقٌ مِّنْهُمْ ۗ بَلْ اَكْثَرُهُمْ لَا يُؤْمِنُوْنَ
+              - generic [ref=f2e2253]: ۝١٠٠
+            - paragraph [ref=f2e2254]: Awa kullamā ‘āhadū ‘ahdan nabażahū farīqum minhum, bal akṡaruhum lā yu'minūn(a).
+            - paragraph [ref=f2e2255]: Mengapa setiap kali mereka mengikat janji, sekelompok mereka melanggarnya? Bahkan, sebagian besar mereka tidak beriman.
+          - generic [ref=f2e2256]:
+            - generic [ref=f2e2257]:
+              - generic [ref=f2e2258]:
+                - generic [ref=f2e2259]: "101"
+                - generic [ref=f2e2260]: "QS. Al-Baqarah: 101"
+              - generic [ref=f2e2261]:
+                - button "Putar audio ayat 101" [ref=f2e2262] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2265] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2268] [cursor=pointer]:
+                  - generic [ref=f2e2269]: 📖
+                  - generic [ref=f2e2270]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2271] [cursor=pointer]
+            - generic [ref=f2e2274]:
+              - text: وَلَمَّا جَاۤءَهُمْ رَسُوْلٌ مِّنْ عِنْدِ اللّٰهِ مُصَدِّقٌ لِّمَا مَعَهُمْ نَبَذَ فَرِيْقٌ مِّنَ الَّذِيْنَ اُوْتُوا الْكِتٰبَۙ كِتٰبَ اللّٰهِ وَرَاۤءَ ظُهُوْرِهِمْ كَاَنَّهُمْ لَا يَعْلَمُوْنَۖ
+              - generic [ref=f2e2275]: ۝١٠١
+            - paragraph [ref=f2e2276]: Wa lammā jā'ahum rasūlum min ‘indillāhi muṣaddiqul limā ma‘ahum nabaża farīqum minal-lażīna ūtul-kitāb(a), kitāballāhi warā'a ẓuhūrihim ka'annahum lā ya‘lamūn(a).
+            - paragraph [ref=f2e2277]: Setelah datang kepada mereka Rasul (Nabi Muhammad) dari Allah yang membenarkan apa yang ada pada mereka, sebagian orang yang diberi Kitab (Taurat) melemparkan Kitab Allah itu ke belakang punggung (tidak menggubrisnya) seakan-akan mereka tidak tahu.
+          - generic [ref=f2e2278]:
+            - generic [ref=f2e2279]:
+              - generic [ref=f2e2280]:
+                - generic [ref=f2e2281]: "102"
+                - generic [ref=f2e2282]: "QS. Al-Baqarah: 102"
+              - generic [ref=f2e2283]:
+                - button "Putar audio ayat 102" [ref=f2e2284] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2287] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2290] [cursor=pointer]:
+                  - generic [ref=f2e2291]: 📖
+                  - generic [ref=f2e2292]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2293] [cursor=pointer]
+            - generic [ref=f2e2296]:
+              - text: وَاتَّبَعُوْا مَا تَتْلُوا الشَّيٰطِيْنُ عَلٰى مُلْكِ سُلَيْمٰنَ ۚ وَمَا كَفَرَ سُلَيْمٰنُ وَلٰكِنَّ الشَّيٰطِيْنَ كَفَرُوْا يُعَلِّمُوْنَ النَّاسَ السِّحْرَ وَمَآ اُنْزِلَ عَلَى الْمَلَكَيْنِ بِبَابِلَ هَارُوْتَ وَمَارُوْتَ ۗ وَمَا يُعَلِّمٰنِ مِنْ اَحَدٍ حَتّٰى يَقُوْلَآ اِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ ۗ فَيَتَعَلَّمُوْنَ مِنْهُمَا مَا يُفَرِّقُوْنَ بِهٖ بَيْنَ الْمَرْءِ وَزَوْجِهٖ ۗ وَمَا هُمْ بِضَاۤرِّيْنَ بِهٖ مِنْ اَحَدٍ اِلَّا بِاِذْنِ اللّٰهِ ۗ وَيَتَعَلَّمُوْنَ مَا يَضُرُّهُمْ وَلَا يَنْفَعُهُمْ ۗ وَلَقَدْ عَلِمُوْا لَمَنِ اشْتَرٰىهُ مَا لَهٗ فِى الْاٰخِرَةِ مِنْ خَلَاقٍ ۗ وَلَبِئْسَ مَاشَرَوْا بِهٖٓ اَنْفُسَهُمْ ۗ لَوْ كَانُوْا يَعْلَمُوْنَ
+              - generic [ref=f2e2297]: ۝١٠٢
+            - paragraph [ref=f2e2298]: Wattaba‘ū mā tatlusy-syayāṭīnu ‘alā mulki sulaimān(a), wa mā kafara sulaimānu wa lākinnnasy-syayāṭīna kafarū yu‘allimūnan-nāsas siḥr(a), wa mā unzila ‘alal-malakaini bibābila hārūta wa mārūt(a), wa mā yu‘allimāni min aḥadin ḥattā yaqūlā innamā naḥnu fitnatun falā takfur, fayata‘allamūna minhumā mā yufarriqūna bihī bainal-mar'i wa zaujih(ī), wa mā hum biḍarrīna bihī min aḥadin illā bi'iżnillāh(i), wa yata‘allamūna mā yaḍurruhum wa lā yanfa‘uhum, wa laqad ‘alimū lamanisytarāhu mā lahū fil-ākhirati min khalāq(in), wa labi'sa mā syarau bihī anfusahum, lau kānū ya‘lamūn(a).
+            - paragraph [ref=f2e2299]: Mereka mengikuti apa yang dibaca oleh setan-setan pada masa Kerajaan Sulaiman. Sulaiman itu tidak kufur, tetapi setan-setan itulah yang kufur. Mereka mengajarkan sihir kepada manusia dan apa yang diturunkan kepada dua malaikat di negeri Babilonia, yaitu Harut dan Marut. Padahal, keduanya tidak mengajarkan sesuatu kepada seseorang sebelum mengatakan, “Sesungguhnya kami hanyalah fitnah (cobaan bagimu) oleh sebab itu janganlah kufur!” Maka, mereka mempelajari dari keduanya (malaikat itu) apa yang (dapat) memisahkan antara seorang (suami) dan istrinya. Mereka tidak akan dapat mencelakakan seseorang dengan (sihir)-nya, kecuali dengan izin Allah. Mereka mempelajari sesuatu yang mencelakakan dan tidak memberi manfaat kepada mereka. Sungguh, mereka benar-benar sudah mengetahui bahwa siapa yang membeli (menggunakan sihir) itu niscaya tidak akan mendapat keuntungan di akhirat. Sungguh, buruk sekali perbuatan mereka yang menjual dirinya dengan sihir jika mereka mengetahui(-nya).
+          - generic [ref=f2e2300]:
+            - generic [ref=f2e2301]:
+              - generic [ref=f2e2302]:
+                - generic [ref=f2e2303]: "103"
+                - generic [ref=f2e2304]: "QS. Al-Baqarah: 103"
+              - generic [ref=f2e2305]:
+                - button "Putar audio ayat 103" [ref=f2e2306] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2309] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2312] [cursor=pointer]:
+                  - generic [ref=f2e2313]: 📖
+                  - generic [ref=f2e2314]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2315] [cursor=pointer]
+            - generic [ref=f2e2318]:
+              - text: وَلَوْ اَنَّهُمْ اٰمَنُوْا وَاتَّقَوْا لَمَثُوْبَةٌ مِّنْ عِنْدِ اللّٰهِ خَيْرٌ ۗ لَوْ كَانُوْا يَعْلَمُوْنَ ࣖ
+              - generic [ref=f2e2319]: ۝١٠٣
+            - paragraph [ref=f2e2320]: Wa lau annahum āmanū wattaqau lamaṡūbatum min ‘indillāhi khair(un), lau kānū ya‘lamūn(a).
+            - paragraph [ref=f2e2321]: Seandainya mereka benar-benar beriman dan bertakwa, pahala dari Allah pasti lebih baik, seandainya mereka mengetahui(-nya).
+          - generic [ref=f2e2322]:
+            - generic [ref=f2e2323]:
+              - generic [ref=f2e2324]:
+                - generic [ref=f2e2325]: "104"
+                - generic [ref=f2e2326]: "QS. Al-Baqarah: 104"
+              - generic [ref=f2e2327]:
+                - button "Putar audio ayat 104" [ref=f2e2328] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2331] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2334] [cursor=pointer]:
+                  - generic [ref=f2e2335]: 📖
+                  - generic [ref=f2e2336]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2337] [cursor=pointer]
+            - generic [ref=f2e2340]:
+              - text: يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تَقُوْلُوْا رَاعِنَا وَقُوْلُوا انْظُرْنَا وَاسْمَعُوْا وَلِلْكٰفِرِيْنَ عَذَابٌ اَلِيْمٌ
+              - generic [ref=f2e2341]: ۝١٠٤
+            - paragraph [ref=f2e2342]: Yā ayyuhal-lażīna āmanū lā taqūlū rā‘inā wa qūlunẓurnā wasma‘ū wa lil-kāfirīna ‘ażābun alīm(un).
+            - paragraph [ref=f2e2343]: Wahai orang-orang yang beriman, janganlah kamu katakan, “Rā‘inā.” Akan tetapi, katakanlah, “Unẓurnā” dan dengarkanlah. Orang-orang kafir akan mendapat azab yang pedih.
+          - generic [ref=f2e2344]:
+            - generic [ref=f2e2345]:
+              - generic [ref=f2e2346]:
+                - generic [ref=f2e2347]: "105"
+                - generic [ref=f2e2348]: "QS. Al-Baqarah: 105"
+              - generic [ref=f2e2349]:
+                - button "Putar audio ayat 105" [ref=f2e2350] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2353] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2356] [cursor=pointer]:
+                  - generic [ref=f2e2357]: 📖
+                  - generic [ref=f2e2358]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2359] [cursor=pointer]
+            - generic [ref=f2e2362]:
+              - text: مَا يَوَدُّ الَّذِيْنَ كَفَرُوْا مِنْ اَهْلِ الْكِتٰبِ وَلَا الْمُشْرِكِيْنَ اَنْ يُّنَزَّلَ عَلَيْكُمْ مِّنْ خَيْرٍ مِّنْ رَّبِّكُمْ ۗ وَاللّٰهُ يَخْتَصُّ بِرَحْمَتِهٖ مَنْ يَّشَاۤءُ ۗ وَاللّٰهُ ذُو الْفَضْلِ الْعَظِيْمِ
+              - generic [ref=f2e2363]: ۝١٠٥
+            - paragraph [ref=f2e2364]: Mā yawaddul-lażīna kafarū min ahlil-kitābi wa lal-musyrikīna ay yunazzila ‘alaikum min khairim mir rabbikum, wallāhu yakhtaṣṣu biraḥmatihī may yasyā'(u), wallāhu żul faḍlil-‘aẓīm(i).
+            - paragraph [ref=f2e2365]: Orang-orang kafir dari golongan Ahlulkitab dan orang-orang musyrik tidak menginginkan diturunkannya kepadamu suatu kebaikan dari Tuhanmu. Akan tetapi, secara khusus Allah memberikan rahmat-Nya kepada orang yang Dia kehendaki. Allah pemilik karunia yang besar.
+          - generic [ref=f2e2366]:
+            - generic [ref=f2e2367]:
+              - generic [ref=f2e2368]:
+                - generic [ref=f2e2369]: "106"
+                - generic [ref=f2e2370]: "QS. Al-Baqarah: 106"
+              - generic [ref=f2e2371]:
+                - button "Putar audio ayat 106" [ref=f2e2372] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2375] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2378] [cursor=pointer]:
+                  - generic [ref=f2e2379]: 📖
+                  - generic [ref=f2e2380]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2381] [cursor=pointer]
+            - generic [ref=f2e2384]:
+              - text: ۞ مَا نَنْسَخْ مِنْ اٰيَةٍ اَوْ نُنْسِهَا نَأْتِ بِخَيْرٍ مِّنْهَآ اَوْ مِثْلِهَا ۗ اَلَمْ تَعْلَمْ اَنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ
+              - generic [ref=f2e2385]: ۝١٠٦
+            - paragraph [ref=f2e2386]: Mā nansakh min āyatin au nunsihā na'ti bi khairim minhā au miṡlihā, alam ta‘lam annallāha ‘alā kulli syai'in qadīr(un).
+            - paragraph [ref=f2e2387]: Ayat yang Kami nasakh (batalkan) atau Kami jadikan (manusia) lupa padanya, pasti Kami ganti dengan yang lebih baik atau yang sebanding dengannya. Apakah engkau tidak mengetahui bahwa Allah Maha Kuasa atas segala sesuatu?
+          - generic [ref=f2e2388]:
+            - generic [ref=f2e2389]:
+              - generic [ref=f2e2390]:
+                - generic [ref=f2e2391]: "107"
+                - generic [ref=f2e2392]: "QS. Al-Baqarah: 107"
+              - generic [ref=f2e2393]:
+                - button "Putar audio ayat 107" [ref=f2e2394] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2397] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2400] [cursor=pointer]:
+                  - generic [ref=f2e2401]: 📖
+                  - generic [ref=f2e2402]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2403] [cursor=pointer]
+            - generic [ref=f2e2406]:
+              - text: اَلَمْ تَعْلَمْ اَنَّ اللّٰهَ لَهٗ مُلْكُ السَّمٰوٰتِ وَالْاَرْضِ ۗ وَمَا لَكُمْ مِّنْ دُوْنِ اللّٰهِ مِنْ وَّلِيٍّ وَّلَا نَصِيْرٍ
+              - generic [ref=f2e2407]: ۝١٠٧
+            - paragraph [ref=f2e2408]: Alam ta‘lam annallāha lahū mulkus-samāwāti wal arḍ(i), wa mā lakum min dūnillāhi miw waliyyiw wa lā naṣīr(in).
+            - paragraph [ref=f2e2409]: Apakah engkau tidak mengetahui bahwa Allah memiliki kerajaan langit dan bumi? (Ketahuilah bahwa) tidak ada bagimu pelindung dan penolong selain Allah.
+          - generic [ref=f2e2410]:
+            - generic [ref=f2e2411]:
+              - generic [ref=f2e2412]:
+                - generic [ref=f2e2413]: "108"
+                - generic [ref=f2e2414]: "QS. Al-Baqarah: 108"
+              - generic [ref=f2e2415]:
+                - button "Putar audio ayat 108" [ref=f2e2416] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2419] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2422] [cursor=pointer]:
+                  - generic [ref=f2e2423]: 📖
+                  - generic [ref=f2e2424]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2425] [cursor=pointer]
+            - generic [ref=f2e2428]:
+              - text: اَمْ تُرِيْدُوْنَ اَنْ تَسْـَٔلُوْا رَسُوْلَكُمْ كَمَا سُىِٕلَ مُوْسٰى مِنْ قَبْلُ ۗوَمَنْ يَّتَبَدَّلِ الْكُفْرَ بِالْاِيْمَانِ فَقَدْ ضَلَّ سَوَاۤءَ السَّبِيْلِ
+              - generic [ref=f2e2429]: ۝١٠٨
+            - paragraph [ref=f2e2430]: Am turīdūna an tas'alū rasūlakum kamā su'ila mūsā min qabl(u), wa may yatabaddalil-kufra bil-īmāni faqad ḍalla sawā'as-sabīl(i).
+            - paragraph [ref=f2e2431]: Ataukah kamu menghendaki untuk meminta Rasulmu (Nabi Muhammad) seperti halnya Musa (pernah) diminta (Bani Israil) dahulu? Siapa yang mengganti iman dengan kekufuran, sungguh, dia telah tersesat dari jalan yang lurus.
+          - generic [ref=f2e2432]:
+            - generic [ref=f2e2433]:
+              - generic [ref=f2e2434]:
+                - generic [ref=f2e2435]: "109"
+                - generic [ref=f2e2436]: "QS. Al-Baqarah: 109"
+              - generic [ref=f2e2437]:
+                - button "Putar audio ayat 109" [ref=f2e2438] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2441] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2444] [cursor=pointer]:
+                  - generic [ref=f2e2445]: 📖
+                  - generic [ref=f2e2446]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2447] [cursor=pointer]
+            - generic [ref=f2e2450]:
+              - text: وَدَّ كَثِيْرٌ مِّنْ اَهْلِ الْكِتٰبِ لَوْ يَرُدُّوْنَكُمْ مِّنْۢ بَعْدِ اِيْمَانِكُمْ كُفَّارًاۚ حَسَدًا مِّنْ عِنْدِ اَنْفُسِهِمْ مِّنْۢ بَعْدِ مَا تَبَيَّنَ لَهُمُ الْحَقُّ ۚ فَاعْفُوْا وَاصْفَحُوْا حَتّٰى يَأْتِيَ اللّٰهُ بِاَمْرِهٖ ۗ اِنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ
+              - generic [ref=f2e2451]: ۝١٠٩
+            - paragraph [ref=f2e2452]: Wadda kaṡīrum min ahlil-kitābi lau yaruddūnakum mim ba‘di īmānikum kuffārā(n), ḥasadam min ‘indi anfusihim mim ba‘di mā tabayyana lahumul-ḥaqq(u), fa‘fū waṣfaḥū ḥattā ya'tiyallāhu bi amrih(ī), innallāha ‘alā kulli syai'in qadīr(un).
+            - paragraph [ref=f2e2453]: Banyak di antara Ahlulkitab menginginkan agar mereka dapat mengembalikan kamu setelah kamu beriman menjadi kafir kembali karena rasa dengki dalam diri mereka setelah kebenaran jelas bagi mereka. Maka, maafkanlah (biarkanlah) dan berlapang dadalah (berpalinglah dari mereka) sehingga Allah memberikan perintah-Nya. Sesungguhnya Allah Maha Kuasa atas segala sesuatu.
+          - generic [ref=f2e2454]:
+            - generic [ref=f2e2455]:
+              - generic [ref=f2e2456]:
+                - generic [ref=f2e2457]: "110"
+                - generic [ref=f2e2458]: "QS. Al-Baqarah: 110"
+              - generic [ref=f2e2459]:
+                - button "Putar audio ayat 110" [ref=f2e2460] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2463] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2466] [cursor=pointer]:
+                  - generic [ref=f2e2467]: 📖
+                  - generic [ref=f2e2468]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2469] [cursor=pointer]
+            - generic [ref=f2e2472]:
+              - text: وَاَقِيْمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ ۗ وَمَا تُقَدِّمُوْا لِاَنْفُسِكُمْ مِّنْ خَيْرٍ تَجِدُوْهُ عِنْدَ اللّٰهِ ۗ اِنَّ اللّٰهَ بِمَا تَعْمَلُوْنَ بَصِيْرٌ
+              - generic [ref=f2e2473]: ۝١١٠
+            - paragraph [ref=f2e2474]: Wa aqīmuṣ-ṣalāta wa ātuz-zakāh(ta), wa mā tuqaddimū li'anfusikum min khairin tajidūhu ‘indallāh(i), innallāha bimā ta‘malūna baṣīr(un).
+            - paragraph [ref=f2e2475]: Dirikanlah salat dan tunaikanlah zakat. Segala kebaikan yang kamu kerjakan untuk dirimu akan kamu dapatkan (pahalanya) di sisi Allah. Sesungguhnya Allah Maha Melihat apa yang kamu kerjakan.
+          - generic [ref=f2e2476]:
+            - generic [ref=f2e2477]:
+              - generic [ref=f2e2478]:
+                - generic [ref=f2e2479]: "111"
+                - generic [ref=f2e2480]: "QS. Al-Baqarah: 111"
+              - generic [ref=f2e2481]:
+                - button "Putar audio ayat 111" [ref=f2e2482] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2485] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2488] [cursor=pointer]:
+                  - generic [ref=f2e2489]: 📖
+                  - generic [ref=f2e2490]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2491] [cursor=pointer]
+            - generic [ref=f2e2494]:
+              - text: وَقَالُوْا لَنْ يَّدْخُلَ الْجَنَّةَ اِلَّا مَنْ كَانَ هُوْدًا اَوْ نَصٰرٰى ۗ تِلْكَ اَمَانِيُّهُمْ ۗ قُلْ هَاتُوْا بُرْهَانَكُمْ اِنْ كُنْتُمْ صٰدِقِيْنَ
+              - generic [ref=f2e2495]: ۝١١١
+            - paragraph [ref=f2e2496]: Wa qālū lay yadkhulal-jannata illā man kāna hūdan au naṣārā, tilka amāniyyuhum, qul hātū burhānakum in kuntum ṣādiqīn(a).
+            - paragraph [ref=f2e2497]: Mereka (Yahudi dan Nasrani) berkata, “Tidak akan masuk surga kecuali orang Yahudi atau Nasrani.” Itu (hanya) angan-angan mereka. Katakanlah (Nabi Muhammad), “Tunjukkan bukti kebenaranmu jika kamu orang-orang yang benar.”
+          - generic [ref=f2e2498]:
+            - generic [ref=f2e2499]:
+              - generic [ref=f2e2500]:
+                - generic [ref=f2e2501]: "112"
+                - generic [ref=f2e2502]: "QS. Al-Baqarah: 112"
+              - generic [ref=f2e2503]:
+                - button "Putar audio ayat 112" [ref=f2e2504] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2507] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2510] [cursor=pointer]:
+                  - generic [ref=f2e2511]: 📖
+                  - generic [ref=f2e2512]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2513] [cursor=pointer]
+            - generic [ref=f2e2516]:
+              - text: بَلٰى مَنْ اَسْلَمَ وَجْهَهٗ لِلّٰهِ وَهُوَ مُحْسِنٌ فَلَهٗٓ اَجْرُهٗ عِنْدَ رَبِّهٖۖ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُوْنَ ࣖ
+              - generic [ref=f2e2517]: ۝١١٢
+            - paragraph [ref=f2e2518]: Balā man aslama wajhahū lillāhi wa huwa muḥsinun falahū ajruhū ‘inda rabbih(i), wa lā khaufun ‘alaihim wa lā hum yaḥzanūn(a).
+            - paragraph [ref=f2e2519]: Tidak demikian! Orang yang menyerahkan diri sepenuhnya kepada Allah serta berbuat ihsan, akan mendapat pahala di sisi Tuhannya, tidak ada rasa takut yang menimpa mereka, dan mereka pun tidak bersedih.
+          - generic [ref=f2e2520]:
+            - generic [ref=f2e2521]:
+              - generic [ref=f2e2522]:
+                - generic [ref=f2e2523]: "113"
+                - generic [ref=f2e2524]: "QS. Al-Baqarah: 113"
+              - generic [ref=f2e2525]:
+                - button "Putar audio ayat 113" [ref=f2e2526] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2529] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2532] [cursor=pointer]:
+                  - generic [ref=f2e2533]: 📖
+                  - generic [ref=f2e2534]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2535] [cursor=pointer]
+            - generic [ref=f2e2538]:
+              - text: وَقَالَتِ الْيَهُوْدُ لَيْسَتِ النَّصٰرٰى عَلٰى شَيْءٍۖ وَّقَالَتِ النَّصٰرٰى لَيْسَتِ الْيَهُوْدُ عَلٰى شَيْءٍۙ وَّهُمْ يَتْلُوْنَ الْكِتٰبَۗ كَذٰلِكَ قَالَ الَّذِيْنَ لَا يَعْلَمُوْنَ مِثْلَ قَوْلِهِمْ ۚ فَاللّٰهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ الْقِيٰمَةِ فِيْمَا كَانُوْا فِيْهِ يَخْتَلِفُوْنَ
+              - generic [ref=f2e2539]: ۝١١٣
+            - paragraph [ref=f2e2540]: Wa qālatil-yahūdu laisatin-naṣārā ‘alā syai'(in), wa qālatin-naṣārā laisatil-yahūdu ‘alā syai'(in), wa hum yatlūnal-kitāb(a), każālika qālal-lażīna lā ya‘lamūna miṡla qaulihim, fallāhu yaḥkumu bainahum yaumal-qiyāmati fīmā kānū fīhi yakhtalifūn(a).
+            - paragraph [ref=f2e2541]: Orang Yahudi berkata, “Orang Nasrani itu tidak menganut sesuatu (agama yang benar)” dan orang-orang Nasrani (juga) berkata, “Orang-orang Yahudi tidak menganut sesuatu (agama yang benar),” padahal mereka membaca Kitab. Demikian pula orang-orang yang tidak berilmu (musyrik Arab) berkata seperti ucapan mereka itu. Allah akan memberi putusan di antara mereka pada hari Kiamat tentang apa (agama) yang mereka perselisihkan.
+          - generic [ref=f2e2542]:
+            - generic [ref=f2e2543]:
+              - generic [ref=f2e2544]:
+                - generic [ref=f2e2545]: "114"
+                - generic [ref=f2e2546]: "QS. Al-Baqarah: 114"
+              - generic [ref=f2e2547]:
+                - button "Putar audio ayat 114" [ref=f2e2548] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2551] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2554] [cursor=pointer]:
+                  - generic [ref=f2e2555]: 📖
+                  - generic [ref=f2e2556]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2557] [cursor=pointer]
+            - generic [ref=f2e2560]:
+              - text: وَمَنْ اَظْلَمُ مِمَّنْ مَّنَعَ مَسٰجِدَ اللّٰهِ اَنْ يُّذْكَرَ فِيْهَا اسْمُهٗ وَسَعٰى فِيْ خَرَابِهَاۗ اُولٰۤىِٕكَ مَا كَانَ لَهُمْ اَنْ يَّدْخُلُوْهَآ اِلَّا خَاۤىِٕفِيْنَ ەۗ لَهُمْ فِى الدُّنْيَا خِزْيٌ وَّلَهُمْ فِى الْاٰخِرَةِ عَذَابٌ عَظِيْمٌ
+              - generic [ref=f2e2561]: ۝١١٤
+            - paragraph [ref=f2e2562]: Wa man aẓlamu mim mam mana‘a masājidallāhi ay yużkara fīhasmuhū wa sa‘ā fī kharābihā, ulā'ika mā kāna lahum ay yadkhulūhā illā khā'ifīn(a), lahum fid-dun-yā khizyuw wa lahum fil-ākhirati ‘ażābun ‘aẓīm(un).
+            - paragraph [ref=f2e2563]: Siapakah yang lebih zalim daripada orang yang melarang masjid-masjid Allah digunakan sebagai tempat berzikir di dalamnya dan berusaha merobohkannya? Mereka itu tidak pantas memasukinya, kecuali dengan rasa takut (kepada Allah). Mereka mendapat kehinaan di dunia dan mendapat azab yang berat di akhirat.
+          - generic [ref=f2e2564]:
+            - generic [ref=f2e2565]:
+              - generic [ref=f2e2566]:
+                - generic [ref=f2e2567]: "115"
+                - generic [ref=f2e2568]: "QS. Al-Baqarah: 115"
+              - generic [ref=f2e2569]:
+                - button "Putar audio ayat 115" [ref=f2e2570] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2573] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2576] [cursor=pointer]:
+                  - generic [ref=f2e2577]: 📖
+                  - generic [ref=f2e2578]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2579] [cursor=pointer]
+            - generic [ref=f2e2582]:
+              - text: وَلِلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُ فَاَيْنَمَا تُوَلُّوْا فَثَمَّ وَجْهُ اللّٰهِ ۗ اِنَّ اللّٰهَ وَاسِعٌ عَلِيْمٌ
+              - generic [ref=f2e2583]: ۝١١٥
+            - paragraph [ref=f2e2584]: Wa lillāhil-masyriqu wal-magrib(u), fa'ainamā tuwallū faṡamma wajhullāh(i), innallāha wāsi‘un ‘alīm(un).
+            - paragraph [ref=f2e2585]: Hanya milik Allah timur dan barat. Ke mana pun kamu menghadap, di sanalah wajah Allah. Sesungguhnya Allah Maha Luas lagi Maha Mengetahui.
+          - generic [ref=f2e2586]:
+            - generic [ref=f2e2587]:
+              - generic [ref=f2e2588]:
+                - generic [ref=f2e2589]: "116"
+                - generic [ref=f2e2590]: "QS. Al-Baqarah: 116"
+              - generic [ref=f2e2591]:
+                - button "Putar audio ayat 116" [ref=f2e2592] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2595] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2598] [cursor=pointer]:
+                  - generic [ref=f2e2599]: 📖
+                  - generic [ref=f2e2600]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2601] [cursor=pointer]
+            - generic [ref=f2e2604]:
+              - text: وَقَالُوا اتَّخَذَ اللّٰهُ وَلَدًا ۙسُبْحٰنَهٗ ۗ بَلْ لَّهٗ مَا فِى السَّمٰوٰتِ وَالْاَرْضِۗ كُلٌّ لَّهٗ قٰنِتُوْنَ
+              - generic [ref=f2e2605]: ۝١١٦
+            - paragraph [ref=f2e2606]: Wa qāluttakhażallāhu waladan subḥānah(ū), bal lahū mā fis-samāwāti wal-arḍ(i), kullul lahū qānitūn(a).
+            - paragraph [ref=f2e2607]: Mereka berkata, “Allah mengangkat anak.” Maha Suci Allah, bahkan milik-Nyalah apa yang di langit dan di bumi. Semua tunduk kepada-Nya.
+          - generic [ref=f2e2608]:
+            - generic [ref=f2e2609]:
+              - generic [ref=f2e2610]:
+                - generic [ref=f2e2611]: "117"
+                - generic [ref=f2e2612]: "QS. Al-Baqarah: 117"
+              - generic [ref=f2e2613]:
+                - button "Putar audio ayat 117" [ref=f2e2614] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2617] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2620] [cursor=pointer]:
+                  - generic [ref=f2e2621]: 📖
+                  - generic [ref=f2e2622]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2623] [cursor=pointer]
+            - generic [ref=f2e2626]:
+              - text: بَدِيْعُ السَّمٰوٰتِ وَالْاَرْضِۗ وَاِذَا قَضٰٓى اَمْرًا فَاِنَّمَا يَقُوْلُ لَهٗ كُنْ فَيَكُوْنُ
+              - generic [ref=f2e2627]: ۝١١٧
+            - paragraph [ref=f2e2628]: Badī‘us-samāwāti wal-arḍ(i), wa iżā qaḍā amran fa'innamā yaqūlu lahū kun fayakūn(u).
+            - paragraph [ref=f2e2629]: (Allah) pencipta langit dan bumi. Apabila Dia hendak menetapkan sesuatu, Dia hanya berkata kepadanya, “Jadilah!” Maka, jadilah sesuatu itu.
+          - generic [ref=f2e2630]:
+            - generic [ref=f2e2631]:
+              - generic [ref=f2e2632]:
+                - generic [ref=f2e2633]: "118"
+                - generic [ref=f2e2634]: "QS. Al-Baqarah: 118"
+              - generic [ref=f2e2635]:
+                - button "Putar audio ayat 118" [ref=f2e2636] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2639] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2642] [cursor=pointer]:
+                  - generic [ref=f2e2643]: 📖
+                  - generic [ref=f2e2644]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2645] [cursor=pointer]
+            - generic [ref=f2e2648]:
+              - text: وَقَالَ الَّذِيْنَ لَا يَعْلَمُوْنَ لَوْلَا يُكَلِّمُنَا اللّٰهُ اَوْ تَأْتِيْنَآ اٰيَةٌ ۗ كَذٰلِكَ قَالَ الَّذِيْنَ مِنْ قَبْلِهِمْ مِّثْلَ قَوْلِهِمْ ۗ تَشَابَهَتْ قُلُوْبُهُمْ ۗ قَدْ بَيَّنَّا الْاٰيٰتِ لِقَوْمٍ يُّوْقِنُوْنَ
+              - generic [ref=f2e2649]: ۝١١٨
+            - paragraph [ref=f2e2650]: Wa qālal-lażīna lā ya‘lamūna lau lā yukallimunallāhu au ta'tīnā āyah(tun), każālika qālal-lażīna min qablihim miṡla qaulihim, tasyābahat qulūbuhum, qad bayyannal-āyāti liqaumiy yūqinūn(a).
+            - paragraph [ref=f2e2651]: Orang-orang yang tidak mengetahui berkata, “Mengapa Allah tidak berbicara dengan kita atau datang tanda-tanda (kekuasaan-Nya) kepada kita?” Demikian pula orang-orang yang sebelum mereka telah berkata seperti ucapan mereka itu. Hati mereka serupa. Sungguh, telah Kami jelaskan tanda-tanda (kekuasaan Kami) kepada kaum yang yakin.
+          - generic [ref=f2e2652]:
+            - generic [ref=f2e2653]:
+              - generic [ref=f2e2654]:
+                - generic [ref=f2e2655]: "119"
+                - generic [ref=f2e2656]: "QS. Al-Baqarah: 119"
+              - generic [ref=f2e2657]:
+                - button "Putar audio ayat 119" [ref=f2e2658] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2661] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2664] [cursor=pointer]:
+                  - generic [ref=f2e2665]: 📖
+                  - generic [ref=f2e2666]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2667] [cursor=pointer]
+            - generic [ref=f2e2670]:
+              - text: اِنَّآ اَرْسَلْنٰكَ بِالْحَقِّ بَشِيْرًا وَّنَذِيْرًاۙ وَّلَا تُسْـَٔلُ عَنْ اَصْحٰبِ الْجَحِيْمِ
+              - generic [ref=f2e2671]: ۝١١٩
+            - paragraph [ref=f2e2672]: Innā arsalnāka bil-ḥaqqi basyīraw wa nażīrā(n), wa lā tus'alu ‘an aṣḥābil-jaḥīm(i).
+            - paragraph [ref=f2e2673]: Sesungguhnya Kami telah mengutusmu (Nabi Muhammad) dengan hak sebagai pembawa berita gembira dan pemberi peringatan. Engkau tidak akan dimintai (pertanggungjawaban) tentang penghuni-penghuni neraka.
+          - generic [ref=f2e2674]:
+            - generic [ref=f2e2675]:
+              - generic [ref=f2e2676]:
+                - generic [ref=f2e2677]: "120"
+                - generic [ref=f2e2678]: "QS. Al-Baqarah: 120"
+              - generic [ref=f2e2679]:
+                - button "Putar audio ayat 120" [ref=f2e2680] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2683] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2686] [cursor=pointer]:
+                  - generic [ref=f2e2687]: 📖
+                  - generic [ref=f2e2688]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2689] [cursor=pointer]
+            - generic [ref=f2e2692]:
+              - text: وَلَنْ تَرْضٰى عَنْكَ الْيَهُوْدُ وَلَا النَّصٰرٰى حَتّٰى تَتَّبِعَ مِلَّتَهُمْ ۗ قُلْ اِنَّ هُدَى اللّٰهِ هُوَ الْهُدٰى ۗ وَلَىِٕنِ اتَّبَعْتَ اَهْوَاۤءَهُمْ بَعْدَ الَّذِيْ جَاۤءَكَ مِنَ الْعِلْمِ ۙ مَا لَكَ مِنَ اللّٰهِ مِنْ وَّلِيٍّ وَّلَا نَصِيْرٍ
+              - generic [ref=f2e2693]: ۝١٢٠
+            - paragraph [ref=f2e2694]: Wa lan tarḍā ‘ankal-yahūdu wa lan-naṣārā ḥattā tattabi‘a millatahum, qul inna hudallāhi huwal-hudā, wa la'inittaba‘ta ahwā'ahum ba‘dal-lażī jā'aka minal-‘ilm(i), mā laka minallāhi miw waliyyiw wa lā naṣīr(in).
+            - paragraph [ref=f2e2695]: Orang-orang Yahudi dan Nasrani tidak akan pernah rela kepadamu (Nabi Muhammad) sehingga engkau mengikuti agama mereka. Katakanlah, “Sesungguhnya petunjuk Allah itulah petunjuk (yang sebenarnya).” Sungguh, jika engkau mengikuti hawa nafsu mereka setelah ilmu (kebenaran) sampai kepadamu, tidak ada bagimu pelindung dan penolong dari (azab) Allah.
+          - generic [ref=f2e2696]:
+            - generic [ref=f2e2697]:
+              - generic [ref=f2e2698]:
+                - generic [ref=f2e2699]: "121"
+                - generic [ref=f2e2700]: "QS. Al-Baqarah: 121"
+              - generic [ref=f2e2701]:
+                - button "Putar audio ayat 121" [ref=f2e2702] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2705] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2708] [cursor=pointer]:
+                  - generic [ref=f2e2709]: 📖
+                  - generic [ref=f2e2710]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2711] [cursor=pointer]
+            - generic [ref=f2e2714]:
+              - text: اَلَّذِيْنَ اٰتَيْنٰهُمُ الْكِتٰبَ يَتْلُوْنَهٗ حَقَّ تِلَاوَتِهٖۗ اُولٰۤىِٕكَ يُؤْمِنُوْنَ بِهٖ ۗ وَمَنْ يَّكْفُرْ بِهٖ فَاُولٰۤىِٕكَ هُمُ الْخٰسِرُوْنَ ࣖ
+              - generic [ref=f2e2715]: ۝١٢١
+            - paragraph [ref=f2e2716]: Allażīna ātaināhumul-kitāba yatlūnahū ḥaqqa tilāwatih(ī), ulā'ika yu'minūna bih(ī), wa may yakfur bihī fa ulā'ika humul-khāsirūn(a).
+            - paragraph [ref=f2e2717]: Orang-orang yang telah Kami beri kitab suci, mereka membacanya sebagaimana mestinya, itulah orang-orang yang beriman padanya. Siapa yang ingkar padanya, merekalah orang-orang yang rugi.
+          - generic [ref=f2e2718]:
+            - generic [ref=f2e2719]:
+              - generic [ref=f2e2720]:
+                - generic [ref=f2e2721]: "122"
+                - generic [ref=f2e2722]: "QS. Al-Baqarah: 122"
+              - generic [ref=f2e2723]:
+                - button "Putar audio ayat 122" [ref=f2e2724] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2727] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2730] [cursor=pointer]:
+                  - generic [ref=f2e2731]: 📖
+                  - generic [ref=f2e2732]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2733] [cursor=pointer]
+            - generic [ref=f2e2736]:
+              - text: يٰبَنِيْٓ اِسْرَاۤءِيْلَ اذْكُرُوْا نِعْمَتِيَ الَّتِيْٓ اَنْعَمْتُ عَلَيْكُمْ وَاَنِّيْ فَضَّلْتُكُمْ عَلَى الْعٰلَمِيْنَ
+              - generic [ref=f2e2737]: ۝١٢٢
+            - paragraph [ref=f2e2738]: Yā banī isrā'īlażkurū ni‘matiyal-latī an‘amtu ‘alaikum wa annī faḍḍaltukum ‘alal-‘ālamīn(a).
+            - paragraph [ref=f2e2739]: Wahai Bani Israil, ingatlah nikmat-Ku yang telah Aku anugerahkan kepadamu dan sesungguhnya Aku telah melebihkan kamu daripada semua umat di alam ini (pada masa itu).
+          - generic [ref=f2e2740]:
+            - generic [ref=f2e2741]:
+              - generic [ref=f2e2742]:
+                - generic [ref=f2e2743]: "123"
+                - generic [ref=f2e2744]: "QS. Al-Baqarah: 123"
+              - generic [ref=f2e2745]:
+                - button "Putar audio ayat 123" [ref=f2e2746] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2749] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2752] [cursor=pointer]:
+                  - generic [ref=f2e2753]: 📖
+                  - generic [ref=f2e2754]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2755] [cursor=pointer]
+            - generic [ref=f2e2758]:
+              - text: وَاتَّقُوْا يَوْمًا لَّا تَجْزِيْ نَفْسٌ عَنْ نَّفْسٍ شَيْـًٔا وَّلَا يُقْبَلُ مِنْهَا عَدْلٌ وَّلَا تَنْفَعُهَا شَفَاعَةٌ وَّلَا هُمْ يُنْصَرُوْنَ
+              - generic [ref=f2e2759]: ۝١٢٣
+            - paragraph [ref=f2e2760]: Wattaqū yaumal lā tajzī nafsun ‘an nafsin syai'aw wa lā yuqbalu minhā ‘adluw wa lā tanfa‘uhā syafā‘atuw wa lā hum yunṣarūn(a).
+            - paragraph [ref=f2e2761]: Takutlah kamu pada hari (ketika) tidak seorang pun dapat menggantikan (membela) orang lain sedikit pun, tebusannya tidak diterima, syafaat tidak berguna baginya, dan mereka tidak akan ditolong.
+          - generic [ref=f2e2762]:
+            - generic [ref=f2e2763]:
+              - generic [ref=f2e2764]:
+                - generic [ref=f2e2765]: "124"
+                - generic [ref=f2e2766]: "QS. Al-Baqarah: 124"
+              - generic [ref=f2e2767]:
+                - button "Putar audio ayat 124" [ref=f2e2768] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2771] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2774] [cursor=pointer]:
+                  - generic [ref=f2e2775]: 📖
+                  - generic [ref=f2e2776]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2777] [cursor=pointer]
+            - generic [ref=f2e2780]:
+              - text: ۞ وَاِذِ ابْتَلٰٓى اِبْرٰهٖمَ رَبُّهٗ بِكَلِمٰتٍ فَاَتَمَّهُنَّ ۗ قَالَ اِنِّيْ جَاعِلُكَ لِلنَّاسِ اِمَامًا ۗ قَالَ وَمِنْ ذُرِّيَّتِيْ ۗ قَالَ لَا يَنَالُ عَهْدِى الظّٰلِمِيْنَ
+              - generic [ref=f2e2781]: ۝١٢٤
+            - paragraph [ref=f2e2782]: Wa iżibtalā ibrāhīma rabbuhū bikalimātin fa atammahunn(a), qāla innī jā‘iluka lin-nāsi imāmā(n), qāla wa min żurriyyatī, qāla lā yanālu ‘ahdiẓ-ẓālimīn(a).
+            - paragraph [ref=f2e2783]: (Ingatlah) ketika Ibrahim diuji Tuhannya dengan beberapa kalimat, lalu dia melaksanakannya dengan sempurna. Dia (Allah) berfirman, “Sesungguhnya Aku menjadikan engkau sebagai pemimpin bagi seluruh manusia.” Dia (Ibrahim) berkata, “(Aku mohon juga) dari sebagian keturunanku.” Allah berfirman, “(Doamu Aku kabulkan, tetapi) janji-Ku tidak berlaku bagi orang-orang zalim.”
+          - generic [ref=f2e2784]:
+            - generic [ref=f2e2785]:
+              - generic [ref=f2e2786]:
+                - generic [ref=f2e2787]: "125"
+                - generic [ref=f2e2788]: "QS. Al-Baqarah: 125"
+              - generic [ref=f2e2789]:
+                - button "Putar audio ayat 125" [ref=f2e2790] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2793] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2796] [cursor=pointer]:
+                  - generic [ref=f2e2797]: 📖
+                  - generic [ref=f2e2798]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2799] [cursor=pointer]
+            - generic [ref=f2e2802]:
+              - text: وَاِذْ جَعَلْنَا الْبَيْتَ مَثَابَةً لِّلنَّاسِ وَاَمْنًاۗ وَاتَّخِذُوْا مِنْ مَّقَامِ اِبْرٰهٖمَ مُصَلًّىۗ وَعَهِدْنَآ اِلٰٓى اِبْرٰهٖمَ وَاِسْمٰعِيْلَ اَنْ طَهِّرَا بَيْتِيَ لِلطَّاۤىِٕفِيْنَ وَالْعٰكِفِيْنَ وَالرُّكَّعِ السُّجُوْدِ
+              - generic [ref=f2e2803]: ۝١٢٥
+            - paragraph [ref=f2e2804]: Wa iż ja‘alnal-baita maṡābatal lin-nāsi wa amnā(n), wattakhiżū mim maqāmi ibrāhīma muṣallā(n), wa ‘ahidnā ilā ibrāhīma wa ismā‘īla an ṭahhirā baitiya liṭ-ṭā'ifīna wal-‘ākifīna war-rukka‘is-sujūd(i).
+            - paragraph [ref=f2e2805]: (Ingatlah) ketika Kami menjadikan rumah itu (Ka‘bah) tempat berkumpul dan tempat yang aman bagi manusia. (Ingatlah ketika Aku katakan,) “Jadikanlah sebagian Maqam Ibrahim sebagai tempat salat.” (Ingatlah ketika) Kami wasiatkan kepada Ibrahim dan Ismail, “Bersihkanlah rumah-Ku untuk orang-orang yang tawaf, yang iktikaf, serta yang rukuk dan sujud (salat)!”
+          - generic [ref=f2e2806]:
+            - generic [ref=f2e2807]:
+              - generic [ref=f2e2808]:
+                - generic [ref=f2e2809]: "126"
+                - generic [ref=f2e2810]: "QS. Al-Baqarah: 126"
+              - generic [ref=f2e2811]:
+                - button "Putar audio ayat 126" [ref=f2e2812] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2815] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2818] [cursor=pointer]:
+                  - generic [ref=f2e2819]: 📖
+                  - generic [ref=f2e2820]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2821] [cursor=pointer]
+            - generic [ref=f2e2824]:
+              - text: وَاِذْ قَالَ اِبْرٰهٖمُ رَبِّ اجْعَلْ هٰذَا بَلَدًا اٰمِنًا وَّارْزُقْ اَهْلَهٗ مِنَ الثَّمَرٰتِ مَنْ اٰمَنَ مِنْهُمْ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِۗ قَالَ وَمَنْ كَفَرَ فَاُمَتِّعُهٗ قَلِيْلًا ثُمَّ اَضْطَرُّهٗٓ اِلٰى عَذَابِ النَّارِ ۗ وَبِئْسَ الْمَصِيْرُ
+              - generic [ref=f2e2825]: ۝١٢٦
+            - paragraph [ref=f2e2826]: Wa iż qāla ibrāhīmu rabbij‘al hāżā baladan āminaw warzuq ahlahū minaṡ-ṡamarāti man āmana minhum billāhi wal-yaumil-ākhir(i), qāla wa man kafara fa umatti‘uhū qalīlan ṡumma aḍṭarruhū ilā ‘ażābin-nār(i), wa bi'sal-maṣīr(u).
+            - paragraph [ref=f2e2827]: (Ingatlah) ketika Ibrahim berdoa, “Ya Tuhanku, jadikanlah (negeri Makkah) ini negeri yang aman dan berilah rezeki berupa buah-buahan (hasil tanaman, tumbuhan yang bisa dimakan) kepada penduduknya, yaitu orang yang beriman di antara mereka kepada Allah dan hari Akhir.” Dia (Allah) berfirman, “Siapa yang kufur akan Aku beri kesenangan sementara, kemudian akan Aku paksa dia ke dalam azab neraka. Itulah seburuk-buruk tempat kembali.”
+          - generic [ref=f2e2828]:
+            - generic [ref=f2e2829]:
+              - generic [ref=f2e2830]:
+                - generic [ref=f2e2831]: "127"
+                - generic [ref=f2e2832]: "QS. Al-Baqarah: 127"
+              - generic [ref=f2e2833]:
+                - button "Putar audio ayat 127" [ref=f2e2834] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2837] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2840] [cursor=pointer]:
+                  - generic [ref=f2e2841]: 📖
+                  - generic [ref=f2e2842]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2843] [cursor=pointer]
+            - generic [ref=f2e2846]:
+              - text: وَاِذْ يَرْفَعُ اِبْرٰهٖمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَاِسْمٰعِيْلُۗ رَبَّنَا تَقَبَّلْ مِنَّا ۗ اِنَّكَ اَنْتَ السَّمِيْعُ الْعَلِيْمُ
+              - generic [ref=f2e2847]: ۝١٢٧
+            - paragraph [ref=f2e2848]: Wa iż yarfa‘u ibrāhīmul-qawā‘ida minal-baiti wa ismā‘īl(u), rabbanā taqabbal minnā, innaka antas-samī‘ul-‘alīm(u).
+            - paragraph [ref=f2e2849]: (Ingatlah) ketika Ibrahim meninggikan fondasi Baitullah bersama Ismail (seraya berdoa), “Ya Tuhan kami, terimalah (amal) dari kami. Sesungguhnya Engkaulah Yang Maha Mendengar lagi Maha Mengetahui.
+          - generic [ref=f2e2850]:
+            - generic [ref=f2e2851]:
+              - generic [ref=f2e2852]:
+                - generic [ref=f2e2853]: "128"
+                - generic [ref=f2e2854]: "QS. Al-Baqarah: 128"
+              - generic [ref=f2e2855]:
+                - button "Putar audio ayat 128" [ref=f2e2856] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2859] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2862] [cursor=pointer]:
+                  - generic [ref=f2e2863]: 📖
+                  - generic [ref=f2e2864]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2865] [cursor=pointer]
+            - generic [ref=f2e2868]:
+              - text: رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِنْ ذُرِّيَّتِنَآ اُمَّةً مُّسْلِمَةً لَّكَۖ وَاَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا ۚ اِنَّكَ اَنْتَ التَّوَّابُ الرَّحِيْمُ
+              - generic [ref=f2e2869]: ۝١٢٨
+            - paragraph [ref=f2e2870]: Rabbanā waj‘alnā muslimaini laka wa min żurriyyatinā ummatam muslimatal lak(a), wa arinā manāsikanā wa tub ‘alainā, innaka antat-tawwābur-raḥīm(u).
+            - paragraph [ref=f2e2871]: Ya Tuhan kami, jadikanlah kami berdua orang yang berserah diri kepada-Mu, (jadikanlah) dari keturunan kami umat yang berserah diri kepada-Mu, tunjukkanlah kepada kami cara-cara melakukan manasik (rangkaian ibadah) haji, dan terimalah tobat kami. Sesungguhnya Engkaulah Yang Maha Penerima Tobat lagi Maha Penyayang.
+          - generic [ref=f2e2872]:
+            - generic [ref=f2e2873]:
+              - generic [ref=f2e2874]:
+                - generic [ref=f2e2875]: "129"
+                - generic [ref=f2e2876]: "QS. Al-Baqarah: 129"
+              - generic [ref=f2e2877]:
+                - button "Putar audio ayat 129" [ref=f2e2878] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2881] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2884] [cursor=pointer]:
+                  - generic [ref=f2e2885]: 📖
+                  - generic [ref=f2e2886]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2887] [cursor=pointer]
+            - generic [ref=f2e2890]:
+              - text: رَبَّنَا وَابْعَثْ فِيْهِمْ رَسُوْلًا مِّنْهُمْ يَتْلُوْا عَلَيْهِمْ اٰيٰتِكَ وَيُعَلِّمُهُمُ الْكِتٰبَ وَالْحِكْمَةَ وَيُزَكِّيْهِمْ ۗ اِنَّكَ اَنْتَ الْعَزِيْزُ الْحَكِيْمُ ࣖ
+              - generic [ref=f2e2891]: ۝١٢٩
+            - paragraph [ref=f2e2892]: Rabbanā wab‘aṡ fīhim rasūlam minhum yatlū ‘alaihim āyātika wa yu‘allimuhumul-kitāba wal-ḥikmata wa yuzakkīhim, innaka antal-‘azīzul-ḥakīm(u).
+            - paragraph [ref=f2e2893]: Ya Tuhan kami, utuslah di antara mereka seorang rasul dari kalangan mereka, yang membacakan kepada mereka ayat-ayat-Mu, mengajarkan kitab suci dan hikmah (sunah) kepada mereka, dan menyucikan mereka. Sesungguhnya Engkaulah Yang Maha Perkasa lagi Maha Bijaksana.”
+          - generic [ref=f2e2894]:
+            - generic [ref=f2e2895]:
+              - generic [ref=f2e2896]:
+                - generic [ref=f2e2897]: "130"
+                - generic [ref=f2e2898]: "QS. Al-Baqarah: 130"
+              - generic [ref=f2e2899]:
+                - button "Putar audio ayat 130" [ref=f2e2900] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2903] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2906] [cursor=pointer]:
+                  - generic [ref=f2e2907]: 📖
+                  - generic [ref=f2e2908]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2909] [cursor=pointer]
+            - generic [ref=f2e2912]:
+              - text: وَمَنْ يَّرْغَبُ عَنْ مِّلَّةِ اِبْرٰهٖمَ اِلَّا مَنْ سَفِهَ نَفْسَهٗ ۗوَلَقَدِ اصْطَفَيْنٰهُ فِى الدُّنْيَا ۚوَاِنَّهٗ فِى الْاٰخِرَةِ لَمِنَ الصّٰلِحِيْنَ
+              - generic [ref=f2e2913]: ۝١٣٠
+            - paragraph [ref=f2e2914]: Wa may yargabu ‘an millati ibrāhīma illā man safiha nafsah(ū), wa laqad-iṣṭafaināhu fid-dun-yā, wa innahū fil-ākhirati laminaṣ-ṣāliḥīn(a).
+            - paragraph [ref=f2e2915]: Siapa yang membenci agama Ibrahim selain orang yang memperbodoh dirinya sendiri? Kami benar-benar telah memilihnya (Ibrahim) di dunia ini dan sesungguhnya di akhirat dia termasuk orang-orang saleh.
+          - generic [ref=f2e2916]:
+            - generic [ref=f2e2917]:
+              - generic [ref=f2e2918]:
+                - generic [ref=f2e2919]: "131"
+                - generic [ref=f2e2920]: "QS. Al-Baqarah: 131"
+              - generic [ref=f2e2921]:
+                - button "Putar audio ayat 131" [ref=f2e2922] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2925] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2928] [cursor=pointer]:
+                  - generic [ref=f2e2929]: 📖
+                  - generic [ref=f2e2930]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2931] [cursor=pointer]
+            - generic [ref=f2e2934]:
+              - text: اِذْ قَالَ لَهٗ رَبُّهٗٓ اَسْلِمْۙ قَالَ اَسْلَمْتُ لِرَبِّ الْعٰلَمِيْنَ
+              - generic [ref=f2e2935]: ۝١٣١
+            - paragraph [ref=f2e2936]: Iż qāla lahū rabbuhū aslim, qāla aslamtu lirabbil-‘ālamīn(a).
+            - paragraph [ref=f2e2937]: (Ingatlah) ketika Tuhan berfirman kepadanya (Ibrahim), “Berserahdirilah!” Dia menjawab, “Aku berserah diri kepada Tuhan seluruh alam.”
+          - generic [ref=f2e2938]:
+            - generic [ref=f2e2939]:
+              - generic [ref=f2e2940]:
+                - generic [ref=f2e2941]: "132"
+                - generic [ref=f2e2942]: "QS. Al-Baqarah: 132"
+              - generic [ref=f2e2943]:
+                - button "Putar audio ayat 132" [ref=f2e2944] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2947] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2950] [cursor=pointer]:
+                  - generic [ref=f2e2951]: 📖
+                  - generic [ref=f2e2952]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2953] [cursor=pointer]
+            - generic [ref=f2e2956]:
+              - text: وَوَصّٰى بِهَآ اِبْرٰهٖمُ بَنِيْهِ وَيَعْقُوْبُۗ يٰبَنِيَّ اِنَّ اللّٰهَ اصْطَفٰى لَكُمُ الدِّيْنَ فَلَا تَمُوْتُنَّ اِلَّا وَاَنْتُمْ مُّسْلِمُوْنَ ۗ
+              - generic [ref=f2e2957]: ۝١٣٢
+            - paragraph [ref=f2e2958]: Wa waṣṣā bihā ibrāhīmu banīhi wa ya‘qūb(u), yā baniyya innallāhaṣṭafā lakumud-dīna falā tamūtunna illā wa antum muslimūn(a).
+            - paragraph [ref=f2e2959]: Ibrahim mewasiatkan (ucapan) itu kepada anak-anaknya dan demikian pula Ya‘qub, “Wahai anak-anakku, sesungguhnya Allah telah memilih agama ini untukmu. Janganlah kamu mati kecuali dalam keadaan muslim.”
+          - generic [ref=f2e2960]:
+            - generic [ref=f2e2961]:
+              - generic [ref=f2e2962]:
+                - generic [ref=f2e2963]: "133"
+                - generic [ref=f2e2964]: "QS. Al-Baqarah: 133"
+              - generic [ref=f2e2965]:
+                - button "Putar audio ayat 133" [ref=f2e2966] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2969] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2972] [cursor=pointer]:
+                  - generic [ref=f2e2973]: 📖
+                  - generic [ref=f2e2974]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2975] [cursor=pointer]
+            - generic [ref=f2e2978]:
+              - text: اَمْ كُنْتُمْ شُهَدَاۤءَ اِذْ حَضَرَ يَعْقُوْبَ الْمَوْتُۙ اِذْ قَالَ لِبَنِيْهِ مَا تَعْبُدُوْنَ مِنْۢ بَعْدِيْۗ قَالُوْا نَعْبُدُ اِلٰهَكَ وَاِلٰهَ اٰبَاۤىِٕكَ اِبْرٰهٖمَ وَاِسْمٰعِيْلَ وَاِسْحٰقَ اِلٰهًا وَّاحِدًاۚ وَنَحْنُ لَهٗ مُسْلِمُوْنَ
+              - generic [ref=f2e2979]: ۝١٣٣
+            - paragraph [ref=f2e2980]: Am kuntum syuhadā'a iż ḥaḍara ya‘qūbal-maut(u), iż qāla libanīhi mā ta‘budūna mim ba‘dī, qālū na‘budu ilāhaka wa ilāha ābā'ika ibrāhīma wa ismā‘īla wa isḥāqa ilāhaw wāḥidā(n), wa naḥnu lahū muslimūn(a).
+            - paragraph [ref=f2e2981]: "Apakah kamu (hadir) menjadi saksi menjelang kematian Ya‘qub ketika dia berkata kepada anak-anaknya, “Apa yang kamu sembah sepeninggalku?” Mereka menjawab, “Kami akan menyembah Tuhanmu dan Tuhan nenek moyangmu: Ibrahim, Ismail, dan Ishaq, (yaitu) Tuhan Yang Maha Esa dan (hanya) kepada-Nya kami berserah diri.”"
+          - generic [ref=f2e2982]:
+            - generic [ref=f2e2983]:
+              - generic [ref=f2e2984]:
+                - generic [ref=f2e2985]: "134"
+                - generic [ref=f2e2986]: "QS. Al-Baqarah: 134"
+              - generic [ref=f2e2987]:
+                - button "Putar audio ayat 134" [ref=f2e2988] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e2991] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e2994] [cursor=pointer]:
+                  - generic [ref=f2e2995]: 📖
+                  - generic [ref=f2e2996]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e2997] [cursor=pointer]
+            - generic [ref=f2e3000]:
+              - text: تِلْكَ اُمَّةٌ قَدْ خَلَتْ ۚ لَهَا مَا كَسَبَتْ وَلَكُمْ مَّا كَسَبْتُمْ ۚ وَلَا تُسْـَٔلُوْنَ عَمَّا كَانُوْا يَعْمَلُوْنَ
+              - generic [ref=f2e3001]: ۝١٣٤
+            - paragraph [ref=f2e3002]: Tilka ummatun qad khalat, lahā mā kasabat wa lakum mā kasabtum, wa lā tus'alūna ‘ammā kānū ya‘malūn(a).
+            - paragraph [ref=f2e3003]: Itulah umat yang telah lalu. Baginya apa yang telah mereka usahakan dan bagimu apa yang telah kamu usahakan. Kamu tidak akan diminta pertanggungjawaban tentang apa yang telah mereka kerjakan.
+          - generic [ref=f2e3004]:
+            - generic [ref=f2e3005]:
+              - generic [ref=f2e3006]:
+                - generic [ref=f2e3007]: "135"
+                - generic [ref=f2e3008]: "QS. Al-Baqarah: 135"
+              - generic [ref=f2e3009]:
+                - button "Putar audio ayat 135" [ref=f2e3010] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3013] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3016] [cursor=pointer]:
+                  - generic [ref=f2e3017]: 📖
+                  - generic [ref=f2e3018]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3019] [cursor=pointer]
+            - generic [ref=f2e3022]:
+              - text: وَقَالُوْا كُوْنُوْا هُوْدًا اَوْ نَصٰرٰى تَهْتَدُوْا ۗ قُلْ بَلْ مِلَّةَ اِبْرٰهٖمَ حَنِيْفًا ۗوَمَا كَانَ مِنَ الْمُشْرِكِيْنَ
+              - generic [ref=f2e3023]: ۝١٣٥
+            - paragraph [ref=f2e3024]: Wa qālū kūnū hūdan au naṣārā tahtadū, qul bal millata ibrāhīma ḥanīfā(n), wa mā kāna minal-musyrikīn(a).
+            - paragraph [ref=f2e3025]: Mereka berkata, “Jadilah kamu (penganut) Yahudi atau Nasrani, niscaya kamu mendapat petunjuk.” Katakanlah, “(Tidak.) Akan tetapi, (kami mengikuti) agama Ibrahim yang lurus dan dia tidak termasuk orang-orang musyrik.”
+          - generic [ref=f2e3026]:
+            - generic [ref=f2e3027]:
+              - generic [ref=f2e3028]:
+                - generic [ref=f2e3029]: "136"
+                - generic [ref=f2e3030]: "QS. Al-Baqarah: 136"
+              - generic [ref=f2e3031]:
+                - button "Putar audio ayat 136" [ref=f2e3032] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3035] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3038] [cursor=pointer]:
+                  - generic [ref=f2e3039]: 📖
+                  - generic [ref=f2e3040]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3041] [cursor=pointer]
+            - generic [ref=f2e3044]:
+              - text: قُوْلُوْٓا اٰمَنَّا بِاللّٰهِ وَمَآ اُنْزِلَ اِلَيْنَا وَمَآ اُنْزِلَ اِلٰٓى اِبْرٰهٖمَ وَاِسْمٰعِيْلَ وَاِسْحٰقَ وَيَعْقُوْبَ وَالْاَسْبَاطِ وَمَآ اُوْتِيَ مُوْسٰى وَعِيْسٰى وَمَآ اُوْتِيَ النَّبِيُّوْنَ مِنْ رَّبِّهِمْۚ لَا نُفَرِّقُ بَيْنَ اَحَدٍ مِّنْهُمْۖ وَنَحْنُ لَهٗ مُسْلِمُوْنَ
+              - generic [ref=f2e3045]: ۝١٣٦
+            - paragraph [ref=f2e3046]: Qūlū āmannā billāhi wa mā unzila ilainā wa mā unzila ilā ibrāhīma wa ismā‘īla wa isḥāqa wa ya‘qūba wal-asbāṭi wa mā ūtiya mūsā wa ‘īsā wa mā ūtiyan-nabiyyūna mir rabbihim, lā nufarriqu baina aḥadim minhum wa naḥnu lahū muslimūn(a).
+            - paragraph [ref=f2e3047]: Katakanlah (wahai orang-orang yang beriman), “Kami beriman kepada Allah, pada apa yang diturunkan kepada kami, pada apa yang diturunkan kepada Ibrahim, Ismail, Ishaq, Ya‘qub dan keturunannya, pada apa yang diberikan kepada Musa dan Isa, serta pada apa yang diberikan kepada nabi-nabi dari Tuhan mereka. Kami tidak membeda-bedakan seorang pun di antara mereka dan (hanya) kepada-Nya kami berserah diri.”
+          - generic [ref=f2e3048]:
+            - generic [ref=f2e3049]:
+              - generic [ref=f2e3050]:
+                - generic [ref=f2e3051]: "137"
+                - generic [ref=f2e3052]: "QS. Al-Baqarah: 137"
+              - generic [ref=f2e3053]:
+                - button "Putar audio ayat 137" [ref=f2e3054] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3057] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3060] [cursor=pointer]:
+                  - generic [ref=f2e3061]: 📖
+                  - generic [ref=f2e3062]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3063] [cursor=pointer]
+            - generic [ref=f2e3066]:
+              - text: فَاِنْ اٰمَنُوْا بِمِثْلِ مَآ اٰمَنْتُمْ بِهٖ فَقَدِ اهْتَدَوْا ۚوَاِنْ تَوَلَّوْا فَاِنَّمَا هُمْ فِيْ شِقَاقٍۚ فَسَيَكْفِيْكَهُمُ اللّٰهُ ۚوَهُوَ السَّمِيْعُ الْعَلِيْمُ ۗ
+              - generic [ref=f2e3067]: ۝١٣٧
+            - paragraph [ref=f2e3068]: Fa'in āmanū bimiṡli mā āmantum bihī faqadihtadau, wa in tawallau fa'innamā hum fī syiqāq(in), fasayakfīkahumullāh(u), wa huwas-samī‘ul-‘alīm(u).
+            - paragraph [ref=f2e3069]: Jika mereka telah mengimani apa yang kamu imani, sungguh mereka telah mendapat petunjuk. Akan tetapi, jika mereka berpaling, sesungguhnya mereka berada dalam permusuhan (denganmu). Maka, Allah akan mencukupkanmu (dengan pelindungan-Nya) dari (kejahatan) mereka. Dia Maha Mendengar lagi Maha Mengetahui.
+          - generic [ref=f2e3070]:
+            - generic [ref=f2e3071]:
+              - generic [ref=f2e3072]:
+                - generic [ref=f2e3073]: "138"
+                - generic [ref=f2e3074]: "QS. Al-Baqarah: 138"
+              - generic [ref=f2e3075]:
+                - button "Putar audio ayat 138" [ref=f2e3076] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3079] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3082] [cursor=pointer]:
+                  - generic [ref=f2e3083]: 📖
+                  - generic [ref=f2e3084]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3085] [cursor=pointer]
+            - generic [ref=f2e3088]:
+              - text: صِبْغَةَ اللّٰهِ ۚ وَمَنْ اَحْسَنُ مِنَ اللّٰهِ صِبْغَةً ۖ وَّنَحْنُ لَهٗ عٰبِدُوْنَ
+              - generic [ref=f2e3089]: ۝١٣٨
+            - paragraph [ref=f2e3090]: Ṣibgatallāh(i), wa man aḥsanu minallāhi ṣibgataw wa naḥnu lahū ‘ābidūn(a).
+            - paragraph [ref=f2e3091]: (Peliharalah) sibgah Allah. Siapa yang lebih baik sibgahnya daripada Allah? Hanya kepada-Nya kami menyembah.
+          - generic [ref=f2e3092]:
+            - generic [ref=f2e3093]:
+              - generic [ref=f2e3094]:
+                - generic [ref=f2e3095]: "139"
+                - generic [ref=f2e3096]: "QS. Al-Baqarah: 139"
+              - generic [ref=f2e3097]:
+                - button "Putar audio ayat 139" [ref=f2e3098] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3101] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3104] [cursor=pointer]:
+                  - generic [ref=f2e3105]: 📖
+                  - generic [ref=f2e3106]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3107] [cursor=pointer]
+            - generic [ref=f2e3110]:
+              - text: قُلْ اَتُحَاۤجُّوْنَنَا فِى اللّٰهِ وَهُوَ رَبُّنَا وَرَبُّكُمْۚ وَلَنَآ اَعْمَالُنَا وَلَكُمْ اَعْمَالُكُمْۚ وَنَحْنُ لَهٗ مُخْلِصُوْنَ ۙ
+              - generic [ref=f2e3111]: ۝١٣٩
+            - paragraph [ref=f2e3112]: Qul atuḥājjūnanā fillāhi wa huwa rabbunā wa rabbukum, wa lanā a‘mālunā wa lakum a‘mālukum, wa naḥnu lahū mukhliṣūn(a).
+            - paragraph [ref=f2e3113]: Katakanlah (Nabi Muhammad), “Apakah kamu (Yahudi dan Nasrani) hendak berdebat dengan kami tentang Allah? Padahal, Dia adalah Tuhan kami dan Tuhan kamu. Bagi kami amalan kami, bagi kamu amalan kamu. Hanya kepada-Nya kami dengan tulus mengabdikan diri.
+          - generic [ref=f2e3114]:
+            - generic [ref=f2e3115]:
+              - generic [ref=f2e3116]:
+                - generic [ref=f2e3117]: "140"
+                - generic [ref=f2e3118]: "QS. Al-Baqarah: 140"
+              - generic [ref=f2e3119]:
+                - button "Putar audio ayat 140" [ref=f2e3120] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3123] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3126] [cursor=pointer]:
+                  - generic [ref=f2e3127]: 📖
+                  - generic [ref=f2e3128]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3129] [cursor=pointer]
+            - generic [ref=f2e3132]:
+              - text: اَمْ تَقُوْلُوْنَ اِنَّ اِبْرٰهٖمَ وَاِسْمٰعِيْلَ وَاِسْحٰقَ وَيَعْقُوْبَ وَالْاَسْبَاطَ كَانُوْا هُوْدًا اَوْ نَصٰرٰى ۗ قُلْ ءَاَنْتُمْ اَعْلَمُ اَمِ اللّٰهُ ۗ وَمَنْ اَظْلَمُ مِمَّنْ كَتَمَ شَهَادَةً عِنْدَهٗ مِنَ اللّٰهِ ۗ وَمَا اللّٰهُ بِغَافِلٍ عَمَّا تَعْمَلُوْنَ
+              - generic [ref=f2e3133]: ۝١٤٠
+            - paragraph [ref=f2e3134]: Am taqūlūna inna ibrāhīma wa ismā‘īla wa isḥāqa wa ya‘qūba wal-asbāṭa kānū hūdan au naṣārā, qul a'antum a‘lamu amillāh(u), wa man aẓlamu mimman katama syahādatan ‘indahū minallāh(i), wa mallāhu bigāfilin ‘ammā ta‘malūn(a).
+            - paragraph [ref=f2e3135]: Apakah kamu juga berkata bahwa Ibrahim, Ismail, Ishaq, Ya‘qub, dan keturunannya adalah penganut Yahudi atau Nasrani? Katakanlah, “Apakah kamu yang lebih mengetahui ataukah Allah? Siapakah yang lebih zalim daripada orang yang menyembunyikan kesaksian dari Allah yang ada padanya?” Allah sama sekali tidak lengah dari apa yang kamu kerjakan.
+          - generic [ref=f2e3136]:
+            - generic [ref=f2e3137]:
+              - generic [ref=f2e3138]:
+                - generic [ref=f2e3139]: "141"
+                - generic [ref=f2e3140]: "QS. Al-Baqarah: 141"
+              - generic [ref=f2e3141]:
+                - button "Putar audio ayat 141" [ref=f2e3142] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3145] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3148] [cursor=pointer]:
+                  - generic [ref=f2e3149]: 📖
+                  - generic [ref=f2e3150]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3151] [cursor=pointer]
+            - generic [ref=f2e3154]:
+              - text: تِلْكَ اُمَّةٌ قَدْ خَلَتْ ۚ لَهَا مَا كَسَبَتْ وَلَكُمْ مَّا كَسَبْتُمْ ۚ وَلَا تُسْـَٔلُوْنَ عَمَّا كَانُوْا يَعْمَلُوْنَ ࣖ ۔
+              - generic [ref=f2e3155]: ۝١٤١
+            - paragraph [ref=f2e3156]: Tilka ummatun qad khalat, lahā mā kasabat wa lakum mā kasabtum, wa lā tus'alūna ‘ammā kānū ya‘malūn(a).
+            - paragraph [ref=f2e3157]: Itulah umat yang telah lalu. Baginya apa yang telah mereka usahakan dan bagimu apa yang telah kamu usahakan. Kamu tidak akan diminta pertanggungjawaban tentang apa yang telah mereka kerjakan.
+          - generic [ref=f2e3158]:
+            - generic [ref=f2e3159]:
+              - generic [ref=f2e3160]:
+                - generic [ref=f2e3161]: "142"
+                - generic [ref=f2e3162]: "QS. Al-Baqarah: 142"
+              - generic [ref=f2e3163]:
+                - button "Putar audio ayat 142" [ref=f2e3164] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3167] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3170] [cursor=pointer]:
+                  - generic [ref=f2e3171]: 📖
+                  - generic [ref=f2e3172]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3173] [cursor=pointer]
+            - generic [ref=f2e3176]:
+              - text: ۞ سَيَقُوْلُ السُّفَهَاۤءُ مِنَ النَّاسِ مَا وَلّٰىهُمْ عَنْ قِبْلَتِهِمُ الَّتِيْ كَانُوْا عَلَيْهَا ۗ قُلْ لِّلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُۗ يَهْدِيْ مَنْ يَّشَاۤءُ اِلٰى صِرَاطٍ مُّسْتَقِيْمٍ
+              - generic [ref=f2e3177]: ۝١٤٢
+            - paragraph [ref=f2e3178]: Sayāqūlus-sufahā'u minan-nāsi mā wallāhum ‘an qiblatihimul-latī kānū ‘alaihā, qul lillāhil-masyriqu wal-magrib(u), yahdī may yasyā'u ilā ṣirāṭim mustaqīm(in).
+            - paragraph [ref=f2e3179]: Orang-orang yang kurang akal di antara manusia akan berkata, “Apakah yang memalingkan mereka (kaum muslim) dari kiblat yang dahulu mereka (berkiblat) kepadanya?” Katakanlah (Nabi Muhammad), “Milik Allahlah timur dan barat. Dia memberi petunjuk kepada siapa yang Dia kehendaki ke jalan yang lurus (berdasarkan kesiapannya untuk menerima petunjuk).”
+          - generic [ref=f2e3180]:
+            - generic [ref=f2e3181]:
+              - generic [ref=f2e3182]:
+                - generic [ref=f2e3183]: "143"
+                - generic [ref=f2e3184]: "QS. Al-Baqarah: 143"
+              - generic [ref=f2e3185]:
+                - button "Putar audio ayat 143" [ref=f2e3186] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3189] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3192] [cursor=pointer]:
+                  - generic [ref=f2e3193]: 📖
+                  - generic [ref=f2e3194]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3195] [cursor=pointer]
+            - generic [ref=f2e3198]:
+              - text: وَكَذٰلِكَ جَعَلْنٰكُمْ اُمَّةً وَّسَطًا لِّتَكُوْنُوْا شُهَدَاۤءَ عَلَى النَّاسِ وَيَكُوْنَ الرَّسُوْلُ عَلَيْكُمْ شَهِيْدًا ۗ وَمَا جَعَلْنَا الْقِبْلَةَ الَّتِيْ كُنْتَ عَلَيْهَآ اِلَّا لِنَعْلَمَ مَنْ يَّتَّبِعُ الرَّسُوْلَ مِمَّنْ يَّنْقَلِبُ عَلٰى عَقِبَيْهِۗ وَاِنْ كَانَتْ لَكَبِيْرَةً اِلَّا عَلَى الَّذِيْنَ هَدَى اللّٰهُ ۗوَمَا كَانَ اللّٰهُ لِيُضِيْعَ اِيْمَانَكُمْ ۗ اِنَّ اللّٰهَ بِالنَّاسِ لَرَءُوْفٌ رَّحِيْمٌ
+              - generic [ref=f2e3199]: ۝١٤٣
+            - paragraph [ref=f2e3200]: Wa każālika ja‘alnākum ummataw wasaṭal litakūnū syuhadā'a ‘alan-nāsi wa yakūnar-rasūlu ‘alaikum syahīdā(n), wa mā ja‘alnal-qiblatal-latī kunta ‘alaihā illā lina‘lama may yattabi‘ur-rasūla mimmay yanqalibu ‘alā ‘aqibaih(i), wa in kānat lakabīratan illā ‘alal-lażīna hadallāh(u), wa mā kānallāhu liyuḍī‘a īmānakum, innallāha bin-nāsi lara'ūfur raḥīm(un).
+            - paragraph [ref=f2e3201]: Demikian pula Kami telah menjadikan kamu (umat Islam) umat pertengahan agar kamu menjadi saksi atas (perbuatan) manusia dan agar Rasul (Nabi Muhammad) menjadi saksi atas (perbuatan) kamu. Kami tidak menetapkan kiblat (Baitulmaqdis) yang (dahulu) kamu berkiblat kepadanya, kecuali agar Kami mengetahui (dalam kenyataan) siapa yang mengikuti Rasul dan siapa yang berbalik ke belakang. Sesungguhnya (pemindahan kiblat) itu sangat berat, kecuali bagi orang yang telah diberi petunjuk oleh Allah. Allah tidak akan menyia-nyiakan imanmu. Sesungguhnya Allah benar-benar Maha Pengasih lagi Maha Penyayang kepada manusia.
+          - generic [ref=f2e3202]:
+            - generic [ref=f2e3203]:
+              - generic [ref=f2e3204]:
+                - generic [ref=f2e3205]: "144"
+                - generic [ref=f2e3206]: "QS. Al-Baqarah: 144"
+              - generic [ref=f2e3207]:
+                - button "Putar audio ayat 144" [ref=f2e3208] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3211] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3214] [cursor=pointer]:
+                  - generic [ref=f2e3215]: 📖
+                  - generic [ref=f2e3216]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3217] [cursor=pointer]
+            - generic [ref=f2e3220]:
+              - text: قَدْ نَرٰى تَقَلُّبَ وَجْهِكَ فِى السَّمَاۤءِۚ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضٰىهَا ۖ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ۗ وَحَيْثُ مَا كُنْتُمْ فَوَلُّوْا وُجُوْهَكُمْ شَطْرَهٗ ۗ وَاِنَّ الَّذِيْنَ اُوْتُوا الْكِتٰبَ لَيَعْلَمُوْنَ اَنَّهُ الْحَقُّ مِنْ رَّبِّهِمْ ۗ وَمَا اللّٰهُ بِغَافِلٍ عَمَّا يَعْمَلُوْنَ
+              - generic [ref=f2e3221]: ۝١٤٤
+            - paragraph [ref=f2e3222]: Qad narā taqallubaka wajhika fis-samā'(i), fa lanuwalliyannaka qiblatan tarḍāhā, fawalli wajhaka syaṭral-masjidil-ḥarām(i), wa ḥaiṡumā kuntum fawallū wujūhakum syaṭrah(ū), wa innal-lażīna ūtul-kitāba laya‘lamūna annahul-ḥaqqu mir rabbihim, wa mallāhu bigāfilin ‘ammā ya‘malūn(a).
+            - paragraph [ref=f2e3223]: Sungguh, Kami melihat wajahmu (Nabi Muhammad) sering menengadah ke langit. Maka, pasti akan Kami palingkan engkau ke kiblat yang engkau sukai. Lalu, hadapkanlah wajahmu ke arah Masjidilharam. Di mana pun kamu sekalian berada, hadapkanlah wajahmu ke arah itu. Sesungguhnya orang-orang yang diberi kitab benar-benar mengetahui bahwa (pemindahan kiblat ke Masjidilharam) itu adalah kebenaran dari Tuhan mereka. Allah tidak lengah terhadap apa yang mereka kerjakan.
+          - generic [ref=f2e3224]:
+            - generic [ref=f2e3225]:
+              - generic [ref=f2e3226]:
+                - generic [ref=f2e3227]: "145"
+                - generic [ref=f2e3228]: "QS. Al-Baqarah: 145"
+              - generic [ref=f2e3229]:
+                - button "Putar audio ayat 145" [ref=f2e3230] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3233] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3236] [cursor=pointer]:
+                  - generic [ref=f2e3237]: 📖
+                  - generic [ref=f2e3238]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3239] [cursor=pointer]
+            - generic [ref=f2e3242]:
+              - text: وَلَىِٕنْ اَتَيْتَ الَّذِيْنَ اُوْتُوا الْكِتٰبَ بِكُلِّ اٰيَةٍ مَّا تَبِعُوْا قِبْلَتَكَ ۚ وَمَآ اَنْتَ بِتَابِعٍ قِبْلَتَهُمْ ۚ وَمَا بَعْضُهُمْ بِتَابِعٍ قِبْلَةَ بَعْضٍۗ وَلَىِٕنِ اتَّبَعْتَ اَهْوَاۤءَهُمْ مِّنْۢ بَعْدِ مَاجَاۤءَكَ مِنَ الْعِلْمِ ۙ اِنَّكَ اِذًا لَّمِنَ الظّٰلِمِيْنَ ۘ
+              - generic [ref=f2e3243]: ۝١٤٥
+            - paragraph [ref=f2e3244]: Wa la'in ataital-lażīna ūtul-kitāba bikulli āyatim mā tabi‘ū qiblatak(a), wa mā anta bitābi‘in qiblatahum, wa mā ba‘ḍuhum bitābi‘in qiblata ba‘ḍ(in), wa la'inittaba‘ta ahwā'ahum mim ba‘di mā jā'aka minal-‘ilm(i), innaka iżal laminaẓ-ẓālimīn(a).
+            - paragraph [ref=f2e3245]: Sungguh, jika engkau (Nabi Muhammad) mendatangkan ayat-ayat (keterangan) kepada orang-orang yang diberi kitab itu, mereka tidak akan mengikuti kiblatmu. Engkau pun tidak akan mengikuti kiblat mereka. Sebagian mereka (pun) tidak akan mengikuti kiblat sebagian yang lain. Sungguh, jika engkau mengikuti keinginan mereka setelah sampai ilmu kepadamu, niscaya engkau termasuk orang-orang zalim.
+          - generic [ref=f2e3246]:
+            - generic [ref=f2e3247]:
+              - generic [ref=f2e3248]:
+                - generic [ref=f2e3249]: "146"
+                - generic [ref=f2e3250]: "QS. Al-Baqarah: 146"
+              - generic [ref=f2e3251]:
+                - button "Putar audio ayat 146" [ref=f2e3252] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3255] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3258] [cursor=pointer]:
+                  - generic [ref=f2e3259]: 📖
+                  - generic [ref=f2e3260]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3261] [cursor=pointer]
+            - generic [ref=f2e3264]:
+              - text: اَلَّذِيْنَ اٰتَيْنٰهُمُ الْكِتٰبَ يَعْرِفُوْنَهٗ كَمَا يَعْرِفُوْنَ اَبْنَاۤءَهُمْ ۗ وَاِنَّ فَرِيْقًا مِّنْهُمْ لَيَكْتُمُوْنَ الْحَقَّ وَهُمْ يَعْلَمُوْنَ
+              - generic [ref=f2e3265]: ۝١٤٦
+            - paragraph [ref=f2e3266]: Allażīna ātaināhumul-kitāba ya‘rifūnahū kamā ya‘rifūna abnā'ahum, wa inna farīqam minhum layaktumūnal-ḥaqqa wa hum ya‘lamūn(a).
+            - paragraph [ref=f2e3267]: Orang-orang yang telah Kami anugerahi Kitab (Taurat dan Injil) mengenalnya (Nabi Muhammad) seperti mereka mengenal anak-anak mereka sendiri. Sesungguhnya sekelompok dari mereka pasti menyembunyikan kebenaran, sedangkan mereka mengetahui(-nya).
+          - generic [ref=f2e3268]:
+            - generic [ref=f2e3269]:
+              - generic [ref=f2e3270]:
+                - generic [ref=f2e3271]: "147"
+                - generic [ref=f2e3272]: "QS. Al-Baqarah: 147"
+              - generic [ref=f2e3273]:
+                - button "Putar audio ayat 147" [ref=f2e3274] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3277] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3280] [cursor=pointer]:
+                  - generic [ref=f2e3281]: 📖
+                  - generic [ref=f2e3282]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3283] [cursor=pointer]
+            - generic [ref=f2e3286]:
+              - text: اَلْحَقُّ مِنْ رَّبِّكَ فَلَا تَكُوْنَنَّ مِنَ الْمُمْتَرِيْنَ ࣖ
+              - generic [ref=f2e3287]: ۝١٤٧
+            - paragraph [ref=f2e3288]: Al-ḥaqqu mir rabbika falā takūnanna minal-mumtarīn(a).
+            - paragraph [ref=f2e3289]: Kebenaran itu dari Tuhanmu. Maka, janganlah sekali-kali engkau (Nabi Muhammad) termasuk orang-orang yang ragu.
+          - generic [ref=f2e3290]:
+            - generic [ref=f2e3291]:
+              - generic [ref=f2e3292]:
+                - generic [ref=f2e3293]: "148"
+                - generic [ref=f2e3294]: "QS. Al-Baqarah: 148"
+              - generic [ref=f2e3295]:
+                - button "Putar audio ayat 148" [ref=f2e3296] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3299] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3302] [cursor=pointer]:
+                  - generic [ref=f2e3303]: 📖
+                  - generic [ref=f2e3304]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3305] [cursor=pointer]
+            - generic [ref=f2e3308]:
+              - text: وَلِكُلٍّ وِّجْهَةٌ هُوَ مُوَلِّيْهَا فَاسْتَبِقُوا الْخَيْرٰتِۗ اَيْنَ مَا تَكُوْنُوْا يَأْتِ بِكُمُ اللّٰهُ جَمِيْعًا ۗاِنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ
+              - generic [ref=f2e3309]: ۝١٤٨
+            - paragraph [ref=f2e3310]: Wa likulliw wijhatun huwa muwallīhā fastabiqul-khairāt(i), aina mā takūnū ya'ti bikumullāhu jamī‘ā(n), innallāha ‘alā kulli syai'in qadīr(un).
+            - paragraph [ref=f2e3311]: Bagi setiap umat ada kiblat yang dia menghadap ke arahnya. Maka, berlomba-lombalah kamu dalam berbagai kebajikan. Di mana saja kamu berada, pasti Allah akan mengumpulkan kamu semuanya. Sesungguhnya Allah Maha Kuasa atas segala sesuatu.
+          - generic [ref=f2e3312]:
+            - generic [ref=f2e3313]:
+              - generic [ref=f2e3314]:
+                - generic [ref=f2e3315]: "149"
+                - generic [ref=f2e3316]: "QS. Al-Baqarah: 149"
+              - generic [ref=f2e3317]:
+                - button "Putar audio ayat 149" [ref=f2e3318] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3321] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3324] [cursor=pointer]:
+                  - generic [ref=f2e3325]: 📖
+                  - generic [ref=f2e3326]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3327] [cursor=pointer]
+            - generic [ref=f2e3330]:
+              - text: وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ۗ وَاِنَّهٗ لَلْحَقُّ مِنْ رَّبِّكَ ۗ وَمَا اللّٰهُ بِغَافِلٍ عَمَّا تَعْمَلُوْنَ
+              - generic [ref=f2e3331]: ۝١٤٩
+            - paragraph [ref=f2e3332]: Wa min ḥaiṡu kharajta fawalli wajhaka syaṭral-masjidil-ḥarām(i), wa innahū lal-ḥaqqu mir rabbik(a), wa mallāhu bigāfilin ‘ammā ta‘malūn(a).
+            - paragraph [ref=f2e3333]: Dari mana pun engkau (Nabi Muhammad) keluar, hadapkanlah wajahmu ke arah Masjidilharam. Sesungguhnya (hal) itu benar-benar (ketentuan) yang hak (pasti, yang tidak diragukan lagi) dari Tuhanmu. Allah tidak lengah terhadap apa yang kamu kerjakan.
+          - generic [ref=f2e3334]:
+            - generic [ref=f2e3335]:
+              - generic [ref=f2e3336]:
+                - generic [ref=f2e3337]: "150"
+                - generic [ref=f2e3338]: "QS. Al-Baqarah: 150"
+              - generic [ref=f2e3339]:
+                - button "Putar audio ayat 150" [ref=f2e3340] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3343] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3346] [cursor=pointer]:
+                  - generic [ref=f2e3347]: 📖
+                  - generic [ref=f2e3348]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3349] [cursor=pointer]
+            - generic [ref=f2e3352]:
+              - text: وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ۗ وَحَيْثُ مَا كُنْتُمْ فَوَلُّوْا وُجُوْهَكُمْ شَطْرَهٗ ۙ لِئَلَّا يَكُوْنَ لِلنَّاسِ عَلَيْكُمْ حُجَّةٌ اِلَّا الَّذِيْنَ ظَلَمُوْا مِنْهُمْ فَلَا تَخْشَوْهُمْ وَاخْشَوْنِيْ وَلِاُتِمَّ نِعْمَتِيْ عَلَيْكُمْ وَلَعَلَّكُمْ تَهْتَدُوْنَۙ
+              - generic [ref=f2e3353]: ۝١٥٠
+            - paragraph [ref=f2e3354]: Wa min ḥaiṡu kharajta fa walli wajhaka syaṭral-masjidil-ḥarām(i), wa ḥaiṡumā kuntum fawallū wujūhakum syaṭrah(ū), li'allā yakūna lin-nāsi ‘alaikum ḥujjatun illal-lażīna ẓalamū minhum, falā takhsyauhum wakhsyaunī, wa li'utimma ni‘matī ‘alaikum wa la‘allakum tahtadūn(a).
+            - paragraph [ref=f2e3355]: Dari mana pun engkau (Nabi Muhammad) keluar, maka hadapkanlah wajahmu ke arah Masjidilharam. Di mana saja kamu berada, maka hadapkanlah wajahmu ke arahnya agar tidak ada alasan bagi manusia (untuk menentangmu), kecuali orang-orang yang zalim di antara mereka. Maka, janganlah kamu takut kepada mereka, tetapi takutlah kepada-Ku agar Aku sempurnakan nikmat-Ku kepadamu dan agar kamu mendapat petunjuk.
+          - generic [ref=f2e3356]:
+            - generic [ref=f2e3357]:
+              - generic [ref=f2e3358]:
+                - generic [ref=f2e3359]: "151"
+                - generic [ref=f2e3360]: "QS. Al-Baqarah: 151"
+              - generic [ref=f2e3361]:
+                - button "Putar audio ayat 151" [ref=f2e3362] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3365] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3368] [cursor=pointer]:
+                  - generic [ref=f2e3369]: 📖
+                  - generic [ref=f2e3370]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3371] [cursor=pointer]
+            - generic [ref=f2e3374]:
+              - text: كَمَآ اَرْسَلْنَا فِيْكُمْ رَسُوْلًا مِّنْكُمْ يَتْلُوْا عَلَيْكُمْ اٰيٰتِنَا وَيُزَكِّيْكُمْ وَيُعَلِّمُكُمُ الْكِتٰبَ وَالْحِكْمَةَ وَيُعَلِّمُكُمْ مَّا لَمْ تَكُوْنُوْا تَعْلَمُوْنَۗ
+              - generic [ref=f2e3375]: ۝١٥١
+            - paragraph [ref=f2e3376]: Kamā arsalnā fīkum rasūlam minkum yatlū ‘alaikum āyātinā wa yuzakkīkum wa yu‘allimukumul-kitāba wal-ḥikmata wa yu‘allimukum mā lam takūnū ta‘lamūn(a).
+            - paragraph [ref=f2e3377]: Sebagaimana (Kami telah menyempurnakan nikmat kepadamu), Kami pun mengutus kepadamu seorang Rasul (Nabi Muhammad) dari (kalangan) kamu yang membacakan kepadamu ayat-ayat Kami, menyucikan kamu, dan mengajarkan kepadamu Kitab (Al-Qur’an) dan hikmah (sunah), serta mengajarkan apa yang belum kamu ketahui.
+          - generic [ref=f2e3378]:
+            - generic [ref=f2e3379]:
+              - generic [ref=f2e3380]:
+                - generic [ref=f2e3381]: "152"
+                - generic [ref=f2e3382]: "QS. Al-Baqarah: 152"
+              - generic [ref=f2e3383]:
+                - button "Putar audio ayat 152" [ref=f2e3384] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3387] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3390] [cursor=pointer]:
+                  - generic [ref=f2e3391]: 📖
+                  - generic [ref=f2e3392]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3393] [cursor=pointer]
+            - generic [ref=f2e3396]:
+              - text: فَاذْكُرُوْنِيْٓ اَذْكُرْكُمْ وَاشْكُرُوْا لِيْ وَلَا تَكْفُرُوْنِ ࣖ
+              - generic [ref=f2e3397]: ۝١٥٢
+            - paragraph [ref=f2e3398]: Fażkurūnī ażkurkum wasykurū lī wa lā takfurūn(i).
+            - paragraph [ref=f2e3399]: Maka, ingatlah kepada-Ku, Aku pun akan ingat kepadamu. Bersyukurlah kepada-Ku dan janganlah kamu ingkar kepada-Ku.
+          - generic [ref=f2e3400]:
+            - generic [ref=f2e3401]:
+              - generic [ref=f2e3402]:
+                - generic [ref=f2e3403]: "153"
+                - generic [ref=f2e3404]: "QS. Al-Baqarah: 153"
+              - generic [ref=f2e3405]:
+                - button "Putar audio ayat 153" [ref=f2e3406] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3409] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3412] [cursor=pointer]:
+                  - generic [ref=f2e3413]: 📖
+                  - generic [ref=f2e3414]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3415] [cursor=pointer]
+            - generic [ref=f2e3418]:
+              - text: يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا اسْتَعِيْنُوْا بِالصَّبْرِ وَالصَّلٰوةِ ۗ اِنَّ اللّٰهَ مَعَ الصّٰبِرِيْنَ
+              - generic [ref=f2e3419]: ۝١٥٣
+            - paragraph [ref=f2e3420]: Yā ayyuhal-lażīna āmanusta‘īnū biṣ-ṣabri waṣ-ṣalāh(ti), innallāha ma‘aṣ-ṣābirīn(a).
+            - paragraph [ref=f2e3421]: Wahai orang-orang yang beriman, mohonlah pertolongan (kepada Allah) dengan sabar dan salat. Sesungguhnya Allah beserta orang-orang yang sabar.
+          - generic [ref=f2e3422]:
+            - generic [ref=f2e3423]:
+              - generic [ref=f2e3424]:
+                - generic [ref=f2e3425]: "154"
+                - generic [ref=f2e3426]: "QS. Al-Baqarah: 154"
+              - generic [ref=f2e3427]:
+                - button "Putar audio ayat 154" [ref=f2e3428] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3431] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3434] [cursor=pointer]:
+                  - generic [ref=f2e3435]: 📖
+                  - generic [ref=f2e3436]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3437] [cursor=pointer]
+            - generic [ref=f2e3440]:
+              - text: وَلَا تَقُوْلُوْا لِمَنْ يُّقْتَلُ فِيْ سَبِيْلِ اللّٰهِ اَمْوَاتٌ ۗ بَلْ اَحْيَاۤءٌ وَّلٰكِنْ لَّا تَشْعُرُوْنَ
+              - generic [ref=f2e3441]: ۝١٥٤
+            - paragraph [ref=f2e3442]: Wa lā taqūlū limay yuqtalu fī sabīlillāhi amwāt(un), bal aḥyā'uw wa lākil lā tasy‘urūn(a).
+            - paragraph [ref=f2e3443]: Janganlah kamu mengatakan bahwa orang-orang yang terbunuh di jalan Allah (mereka) telah mati. Namun, (sebenarnya mereka) hidup, tetapi kamu tidak menyadarinya.
+          - generic [ref=f2e3444]:
+            - generic [ref=f2e3445]:
+              - generic [ref=f2e3446]:
+                - generic [ref=f2e3447]: "155"
+                - generic [ref=f2e3448]: "QS. Al-Baqarah: 155"
+              - generic [ref=f2e3449]:
+                - button "Putar audio ayat 155" [ref=f2e3450] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3453] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3456] [cursor=pointer]:
+                  - generic [ref=f2e3457]: 📖
+                  - generic [ref=f2e3458]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3459] [cursor=pointer]
+            - generic [ref=f2e3462]:
+              - text: وَلَنَبْلُوَنَّكُمْ بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوْعِ وَنَقْصٍ مِّنَ الْاَمْوَالِ وَالْاَنْفُسِ وَالثَّمَرٰتِۗ وَبَشِّرِ الصّٰبِرِيْنَ
+              - generic [ref=f2e3463]: ۝١٥٥
+            - paragraph [ref=f2e3464]: Wa lanabluwannakum bisyai'im minal-khaufi wal-jū‘i wa naqaṣim minal-amwāli wal-anfusi waṡ-ṡamarāt(i), wa basysyiriṣ-ṣābirīn(a).
+            - paragraph [ref=f2e3465]: Kami pasti akan mengujimu dengan sedikit ketakutan dan kelaparan, kekurangan harta, jiwa, dan buah-buahan. Sampaikanlah (wahai Nabi Muhammad,) kabar gembira kepada orang-orang sabar,
+          - generic [ref=f2e3466]:
+            - generic [ref=f2e3467]:
+              - generic [ref=f2e3468]:
+                - generic [ref=f2e3469]: "156"
+                - generic [ref=f2e3470]: "QS. Al-Baqarah: 156"
+              - generic [ref=f2e3471]:
+                - button "Putar audio ayat 156" [ref=f2e3472] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3475] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3478] [cursor=pointer]:
+                  - generic [ref=f2e3479]: 📖
+                  - generic [ref=f2e3480]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3481] [cursor=pointer]
+            - generic [ref=f2e3484]:
+              - text: اَلَّذِيْنَ اِذَآ اَصَابَتْهُمْ مُّصِيْبَةٌ ۗ قَالُوْٓا اِنَّا لِلّٰهِ وَاِنَّآ اِلَيْهِ رٰجِعُوْنَۗ
+              - generic [ref=f2e3485]: ۝١٥٦
+            - paragraph [ref=f2e3486]: Allażīna iżā aṣābathum muṣībah(tun), qālū innā lillāhi wa innā ilaihi rāji‘ūn(a).
+            - paragraph [ref=f2e3487]: (yaitu) orang-orang yang apabila ditimpa musibah, mereka mengucapkan “Innā lillāhi wa innā ilaihi rāji‘ūn” (sesungguhnya kami adalah milik Allah dan sesungguhnya hanya kepada-Nya kami akan kembali).
+          - generic [ref=f2e3488]:
+            - generic [ref=f2e3489]:
+              - generic [ref=f2e3490]:
+                - generic [ref=f2e3491]: "157"
+                - generic [ref=f2e3492]: "QS. Al-Baqarah: 157"
+              - generic [ref=f2e3493]:
+                - button "Putar audio ayat 157" [ref=f2e3494] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3497] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3500] [cursor=pointer]:
+                  - generic [ref=f2e3501]: 📖
+                  - generic [ref=f2e3502]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3503] [cursor=pointer]
+            - generic [ref=f2e3506]:
+              - text: اُولٰۤىِٕكَ عَلَيْهِمْ صَلَوٰتٌ مِّنْ رَّبِّهِمْ وَرَحْمَةٌ ۗوَاُولٰۤىِٕكَ هُمُ الْمُهْتَدُوْنَ
+              - generic [ref=f2e3507]: ۝١٥٧
+            - paragraph [ref=f2e3508]: Ulā'ika ‘alaihim ṣalawātum mir rabbihim wa raḥmah(tun), wa ulā'ika humul-muhtadūn(a).
+            - paragraph [ref=f2e3509]: Mereka itulah yang memperoleh ampunan dan rahmat dari Tuhannya dan mereka itulah orang-orang yang mendapat petunjuk.
+          - generic [ref=f2e3510]:
+            - generic [ref=f2e3511]:
+              - generic [ref=f2e3512]:
+                - generic [ref=f2e3513]: "158"
+                - generic [ref=f2e3514]: "QS. Al-Baqarah: 158"
+              - generic [ref=f2e3515]:
+                - button "Putar audio ayat 158" [ref=f2e3516] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3519] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3522] [cursor=pointer]:
+                  - generic [ref=f2e3523]: 📖
+                  - generic [ref=f2e3524]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3525] [cursor=pointer]
+            - generic [ref=f2e3528]:
+              - text: ۞ اِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَاۤىِٕرِ اللّٰهِ ۚ فَمَنْ حَجَّ الْبَيْتَ اَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ اَنْ يَّطَّوَّفَ بِهِمَا ۗ وَمَنْ تَطَوَّعَ خَيْرًاۙ فَاِنَّ اللّٰهَ شَاكِرٌ عَلِيْمٌ
+              - generic [ref=f2e3529]: ۝١٥٨
+            - paragraph [ref=f2e3530]: Innaṣ-ṣafā wal-marwata min sya‘ā'irillāh(i), faman ḥajjal-baita awi‘tamara falā junāḥa ‘alaihi ay yaṭṭawwafa bihimā, wa man taṭawwa‘a khairan fa innallāha syākirun ‘alīm(un).
+            - paragraph [ref=f2e3531]: Sesungguhnya Safa dan Marwah merupakan sebagian syiar (agama) Allah. Maka, siapa beribadah haji ke Baitullah atau berumrah, tidak ada dosa baginya mengerjakan sai antara keduanya. Siapa yang dengan kerelaan hati mengerjakan kebajikan, maka sesungguhnya Allah Maha Mensyukuri, lagi Maha Mengetahui.
+          - generic [ref=f2e3532]:
+            - generic [ref=f2e3533]:
+              - generic [ref=f2e3534]:
+                - generic [ref=f2e3535]: "159"
+                - generic [ref=f2e3536]: "QS. Al-Baqarah: 159"
+              - generic [ref=f2e3537]:
+                - button "Putar audio ayat 159" [ref=f2e3538] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3541] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3544] [cursor=pointer]:
+                  - generic [ref=f2e3545]: 📖
+                  - generic [ref=f2e3546]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3547] [cursor=pointer]
+            - generic [ref=f2e3550]:
+              - text: اِنَّ الَّذِيْنَ يَكْتُمُوْنَ مَآ اَنْزَلْنَا مِنَ الْبَيِّنٰتِ وَالْهُدٰى مِنْۢ بَعْدِ مَا بَيَّنّٰهُ لِلنَّاسِ فِى الْكِتٰبِۙ اُولٰۤىِٕكَ يَلْعَنُهُمُ اللّٰهُ وَيَلْعَنُهُمُ اللّٰعِنُوْنَۙ
+              - generic [ref=f2e3551]: ۝١٥٩
+            - paragraph [ref=f2e3552]: Innal-lażīna yaktumūna mā anzalnā minal-bayyināti wal-hudā mim ba‘di mā bayyannāhu lin-nāsi fil-kitāb(i), ulā'ika yal‘anuhumullāhu wa yal‘anuhumul-lā‘inūn(a).
+            - paragraph [ref=f2e3553]: Sesungguhnya orang-orang yang menyembunyikan apa yang telah Kami turunkan berupa keterangan-keterangan dan petunjuk, setelah Kami jelaskan kepada manusia dalam Kitab (Al-Qur’an), mereka itulah yang dilaknat Allah dan dilaknat (pula) oleh mereka yang melaknat,
+          - generic [ref=f2e3554]:
+            - generic [ref=f2e3555]:
+              - generic [ref=f2e3556]:
+                - generic [ref=f2e3557]: "160"
+                - generic [ref=f2e3558]: "QS. Al-Baqarah: 160"
+              - generic [ref=f2e3559]:
+                - button "Putar audio ayat 160" [ref=f2e3560] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3563] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3566] [cursor=pointer]:
+                  - generic [ref=f2e3567]: 📖
+                  - generic [ref=f2e3568]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3569] [cursor=pointer]
+            - generic [ref=f2e3572]:
+              - text: اِلَّا الَّذِيْنَ تَابُوْا وَاَصْلَحُوْا وَبَيَّنُوْا فَاُولٰۤىِٕكَ اَتُوْبُ عَلَيْهِمْ ۚ وَاَنَا التَّوَّابُ الرَّحِيْمُ
+              - generic [ref=f2e3573]: ۝١٦٠
+            - paragraph [ref=f2e3574]: Illal-lażīna tābū wa aṣlaḥū wa bayyanū fa'ulā'ika atūbu ‘alaihim, wa anat-tawwābur-raḥīm(u).
+            - paragraph [ref=f2e3575]: kecuali orang-orang yang telah bertobat, mengadakan perbaikan, dan menjelaskan(-nya). Mereka itulah yang Aku terima tobatnya. Akulah Yang Maha Penerima Tobat lagi Maha Penyayang.
+          - generic [ref=f2e3576]:
+            - generic [ref=f2e3577]:
+              - generic [ref=f2e3578]:
+                - generic [ref=f2e3579]: "161"
+                - generic [ref=f2e3580]: "QS. Al-Baqarah: 161"
+              - generic [ref=f2e3581]:
+                - button "Putar audio ayat 161" [ref=f2e3582] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3585] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3588] [cursor=pointer]:
+                  - generic [ref=f2e3589]: 📖
+                  - generic [ref=f2e3590]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3591] [cursor=pointer]
+            - generic [ref=f2e3594]:
+              - text: اِنَّ الَّذِيْنَ كَفَرُوْا وَمَاتُوْا وَهُمْ كُفَّارٌ اُولٰۤىِٕكَ عَلَيْهِمْ لَعْنَةُ اللّٰهِ وَالْمَلٰۤىِٕكَةِ وَالنَّاسِ اَجْمَعِيْنَۙ
+              - generic [ref=f2e3595]: ۝١٦١
+            - paragraph [ref=f2e3596]: Innal-lażīna kafarū wa mātū wa hum kuffārun ulā'ika ‘alaihim la‘natullāhi wal-malā'ikati wan-nāsi ajma‘īn(a).
+            - paragraph [ref=f2e3597]: Sesungguhnya orang-orang yang kufur dan mati dalam keadaan kafir, mereka itu mendapat laknat Allah, para malaikat, dan manusia seluruhnya.
+          - generic [ref=f2e3598]:
+            - generic [ref=f2e3599]:
+              - generic [ref=f2e3600]:
+                - generic [ref=f2e3601]: "162"
+                - generic [ref=f2e3602]: "QS. Al-Baqarah: 162"
+              - generic [ref=f2e3603]:
+                - button "Putar audio ayat 162" [ref=f2e3604] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3607] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3610] [cursor=pointer]:
+                  - generic [ref=f2e3611]: 📖
+                  - generic [ref=f2e3612]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3613] [cursor=pointer]
+            - generic [ref=f2e3616]:
+              - text: خٰلِدِيْنَ فِيْهَا ۚ لَا يُخَفَّفُ عَنْهُمُ الْعَذَابُ وَلَا هُمْ يُنْظَرُوْنَ
+              - generic [ref=f2e3617]: ۝١٦٢
+            - paragraph [ref=f2e3618]: Khālidīna fīhā, lā yukhaffafu ‘anhumul-‘ażābu wa lā hum yunẓarūn(a).
+            - paragraph [ref=f2e3619]: Mereka kekal di dalamnya (laknat). Tidak akan diringankan azab dari mereka, dan mereka tidak diberi penangguhan.
+          - generic [ref=f2e3620]:
+            - generic [ref=f2e3621]:
+              - generic [ref=f2e3622]:
+                - generic [ref=f2e3623]: "163"
+                - generic [ref=f2e3624]: "QS. Al-Baqarah: 163"
+              - generic [ref=f2e3625]:
+                - button "Putar audio ayat 163" [ref=f2e3626] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3629] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3632] [cursor=pointer]:
+                  - generic [ref=f2e3633]: 📖
+                  - generic [ref=f2e3634]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3635] [cursor=pointer]
+            - generic [ref=f2e3638]:
+              - text: وَاِلٰهُكُمْ اِلٰهٌ وَّاحِدٌۚ لَآاِلٰهَ اِلَّا هُوَ الرَّحْمٰنُ الرَّحِيْمُ ࣖ
+              - generic [ref=f2e3639]: ۝١٦٣
+            - paragraph [ref=f2e3640]: Wa ilāhukum ilāhuw wāḥid(un), lā ilāha illā huwar-raḥmānur-raḥīm(u).
+            - paragraph [ref=f2e3641]: Tuhan kamu adalah Tuhan Yang Maha Esa. Tidak ada tuhan selain Dia Yang Maha Pengasih lagi Maha Penyayang.
+          - generic [ref=f2e3642]:
+            - generic [ref=f2e3643]:
+              - generic [ref=f2e3644]:
+                - generic [ref=f2e3645]: "164"
+                - generic [ref=f2e3646]: "QS. Al-Baqarah: 164"
+              - generic [ref=f2e3647]:
+                - button "Putar audio ayat 164" [ref=f2e3648] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3651] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3654] [cursor=pointer]:
+                  - generic [ref=f2e3655]: 📖
+                  - generic [ref=f2e3656]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3657] [cursor=pointer]
+            - generic [ref=f2e3660]:
+              - text: اِنَّ فِيْ خَلْقِ السَّمٰوٰتِ وَالْاَرْضِ وَاخْتِلَافِ الَّيْلِ وَالنَّهَارِ وَالْفُلْكِ الَّتِيْ تَجْرِيْ فِى الْبَحْرِ بِمَا يَنْفَعُ النَّاسَ وَمَآ اَنْزَلَ اللّٰهُ مِنَ السَّمَاۤءِ مِنْ مَّاۤءٍ فَاَحْيَا بِهِ الْاَرْضَ بَعْدَ مَوْتِهَا وَبَثَّ فِيْهَا مِنْ كُلِّ دَاۤبَّةٍ ۖ وَّتَصْرِيْفِ الرِّيٰحِ وَالسَّحَابِ الْمُسَخَّرِ بَيْنَ السَّمَاۤءِ وَالْاَرْضِ لَاٰيٰتٍ لِّقَوْمٍ يَّعْقِلُوْنَ
+              - generic [ref=f2e3661]: ۝١٦٤
+            - paragraph [ref=f2e3662]: Inna fī khalqis-samāwāti wal-arḍi wakhtilāfil-laili wan-nahāri wal-fulkil-latī tajrī fil-baḥri bimā yanfa‘un-nāsa wa mā anzalallāhu minas-samā'i mim mā'in fa aḥyā bihil-arḍa ba‘da mautihā wa baṡṡa fīhā min kulli dābbah(tin), wa taṣrīfir-riyāḥi was-saḥābil-musakhkhari bainas-samā'i wal-arḍi la'āyātil liqaumiy ya‘qilūn(a).
+            - paragraph [ref=f2e3663]: Sesungguhnya pada penciptaan langit dan bumi, pergantian malam dan siang, bahtera yang berlayar di laut dengan (muatan) yang bermanfaat bagi manusia, apa yang Allah turunkan dari langit berupa air, lalu dengannya Dia menghidupkan bumi setelah mati (kering), dan Dia menebarkan di dalamnya semua jenis hewan, dan pengisaran angin dan awan yang dikendalikan antara langit dan bumi, (semua itu) sungguh merupakan tanda-tanda (kebesaran Allah) bagi kaum yang mengerti.
+          - generic [ref=f2e3664]:
+            - generic [ref=f2e3665]:
+              - generic [ref=f2e3666]:
+                - generic [ref=f2e3667]: "165"
+                - generic [ref=f2e3668]: "QS. Al-Baqarah: 165"
+              - generic [ref=f2e3669]:
+                - button "Putar audio ayat 165" [ref=f2e3670] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3673] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3676] [cursor=pointer]:
+                  - generic [ref=f2e3677]: 📖
+                  - generic [ref=f2e3678]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3679] [cursor=pointer]
+            - generic [ref=f2e3682]:
+              - text: وَمِنَ النَّاسِ مَنْ يَّتَّخِذُ مِنْ دُوْنِ اللّٰهِ اَنْدَادًا يُّحِبُّوْنَهُمْ كَحُبِّ اللّٰهِ ۗ وَالَّذِيْنَ اٰمَنُوْٓا اَشَدُّ حُبًّا لِّلّٰهِ ۙوَلَوْ يَرَى الَّذِيْنَ ظَلَمُوْٓا اِذْ يَرَوْنَ الْعَذَابَۙ اَنَّ الْقُوَّةَ لِلّٰهِ جَمِيْعًا ۙوَّاَنَّ اللّٰهَ شَدِيْدُ الْعَذَابِ
+              - generic [ref=f2e3683]: ۝١٦٥
+            - paragraph [ref=f2e3684]: Wa minan-nāsi may yattakhiżu min dūnillāhi andāday yuḥibbūnahum kaḥubbillāh(i), wal-lażīna āmanū asyaddu ḥubbal lillāh(i), wa lau yaral-lażīna ẓalamū iż yaraunal-‘ażāb(a), annal-quwwata lillāhi jamī‘ā(n), wa annallāha syadīdul-‘ażāb(i).
+            - paragraph [ref=f2e3685]: Di antara manusia ada yang menjadikan (sesuatu) selain Allah sebagai tandingan-tandingan (bagi-Nya) yang mereka cintai seperti mencintai Allah. Adapun orang-orang yang beriman sangat kuat cinta mereka kepada Allah. Sekiranya orang-orang yang berbuat zalim itu melihat, ketika mereka melihat azab (pada hari Kiamat), bahwa kekuatan itu semuanya milik Allah dan bahwa Allah sangat keras azab-Nya, (niscaya mereka menyesal).
+          - generic [ref=f2e3686]:
+            - generic [ref=f2e3687]:
+              - generic [ref=f2e3688]:
+                - generic [ref=f2e3689]: "166"
+                - generic [ref=f2e3690]: "QS. Al-Baqarah: 166"
+              - generic [ref=f2e3691]:
+                - button "Putar audio ayat 166" [ref=f2e3692] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3695] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3698] [cursor=pointer]:
+                  - generic [ref=f2e3699]: 📖
+                  - generic [ref=f2e3700]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3701] [cursor=pointer]
+            - generic [ref=f2e3704]:
+              - text: اِذْ تَبَرَّاَ الَّذِيْنَ اتُّبِعُوْا مِنَ الَّذِيْنَ اتَّبَعُوْا وَرَاَوُا الْعَذَابَ وَتَقَطَّعَتْ بِهِمُ الْاَسْبَابُ
+              - generic [ref=f2e3705]: ۝١٦٦
+            - paragraph [ref=f2e3706]: Iż tabarra'al-lażīnattubi‘ū minal-lażīnattaba‘ū wa ra'awul-‘ażāba wa taqaṭṭa‘at bihimul-asbāb(u).
+            - paragraph [ref=f2e3707]: (Yaitu) ketika orang-orang yang diikuti berlepas tangan dari orang-orang yang mengikuti saat mereka (orang-orang yang diikuti) melihat azab, dan (ketika) segala hubungan antara mereka terputus.
+          - generic [ref=f2e3708]:
+            - generic [ref=f2e3709]:
+              - generic [ref=f2e3710]:
+                - generic [ref=f2e3711]: "167"
+                - generic [ref=f2e3712]: "QS. Al-Baqarah: 167"
+              - generic [ref=f2e3713]:
+                - button "Putar audio ayat 167" [ref=f2e3714] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3717] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3720] [cursor=pointer]:
+                  - generic [ref=f2e3721]: 📖
+                  - generic [ref=f2e3722]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3723] [cursor=pointer]
+            - generic [ref=f2e3726]:
+              - text: وَقَالَ الَّذِيْنَ اتَّبَعُوْا لَوْ اَنَّ لَنَا كَرَّةً فَنَتَبَرَّاَ مِنْهُمْ ۗ كَمَا تَبَرَّءُوْا مِنَّا ۗ كَذٰلِكَ يُرِيْهِمُ اللّٰهُ اَعْمَالَهُمْ حَسَرٰتٍ عَلَيْهِمْ ۗ وَمَا هُمْ بِخٰرِجِيْنَ مِنَ النَّارِ ࣖ
+              - generic [ref=f2e3727]: ۝١٦٧
+            - paragraph [ref=f2e3728]: Wa qālal-lażīnattaba‘ū lau anna lanā karratan fa natabarra'a minhum, kamā tabarra'ū minnā, każālika yurīhimullāhu a‘mālahum ḥasarātin ‘alaihim, wa mā hum bikhārijīna minan-nār(i).
+            - paragraph [ref=f2e3729]: Orang-orang yang mengikuti berkata, “Andaikan saja kami mendapat kesempatan kembali (ke dunia), tentu kami akan berlepas tangan dari mereka sebagaimana mereka berlepas tangan dari kami.” Demikianlah Allah memperlihatkan kepada mereka amal perbuatan mereka sebagai penyesalan bagi mereka. Mereka sungguh tidak akan keluar dari neraka.
+          - generic [ref=f2e3730]:
+            - generic [ref=f2e3731]:
+              - generic [ref=f2e3732]:
+                - generic [ref=f2e3733]: "168"
+                - generic [ref=f2e3734]: "QS. Al-Baqarah: 168"
+              - generic [ref=f2e3735]:
+                - button "Putar audio ayat 168" [ref=f2e3736] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3739] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3742] [cursor=pointer]:
+                  - generic [ref=f2e3743]: 📖
+                  - generic [ref=f2e3744]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3745] [cursor=pointer]
+            - generic [ref=f2e3748]:
+              - text: يٰٓاَيُّهَا النَّاسُ كُلُوْا مِمَّا فِى الْاَرْضِ حَلٰلًا طَيِّبًا ۖوَّلَا تَتَّبِعُوْا خُطُوٰتِ الشَّيْطٰنِۗ اِنَّهٗ لَكُمْ عَدُوٌّ مُّبِيْنٌ
+              - generic [ref=f2e3749]: ۝١٦٨
+            - paragraph [ref=f2e3750]: Yā ayyuhan-nāsu kulū mimmā fil-arḍi ḥalālan ṭayyibā(n), wa lā tattabi‘ū khuṭuwātisy-syaiṭān(i), innahū lakum ‘aduwwum mubīn(un).
+            - paragraph [ref=f2e3751]: Wahai manusia, makanlah sebagian (makanan) di bumi yang halal lagi baik dan janganlah mengikuti langkah-langkah setan. Sesungguhnya ia bagimu merupakan musuh yang nyata.
+          - generic [ref=f2e3752]:
+            - generic [ref=f2e3753]:
+              - generic [ref=f2e3754]:
+                - generic [ref=f2e3755]: "169"
+                - generic [ref=f2e3756]: "QS. Al-Baqarah: 169"
+              - generic [ref=f2e3757]:
+                - button "Putar audio ayat 169" [ref=f2e3758] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3761] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3764] [cursor=pointer]:
+                  - generic [ref=f2e3765]: 📖
+                  - generic [ref=f2e3766]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3767] [cursor=pointer]
+            - generic [ref=f2e3770]:
+              - text: اِنَّمَا يَأْمُرُكُمْ بِالسُّوْۤءِ وَالْفَحْشَاۤءِ وَاَنْ تَقُوْلُوْا عَلَى اللّٰهِ مَا لَا تَعْلَمُوْنَ
+              - generic [ref=f2e3771]: ۝١٦٩
+            - paragraph [ref=f2e3772]: Innamā ya'murukum bis-sū'i wal-faḥsyā'i wa an taqūlū ‘alallāhi mā lā ta‘lamūn(a).
+            - paragraph [ref=f2e3773]: Sesungguhnya (setan) hanya menyuruh kamu untuk berbuat jahat dan keji serta mengatakan tentang Allah apa yang tidak kamu ketahui.
+          - generic [ref=f2e3774]:
+            - generic [ref=f2e3775]:
+              - generic [ref=f2e3776]:
+                - generic [ref=f2e3777]: "170"
+                - generic [ref=f2e3778]: "QS. Al-Baqarah: 170"
+              - generic [ref=f2e3779]:
+                - button "Putar audio ayat 170" [ref=f2e3780] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3783] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3786] [cursor=pointer]:
+                  - generic [ref=f2e3787]: 📖
+                  - generic [ref=f2e3788]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3789] [cursor=pointer]
+            - generic [ref=f2e3792]:
+              - text: وَاِذَا قِيْلَ لَهُمُ اتَّبِعُوْا مَآ اَنْزَلَ اللّٰهُ قَالُوْا بَلْ نَتَّبِعُ مَآ اَلْفَيْنَا عَلَيْهِ اٰبَاۤءَنَا ۗ اَوَلَوْ كَانَ اٰبَاۤؤُهُمْ لَا يَعْقِلُوْنَ شَيْـًٔا وَّلَا يَهْتَدُوْنَ
+              - generic [ref=f2e3793]: ۝١٧٠
+            - paragraph [ref=f2e3794]: Wa iżā qīla lahumuttabi‘ū mā anzalallāhu qālū bal nattabi‘u mā alfainā ‘alaihi ābā'anā, awalau kāna ābā'uhum lā ya‘qilūna syai'aw wa lā yahtadūn(a).
+            - paragraph [ref=f2e3795]: Apabila dikatakan kepada mereka, “Ikutilah apa yang telah diturunkan Allah,” mereka menjawab, “Tidak. Kami tetap mengikuti kebiasaan yang kami dapati pada nenek moyang kami.” Apakah (mereka akan mengikuti juga) walaupun nenek moyang mereka (itu) tidak mengerti apa pun dan tidak mendapat petunjuk?
+          - generic [ref=f2e3796]:
+            - generic [ref=f2e3797]:
+              - generic [ref=f2e3798]:
+                - generic [ref=f2e3799]: "171"
+                - generic [ref=f2e3800]: "QS. Al-Baqarah: 171"
+              - generic [ref=f2e3801]:
+                - button "Putar audio ayat 171" [ref=f2e3802] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3805] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3808] [cursor=pointer]:
+                  - generic [ref=f2e3809]: 📖
+                  - generic [ref=f2e3810]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3811] [cursor=pointer]
+            - generic [ref=f2e3814]:
+              - text: وَمَثَلُ الَّذِيْنَ كَفَرُوْا كَمَثَلِ الَّذِيْ يَنْعِقُ بِمَا لَا يَسْمَعُ اِلَّا دُعَاۤءً وَّنِدَاۤءً ۗ صُمٌّ ۢ بُكْمٌ عُمْيٌ فَهُمْ لَا يَعْقِلُوْنَ
+              - generic [ref=f2e3815]: ۝١٧١
+            - paragraph [ref=f2e3816]: Wa maṡalul-lażīna kafarū kamaṡalil-lażī yan‘iqu bimā lā yasma‘u illā du‘ā'aw wa nidā'ā(n), ṣummum bukmun ‘umyun fahum lā ya‘qilūn(a).
+            - paragraph [ref=f2e3817]: Perumpamaan (penyeru) orang-orang yang kufur adalah seperti (penggembala) yang meneriaki (gembalaannya) yang tidak mendengar (memahami) selain panggilan dan teriakan (saja). (Mereka) tuli, bisu, dan buta sehingga mereka tidak mengerti.
+          - generic [ref=f2e3818]:
+            - generic [ref=f2e3819]:
+              - generic [ref=f2e3820]:
+                - generic [ref=f2e3821]: "172"
+                - generic [ref=f2e3822]: "QS. Al-Baqarah: 172"
+              - generic [ref=f2e3823]:
+                - button "Putar audio ayat 172" [ref=f2e3824] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3827] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3830] [cursor=pointer]:
+                  - generic [ref=f2e3831]: 📖
+                  - generic [ref=f2e3832]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3833] [cursor=pointer]
+            - generic [ref=f2e3836]:
+              - text: يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا كُلُوْا مِنْ طَيِّبٰتِ مَا رَزَقْنٰكُمْ وَاشْكُرُوْا لِلّٰهِ اِنْ كُنْتُمْ اِيَّاهُ تَعْبُدُوْنَ
+              - generic [ref=f2e3837]: ۝١٧٢
+            - paragraph [ref=f2e3838]: Yā ayyuhal-lażīna āmanū kulū min ṭayyibāti mā razaqnākum wasykurū lillāhi in kuntum iyyāhu ta‘budūn(a).
+            - paragraph [ref=f2e3839]: Wahai orang-orang yang beriman, makanlah apa-apa yang baik yang Kami anugerahkan kepadamu dan bersyukurlah kepada Allah jika kamu benar-benar hanya menyembah kepada-Nya.
+          - generic [ref=f2e3840]:
+            - generic [ref=f2e3841]:
+              - generic [ref=f2e3842]:
+                - generic [ref=f2e3843]: "173"
+                - generic [ref=f2e3844]: "QS. Al-Baqarah: 173"
+              - generic [ref=f2e3845]:
+                - button "Putar audio ayat 173" [ref=f2e3846] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3849] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3852] [cursor=pointer]:
+                  - generic [ref=f2e3853]: 📖
+                  - generic [ref=f2e3854]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3855] [cursor=pointer]
+            - generic [ref=f2e3858]:
+              - text: اِنَّمَا حَرَّمَ عَلَيْكُمُ الْمَيْتَةَ وَالدَّمَ وَلَحْمَ الْخِنْزِيْرِ وَمَآ اُهِلَّ بِهٖ لِغَيْرِ اللّٰهِ ۚ فَمَنِ اضْطُرَّ غَيْرَ بَاغٍ وَّلَا عَادٍ فَلَآ اِثْمَ عَلَيْهِ ۗ اِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ
+              - generic [ref=f2e3859]: ۝١٧٣
+            - paragraph [ref=f2e3860]: Innamā ḥarrama ‘alaikumul-maitata wad-dama wa laḥmal-khinzīri wa mā uhilla bihī ligairillāh(i), fa maniḍṭurra gaira bāgiw wa lā ‘ādin falā iṡma ‘alaih(i), innallāha gafūrur raḥīm(un).
+            - paragraph [ref=f2e3861]: Sesungguhnya Dia hanya mengharamkan atasmu bangkai, darah, daging babi, dan (daging) hewan yang disembelih dengan (menyebut nama) selain Allah. Akan tetapi, siapa yang terpaksa (memakannya), bukan karena menginginkannya dan tidak (pula) melampaui batas, maka tidak ada dosa baginya. Sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.
+          - generic [ref=f2e3862]:
+            - generic [ref=f2e3863]:
+              - generic [ref=f2e3864]:
+                - generic [ref=f2e3865]: "174"
+                - generic [ref=f2e3866]: "QS. Al-Baqarah: 174"
+              - generic [ref=f2e3867]:
+                - button "Putar audio ayat 174" [ref=f2e3868] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3871] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3874] [cursor=pointer]:
+                  - generic [ref=f2e3875]: 📖
+                  - generic [ref=f2e3876]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3877] [cursor=pointer]
+            - generic [ref=f2e3880]:
+              - text: اِنَّ الَّذِيْنَ يَكْتُمُوْنَ مَآ اَنْزَلَ اللّٰهُ مِنَ الْكِتٰبِ وَيَشْتَرُوْنَ بِهٖ ثَمَنًا قَلِيْلًاۙ اُولٰۤىِٕكَ مَا يَأْكُلُوْنَ فِيْ بُطُوْنِهِمْ اِلَّا النَّارَ وَلَا يُكَلِّمُهُمُ اللّٰهُ يَوْمَ الْقِيٰمَةِ وَلَا يُزَكِّيْهِمْ ۚوَلَهُمْ عَذَابٌ اَلِيْمٌ
+              - generic [ref=f2e3881]: ۝١٧٤
+            - paragraph [ref=f2e3882]: Innal-lażīna yaktumūna mā anzalallāhu minal-kitābi wa yasytarūna bihī ṡamanan qalīlā(n), ulā'ika mā ya'kulūna fī buṭūnihim illan-nāra wa lā yukallimuhumullāhu yaumal-qiyāmati wa lā yuzakkīhim, wa lahum ‘ażābun alīm(un).
+            - paragraph [ref=f2e3883]: Sesungguhnya orang-orang yang menyembunyikan apa yang telah diturunkan Allah, yaitu Kitab (Taurat), dan menukarkannya dengan harga murah, mereka hanya menelan api neraka ke dalam perutnya. Allah tidak akan menyapa mereka pada hari Kiamat dan tidak akan menyucikan mereka. Bagi mereka azab yang sangat pedih.
+          - generic [ref=f2e3884]:
+            - generic [ref=f2e3885]:
+              - generic [ref=f2e3886]:
+                - generic [ref=f2e3887]: "175"
+                - generic [ref=f2e3888]: "QS. Al-Baqarah: 175"
+              - generic [ref=f2e3889]:
+                - button "Putar audio ayat 175" [ref=f2e3890] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3893] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3896] [cursor=pointer]:
+                  - generic [ref=f2e3897]: 📖
+                  - generic [ref=f2e3898]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3899] [cursor=pointer]
+            - generic [ref=f2e3902]:
+              - text: اُولٰۤىِٕكَ الَّذِيْنَ اشْتَرَوُا الضَّلٰلَةَ بِالْهُدٰى وَالْعَذَابَ بِالْمَغْفِرَةِ ۚ فَمَآ اَصْبَرَهُمْ عَلَى النَّارِ
+              - generic [ref=f2e3903]: ۝١٧٥
+            - paragraph [ref=f2e3904]: Ulā'ikal-lażīnasytarawuḍ-ḍalālata bil-hudā wal-‘ażāba bil-magfirah(ti), famā aṣbarahum ‘alan-nār(i).
+            - paragraph [ref=f2e3905]: Mereka itulah yang membeli kesesatan dengan petunjuk dan azab dengan ampunan. Maka, alangkah beraninya mereka menentang api neraka.
+          - generic [ref=f2e3906]:
+            - generic [ref=f2e3907]:
+              - generic [ref=f2e3908]:
+                - generic [ref=f2e3909]: "176"
+                - generic [ref=f2e3910]: "QS. Al-Baqarah: 176"
+              - generic [ref=f2e3911]:
+                - button "Putar audio ayat 176" [ref=f2e3912] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3915] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3918] [cursor=pointer]:
+                  - generic [ref=f2e3919]: 📖
+                  - generic [ref=f2e3920]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3921] [cursor=pointer]
+            - generic [ref=f2e3924]:
+              - text: ذٰلِكَ بِاَنَّ اللّٰهَ نَزَّلَ الْكِتٰبَ بِالْحَقِّ ۗ وَاِنَّ الَّذِيْنَ اخْتَلَفُوْا فِى الْكِتٰبِ لَفِيْ شِقَاقٍۢ بَعِيْدٍ ࣖ
+              - generic [ref=f2e3925]: ۝١٧٦
+            - paragraph [ref=f2e3926]: Żālika bi'annallāha nazzalal-kitāba bil-ḥaqq(i), wa innal-lażīnakhtalafū fil-kitābi lafī syiqāqim ba‘īd(in).
+            - paragraph [ref=f2e3927]: Yang demikian itu disebabkan Allah telah menurunkan kitab suci dengan hak. Sesungguhnya orang-orang yang berselisih paham tentang (kebenaran) kitab suci itu benar-benar dalam perpecahan yang jauh.
+          - generic [ref=f2e3928]:
+            - generic [ref=f2e3929]:
+              - generic [ref=f2e3930]:
+                - generic [ref=f2e3931]: "177"
+                - generic [ref=f2e3932]: "QS. Al-Baqarah: 177"
+              - generic [ref=f2e3933]:
+                - button "Putar audio ayat 177" [ref=f2e3934] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3937] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3940] [cursor=pointer]:
+                  - generic [ref=f2e3941]: 📖
+                  - generic [ref=f2e3942]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3943] [cursor=pointer]
+            - generic [ref=f2e3946]:
+              - text: ۞ لَيْسَ الْبِرَّاَنْ تُوَلُّوْا وُجُوْهَكُمْ قِبَلَ الْمَشْرِقِ وَالْمَغْرِبِ وَلٰكِنَّ الْبِرَّ مَنْ اٰمَنَ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِ وَالْمَلٰۤىِٕكَةِ وَالْكِتٰبِ وَالنَّبِيّٖنَ ۚ وَاٰتَى الْمَالَ عَلٰى حُبِّهٖ ذَوِى الْقُرْبٰى وَالْيَتٰمٰى وَالْمَسٰكِيْنَ وَابْنَ السَّبِيْلِۙ وَالسَّاۤىِٕلِيْنَ وَفىِ الرِّقَابِۚ وَاَقَامَ الصَّلٰوةَ وَاٰتَى الزَّكٰوةَ ۚ وَالْمُوْفُوْنَ بِعَهْدِهِمْ اِذَا عَاهَدُوْا ۚ وَالصّٰبِرِيْنَ فِى الْبَأْسَاۤءِ وَالضَّرَّاۤءِ وَحِيْنَ الْبَأْسِۗ اُولٰۤىِٕكَ الَّذِيْنَ صَدَقُوْا ۗوَاُولٰۤىِٕكَ هُمُ الْمُتَّقُوْنَ
+              - generic [ref=f2e3947]: ۝١٧٧
+            - paragraph [ref=f2e3948]: Laisal-birra an tuwallū wujūhakum qibalal-masyriqi wal-magribi wa lākinnal-birra man āmana billāhi wal-yaumil ākhiri wal-malā'ikati wal-kitābi wan-nabiyyīn(a), wa ātal-māla ‘alā ḥubbihī żawil-qurbā wal-yatāmā wal-masākīna wabnas-sabīl(i), was-sā'ilīna wa fir-riqāb(i), wa aqāmaṣ-ṣalāta wa ātaz-zakāh(ta), wal mūfūna bi‘ahdihim iżā ‘āhadū, waṣ-ṣābirīna fil-ba'sā'i waḍ-ḍarrā'i wa ḥīnal-ba's(i), ulā'ikal-lażīna ṣadaqū, wa ulā'ika humul-muttaqūn(a).
+            - paragraph [ref=f2e3949]: Kebajikan itu bukanlah menghadapkan wajahmu ke arah timur dan barat, melainkan kebajikan itu ialah (kebajikan) orang yang beriman kepada Allah, hari Akhir, malaikat-malaikat, kitab suci, dan nabi-nabi; memberikan harta yang dicintainya kepada kerabat, anak yatim, orang miskin, musafir, peminta-minta, dan (memerdekakan) hamba sahaya; melaksanakan salat; menunaikan zakat; menepati janji apabila berjanji; sabar dalam kemelaratan, penderitaan, dan pada masa peperangan. Mereka itulah orang-orang yang benar dan mereka itulah orang-orang yang bertakwa.
+          - generic [ref=f2e3950]:
+            - generic [ref=f2e3951]:
+              - generic [ref=f2e3952]:
+                - generic [ref=f2e3953]: "178"
+                - generic [ref=f2e3954]: "QS. Al-Baqarah: 178"
+              - generic [ref=f2e3955]:
+                - button "Putar audio ayat 178" [ref=f2e3956] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3959] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3962] [cursor=pointer]:
+                  - generic [ref=f2e3963]: 📖
+                  - generic [ref=f2e3964]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3965] [cursor=pointer]
+            - generic [ref=f2e3968]:
+              - text: يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا كُتِبَ عَلَيْكُمُ الْقِصَاصُ فِى الْقَتْلٰىۗ اَلْحُرُّ بِالْحُرِّ وَالْعَبْدُ بِالْعَبْدِ وَالْاُنْثٰى بِالْاُنْثٰىۗ فَمَنْ عُفِيَ لَهٗ مِنْ اَخِيْهِ شَيْءٌ فَاتِّبَاعٌ ۢبِالْمَعْرُوْفِ وَاَدَاۤءٌ اِلَيْهِ بِاِحْسَانٍ ۗ ذٰلِكَ تَخْفِيْفٌ مِّنْ رَّبِّكُمْ وَرَحْمَةٌ ۗفَمَنِ اعْتَدٰى بَعْدَ ذٰلِكَ فَلَهٗ عَذَابٌ اَلِيْمٌ
+              - generic [ref=f2e3969]: ۝١٧٨
+            - paragraph [ref=f2e3970]: Yā ayyuhal-lażīna āmanū kutiba ‘alaikumul-qiṣāṣu fil-qatlā, al-ḥurru bil-ḥurri wal-‘abdu bil-‘abdi wal-unṡā bil-unṡā, faman ‘ufiya lahū min akhīhi syai'un fattibā‘um bil-ma‘rūfi wa adā'un ilaihi bi iḥsān(in), żālika takhfīfum mir rabbikum wa raḥmah(tun), fa mani‘tadā ba‘da żālika fa lahū ‘ażābun alīm(un).
+            - paragraph [ref=f2e3971]: Wahai orang-orang yang beriman, diwajibkan kepadamu (melaksanakan) kisas berkenaan dengan orang-orang yang dibunuh. Orang merdeka dengan orang merdeka, hamba sahaya dengan hamba sahaya, dan perempuan dengan perempuan. Siapa yang memperoleh maaf dari saudaranya hendaklah mengikutinya dengan cara yang patut dan hendaklah menunaikan kepadanya dengan cara yang baik. Yang demikian itu adalah keringanan dan rahmat dari Tuhanmu. Siapa yang melampaui batas setelah itu, maka ia akan mendapat azab yang sangat pedih.
+          - generic [ref=f2e3972]:
+            - generic [ref=f2e3973]:
+              - generic [ref=f2e3974]:
+                - generic [ref=f2e3975]: "179"
+                - generic [ref=f2e3976]: "QS. Al-Baqarah: 179"
+              - generic [ref=f2e3977]:
+                - button "Putar audio ayat 179" [ref=f2e3978] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e3981] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e3984] [cursor=pointer]:
+                  - generic [ref=f2e3985]: 📖
+                  - generic [ref=f2e3986]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e3987] [cursor=pointer]
+            - generic [ref=f2e3990]:
+              - text: وَلَكُمْ فِى الْقِصَاصِ حَيٰوةٌ يّٰٓاُولِى الْاَلْبَابِ لَعَلَّكُمْ تَتَّقُوْنَ
+              - generic [ref=f2e3991]: ۝١٧٩
+            - paragraph [ref=f2e3992]: Wa lakum fil-qiṣāṣi ḥayātuy yā ulil-albābi la‘allakum tattaqūn(a).
+            - paragraph [ref=f2e3993]: Dalam kisas itu ada (jaminan) kehidupan bagimu, wahai orang-orang yang berakal agar kamu bertakwa.
+          - generic [ref=f2e3994]:
+            - generic [ref=f2e3995]:
+              - generic [ref=f2e3996]:
+                - generic [ref=f2e3997]: "180"
+                - generic [ref=f2e3998]: "QS. Al-Baqarah: 180"
+              - generic [ref=f2e3999]:
+                - button "Putar audio ayat 180" [ref=f2e4000] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4003] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4006] [cursor=pointer]:
+                  - generic [ref=f2e4007]: 📖
+                  - generic [ref=f2e4008]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4009] [cursor=pointer]
+            - generic [ref=f2e4012]:
+              - text: كُتِبَ عَلَيْكُمْ اِذَا حَضَرَ اَحَدَكُمُ الْمَوْتُ اِنْ تَرَكَ خَيْرًا ۖ ۨالْوَصِيَّةُ لِلْوَالِدَيْنِ وَالْاَقْرَبِيْنَ بِالْمَعْرُوْفِۚ حَقًّا عَلَى الْمُتَّقِيْنَ ۗ
+              - generic [ref=f2e4013]: ۝١٨٠
+            - paragraph [ref=f2e4014]: Kutiba ‘alaikum iżā ḥaḍara aḥadakumul-mautu in taraka kahirā(n), al-waṣiyyatu lil-wālidaini wal-aqrabīna bil-ma‘rūf(i), ḥaqqan ‘alal-muttaqīn(a).
+            - paragraph [ref=f2e4015]: Diwajibkan kepadamu, apabila seseorang di antara kamu didatangi (tanda-tanda) maut sedang dia meninggalkan kebaikan (harta yang banyak), berwasiat kepada kedua orang tua dan karib kerabat dengan cara yang patut (sebagai) kewajiban bagi orang-orang yang bertakwa.
+          - generic [ref=f2e4016]:
+            - generic [ref=f2e4017]:
+              - generic [ref=f2e4018]:
+                - generic [ref=f2e4019]: "181"
+                - generic [ref=f2e4020]: "QS. Al-Baqarah: 181"
+              - generic [ref=f2e4021]:
+                - button "Putar audio ayat 181" [ref=f2e4022] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4025] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4028] [cursor=pointer]:
+                  - generic [ref=f2e4029]: 📖
+                  - generic [ref=f2e4030]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4031] [cursor=pointer]
+            - generic [ref=f2e4034]:
+              - text: فَمَنْۢ بَدَّلَهٗ بَعْدَمَا سَمِعَهٗ فَاِنَّمَآ اِثْمُهٗ عَلَى الَّذِيْنَ يُبَدِّلُوْنَهٗ ۗ اِنَّ اللّٰهَ سَمِيْعٌ عَلِيْمٌ ۗ
+              - generic [ref=f2e4035]: ۝١٨١
+            - paragraph [ref=f2e4036]: Famam baddalahū ba‘da mā sami‘ahū fa innamā iṡmuhū ‘alal-lażīna yubaddilūnah(ū), innallāha samī‘un ‘alīm(un).
+            - paragraph [ref=f2e4037]: Siapa yang mengubahnya (wasiat itu), setelah mendengarnya, sesungguhnya dosanya hanya bagi orang yang mengubahnya. Sesungguhnya Allah Maha Mendengar lagi Maha Mengetahui.
+          - generic [ref=f2e4038]:
+            - generic [ref=f2e4039]:
+              - generic [ref=f2e4040]:
+                - generic [ref=f2e4041]: "182"
+                - generic [ref=f2e4042]: "QS. Al-Baqarah: 182"
+              - generic [ref=f2e4043]:
+                - button "Putar audio ayat 182" [ref=f2e4044] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4047] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4050] [cursor=pointer]:
+                  - generic [ref=f2e4051]: 📖
+                  - generic [ref=f2e4052]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4053] [cursor=pointer]
+            - generic [ref=f2e4056]:
+              - text: فَمَنْ خَافَ مِنْ مُّوْصٍ جَنَفًا اَوْ اِثْمًا فَاَصْلَحَ بَيْنَهُمْ فَلَآ اِثْمَ عَلَيْهِ ۗ اِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ ࣖ
+              - generic [ref=f2e4057]: ۝١٨٢
+            - paragraph [ref=f2e4058]: Faman khāfa mim mūṣin janafan au iṡman fa aṣlaḥa bainahum falā iṡma ‘alaih(i), innallāha gafūrur raḥīm(un).
+            - paragraph [ref=f2e4059]: Akan tetapi, siapa yang khawatir terhadap pewasiat (akan berlaku) tidak adil atau berbuat dosa, lalu dia mendamaikan mereka, dia tidak berdosa. Sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.
+          - generic [ref=f2e4060]:
+            - generic [ref=f2e4061]:
+              - generic [ref=f2e4062]:
+                - generic [ref=f2e4063]: "183"
+                - generic [ref=f2e4064]: "QS. Al-Baqarah: 183"
+              - generic [ref=f2e4065]:
+                - button "Putar audio ayat 183" [ref=f2e4066] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4069] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4072] [cursor=pointer]:
+                  - generic [ref=f2e4073]: 📖
+                  - generic [ref=f2e4074]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4075] [cursor=pointer]
+            - generic [ref=f2e4078]:
+              - text: يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِيْنَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُوْنَۙ
+              - generic [ref=f2e4079]: ۝١٨٣
+            - paragraph [ref=f2e4080]: Yā ayyuhal-lażīna āmanū kutiba ‘alaikumuṣ-ṣiyāmu kamā kutiba ‘alal-lażīna min qablikum la‘allakum tattaqūn(a).
+            - paragraph [ref=f2e4081]: Wahai orang-orang yang beriman, diwajibkan atas kamu berpuasa sebagaimana diwajibkan atas orang-orang sebelum kamu agar kamu bertakwa.
+          - generic [ref=f2e4082]:
+            - generic [ref=f2e4083]:
+              - generic [ref=f2e4084]:
+                - generic [ref=f2e4085]: "184"
+                - generic [ref=f2e4086]: "QS. Al-Baqarah: 184"
+              - generic [ref=f2e4087]:
+                - button "Putar audio ayat 184" [ref=f2e4088] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4091] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4094] [cursor=pointer]:
+                  - generic [ref=f2e4095]: 📖
+                  - generic [ref=f2e4096]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4097] [cursor=pointer]
+            - generic [ref=f2e4100]:
+              - text: اَيَّامًا مَّعْدُوْدٰتٍۗ فَمَنْ كَانَ مِنْكُمْ مَّرِيْضًا اَوْ عَلٰى سَفَرٍ فَعِدَّةٌ مِّنْ اَيَّامٍ اُخَرَ ۗوَعَلَى الَّذِيْنَ يُطِيْقُوْنَهٗ فِدْيَةٌ طَعَامُ مِسْكِيْنٍۗ فَمَنْ تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَّهٗ ۗوَاَنْ تَصُوْمُوْا خَيْرٌ لَّكُمْ اِنْ كُنْتُمْ تَعْلَمُوْنَ
+              - generic [ref=f2e4101]: ۝١٨٤
+            - paragraph [ref=f2e4102]: Ayyāmam ma‘dūdāt(in), faman kāna minkum marīḍan au ‘alā safarin fa ‘iddatum min ayyāmin ukhar(a), wa ‘alal-lażīna yuṭīqūnahū fidyatun ṭa‘āmu miskīn(in), faman taṭawwa‘a khairan fahuwa khairul lah(ū), wa an taṣūmū khairul lakum in kuntum ta‘lamūn(a).
+            - paragraph [ref=f2e4103]: (Yaitu) beberapa hari tertentu. Maka, siapa di antara kamu sakit atau dalam perjalanan (lalu tidak berpuasa), (wajib mengganti) sebanyak hari (yang dia tidak berpuasa itu) pada hari-hari yang lain. Bagi orang yang berat menjalankannya, wajib membayar fidyah, (yaitu) memberi makan seorang miskin. Siapa dengan kerelaan hati mengerjakan kebajikan, itu lebih baik baginya dan berpuasa itu lebih baik bagimu jika kamu mengetahui.
+          - generic [ref=f2e4104]:
+            - generic [ref=f2e4105]:
+              - generic [ref=f2e4106]:
+                - generic [ref=f2e4107]: "185"
+                - generic [ref=f2e4108]: "QS. Al-Baqarah: 185"
+              - generic [ref=f2e4109]:
+                - button "Putar audio ayat 185" [ref=f2e4110] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4113] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4116] [cursor=pointer]:
+                  - generic [ref=f2e4117]: 📖
+                  - generic [ref=f2e4118]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4119] [cursor=pointer]
+            - generic [ref=f2e4122]:
+              - text: شَهْرُ رَمَضَانَ الَّذِيْٓ اُنْزِلَ فِيْهِ الْقُرْاٰنُ هُدًى لِّلنَّاسِ وَبَيِّنٰتٍ مِّنَ الْهُدٰى وَالْفُرْقَانِۚ فَمَنْ شَهِدَ مِنْكُمُ الشَّهْرَ فَلْيَصُمْهُ ۗوَمَنْ كَانَ مَرِيْضًا اَوْ عَلٰى سَفَرٍ فَعِدَّةٌ مِّنْ اَيَّامٍ اُخَرَ ۗيُرِيْدُ اللّٰهُ بِكُمُ الْيُسْرَ وَلَا يُرِيْدُ بِكُمُ الْعُسْرَ ۖوَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللّٰهَ عَلٰى مَا هَدٰىكُمْ وَلَعَلَّكُمْ تَشْكُرُوْنَ
+              - generic [ref=f2e4123]: ۝١٨٥
+            - paragraph [ref=f2e4124]: Syahru ramaḍānal-lażī unzila fīhil-qur'ānu hudal lin-nāsi wa bayyinātim minal-hudā wal-furqān(i), faman syahida minkumusy-syahra falyaṣumh(u) wa man kāna marīḍan au ‘alā safarin fa ‘iddatum min ayyāmin ukhar(a), yurīdullāhu bikumul-yusra wa lā yurīdu bikumul-‘usr(a), wa litukmilul-‘iddata wa litukabbirullāha ‘alā mā hadākum wa la‘allakum tasykurūn(a).
+            - paragraph [ref=f2e4125]: Bulan Ramadan adalah (bulan) yang di dalamnya diturunkan Al-Qur’an sebagai petunjuk bagi manusia dan penjelasan-penjelasan mengenai petunjuk itu serta pembeda (antara yang hak dan yang batil). Oleh karena itu, siapa di antara kamu hadir (di tempat tinggalnya atau bukan musafir) pada bulan itu, berpuasalah. Siapa yang sakit atau dalam perjalanan (lalu tidak berpuasa), maka (wajib menggantinya) sebanyak hari (yang ditinggalkannya) pada hari-hari yang lain. Allah menghendaki kemudahan bagimu dan tidak menghendaki kesukaran. Hendaklah kamu mencukupkan bilangannya dan mengagungkan Allah atas petunjuk-Nya yang diberikan kepadamu agar kamu bersyukur.
+          - generic [ref=f2e4126]:
+            - generic [ref=f2e4127]:
+              - generic [ref=f2e4128]:
+                - generic [ref=f2e4129]: "186"
+                - generic [ref=f2e4130]: "QS. Al-Baqarah: 186"
+              - generic [ref=f2e4131]:
+                - button "Putar audio ayat 186" [ref=f2e4132] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4135] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4138] [cursor=pointer]:
+                  - generic [ref=f2e4139]: 📖
+                  - generic [ref=f2e4140]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4141] [cursor=pointer]
+            - generic [ref=f2e4144]:
+              - text: وَاِذَا سَاَلَكَ عِبَادِيْ عَنِّيْ فَاِنِّيْ قَرِيْبٌ ۗ اُجِيْبُ دَعْوَةَ الدَّاعِ اِذَا دَعَانِۙ فَلْيَسْتَجِيْبُوْا لِيْ وَلْيُؤْمِنُوْا بِيْ لَعَلَّهُمْ يَرْشُدُوْنَ
+              - generic [ref=f2e4145]: ۝١٨٦
+            - paragraph [ref=f2e4146]: Wa iżā sa'alaka ‘ibādī ‘annī fa innī qarīb(un), ujību da‘watad-dā‘i iżā da‘ān(i), falyastajībū lī walyu'minū bī la‘allahum yarsyudūn(a).
+            - paragraph [ref=f2e4147]: Apabila hamba-hamba-Ku bertanya kepadamu (Nabi Muhammad) tentang Aku, sesungguhnya Aku dekat. Aku mengabulkan permohonan orang yang berdoa apabila dia berdoa kepada-Ku. Maka, hendaklah mereka memenuhi (perintah)-Ku dan beriman kepada-Ku agar mereka selalu berada dalam kebenaran.
+          - generic [ref=f2e4148]:
+            - generic [ref=f2e4149]:
+              - generic [ref=f2e4150]:
+                - generic [ref=f2e4151]: "187"
+                - generic [ref=f2e4152]: "QS. Al-Baqarah: 187"
+              - generic [ref=f2e4153]:
+                - button "Putar audio ayat 187" [ref=f2e4154] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4157] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4160] [cursor=pointer]:
+                  - generic [ref=f2e4161]: 📖
+                  - generic [ref=f2e4162]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4163] [cursor=pointer]
+            - generic [ref=f2e4166]:
+              - text: اُحِلَّ لَكُمْ لَيْلَةَ الصِّيَامِ الرَّفَثُ اِلٰى نِسَاۤىِٕكُمْ ۗ هُنَّ لِبَاسٌ لَّكُمْ وَاَنْتُمْ لِبَاسٌ لَّهُنَّ ۗ عَلِمَ اللّٰهُ اَنَّكُمْ كُنْتُمْ تَخْتَانُوْنَ اَنْفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنْكُمْ ۚ فَالْـٰٔنَ بَاشِرُوْهُنَّ وَابْتَغُوْا مَا كَتَبَ اللّٰهُ لَكُمْ ۗ وَكُلُوْا وَاشْرَبُوْا حَتّٰى يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْاَبْيَضُ مِنَ الْخَيْطِ الْاَسْوَدِ مِنَ الْفَجْرِۖ ثُمَّ اَتِمُّوا الصِّيَامَ اِلَى الَّيْلِۚ وَلَا تُبَاشِرُوْهُنَّ وَاَنْتُمْ عٰكِفُوْنَۙ فِى الْمَسٰجِدِ ۗ تِلْكَ حُدُوْدُ اللّٰهِ فَلَا تَقْرَبُوْهَاۗ كَذٰلِكَ يُبَيِّنُ اللّٰهُ اٰيٰتِهٖ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُوْنَ
+              - generic [ref=f2e4167]: ۝١٨٧
+            - paragraph [ref=f2e4168]: Uḥilla lakum lailataṣ-ṣiyāmir-rafaṡu ilā nisā'ikum, hunna libāsul lakum wa antum libāsul lahunn(a), ‘alimallāhu annakum kuntum takhtānūna anfusakum fatāba ‘alaikum wa ‘afā ‘ankum, fal-āna bāsyirūhunna wabtagū mā kataballāhu lakum, wa kulū wasyrabū ḥattā yatabayyana lakumul-khaiṭul-abyaḍu minal-khaiṭil-aswadi minal-fajr(i), ṡumma atimmuṣ-ṣiyāma ilal-lail(i), wa lā tubāsyirūhunna wa antum ‘ākifūna fil-masājid(i) tilka ḥudūdullāhi falā taqrabūhā, każālika yubayyinullāhu āyātihī lin-nāsi la‘allahum yattaqūn(a).
+            - paragraph [ref=f2e4169]: Dihalalkan bagimu pada malam puasa bercampur dengan istrimu. Mereka adalah pakaian bagimu dan kamu adalah pakaian bagi mereka. Allah mengetahui bahwa kamu tidak dapat menahan dirimu sendiri, tetapi Dia menerima tobatmu dan memaafkanmu. Maka, sekarang campurilah mereka dan carilah apa yang telah ditetapkan Allah bagimu. Makan dan minumlah hingga jelas bagimu (perbedaan) antara benang putih dan benang hitam, yaitu fajar. Kemudian, sempurnakanlah puasa sampai (datang) malam. Akan tetapi, jangan campuri mereka ketika kamu (dalam keadaan) beriktikaf di masjid. Itulah batas-batas (ketentuan) Allah. Maka, janganlah kamu mendekatinya. Demikianlah Allah menerangkan ayat-ayat-Nya kepada manusia agar mereka bertakwa.
+          - generic [ref=f2e4170]:
+            - generic [ref=f2e4171]:
+              - generic [ref=f2e4172]:
+                - generic [ref=f2e4173]: "188"
+                - generic [ref=f2e4174]: "QS. Al-Baqarah: 188"
+              - generic [ref=f2e4175]:
+                - button "Putar audio ayat 188" [ref=f2e4176] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4179] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4182] [cursor=pointer]:
+                  - generic [ref=f2e4183]: 📖
+                  - generic [ref=f2e4184]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4185] [cursor=pointer]
+            - generic [ref=f2e4188]:
+              - text: وَلَا تَأْكُلُوْٓا اَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ وَتُدْلُوْا بِهَآ اِلَى الْحُكَّامِ لِتَأْكُلُوْا فَرِيْقًا مِّنْ اَمْوَالِ النَّاسِ بِالْاِثْمِ وَاَنْتُمْ تَعْلَمُوْنَ ࣖ
+              - generic [ref=f2e4189]: ۝١٨٨
+            - paragraph [ref=f2e4190]: Wa lā ta'kulū amwālakum bainakum bil-bāṭili wa tudlū bihā ilal-ḥukkāmi lita'kulū farīqam min amwālin-nāsi bil-iṡmi wa antum ta‘lamūn(a).
+            - paragraph [ref=f2e4191]: Janganlah kamu makan harta di antara kamu dengan jalan yang batil dan (janganlah) kamu membawa (urusan) harta itu kepada para hakim dengan maksud agar kamu dapat memakan sebagian harta orang lain itu dengan jalan dosa, padahal kamu mengetahui.
+          - generic [ref=f2e4192]:
+            - generic [ref=f2e4193]:
+              - generic [ref=f2e4194]:
+                - generic [ref=f2e4195]: "189"
+                - generic [ref=f2e4196]: "QS. Al-Baqarah: 189"
+              - generic [ref=f2e4197]:
+                - button "Putar audio ayat 189" [ref=f2e4198] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4201] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4204] [cursor=pointer]:
+                  - generic [ref=f2e4205]: 📖
+                  - generic [ref=f2e4206]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4207] [cursor=pointer]
+            - generic [ref=f2e4210]:
+              - text: ۞ يَسْـَٔلُوْنَكَ عَنِ الْاَهِلَّةِ ۗ قُلْ هِيَ مَوَاقِيْتُ لِلنَّاسِ وَالْحَجِّ ۗ وَلَيْسَ الْبِرُّ بِاَنْ تَأْتُوا الْبُيُوْتَ مِنْ ظُهُوْرِهَا وَلٰكِنَّ الْبِرَّ مَنِ اتَّقٰىۚ وَأْتُوا الْبُيُوْتَ مِنْ اَبْوَابِهَا ۖ وَاتَّقُوا اللّٰهَ لَعَلَّكُمْ تُفْلِحُوْنَ
+              - generic [ref=f2e4211]: ۝١٨٩
+            - paragraph [ref=f2e4212]: Yas'alūnaka ‘anil-ahillah(ti), qul hiya mawāqītu lin-nāsi wal-ḥajj(i), wa laisal-birru bi'an ta'tul-buyūta min ẓuhūrihā wa lākinnal-birra manittaqā, wa'tul-buyūta min abwābihā, wattaqullāha la‘allakum tufliḥūn(a).
+            - paragraph [ref=f2e4213]: Mereka bertanya kepadamu (Nabi Muhammad) tentang bulan sabit. Katakanlah, “Itu adalah (penunjuk) waktu bagi manusia dan (ibadah) haji.” Bukanlah suatu kebajikan memasuki rumah dari belakangnya, tetapi kebajikan itu adalah (kebajikan) orang yang bertakwa. Masukilah rumah-rumah dari pintu-pintunya, dan bertakwalah kepada Allah agar kamu beruntung.
+          - generic [ref=f2e4214]:
+            - generic [ref=f2e4215]:
+              - generic [ref=f2e4216]:
+                - generic [ref=f2e4217]: "190"
+                - generic [ref=f2e4218]: "QS. Al-Baqarah: 190"
+              - generic [ref=f2e4219]:
+                - button "Putar audio ayat 190" [ref=f2e4220] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4223] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4226] [cursor=pointer]:
+                  - generic [ref=f2e4227]: 📖
+                  - generic [ref=f2e4228]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4229] [cursor=pointer]
+            - generic [ref=f2e4232]:
+              - text: وَقَاتِلُوْا فِيْ سَبِيْلِ اللّٰهِ الَّذِيْنَ يُقَاتِلُوْنَكُمْ وَلَا تَعْتَدُوْا ۗ اِنَّ اللّٰهَ لَا يُحِبُّ الْمُعْتَدِيْنَ
+              - generic [ref=f2e4233]: ۝١٩٠
+            - paragraph [ref=f2e4234]: Wa qātilū fī sabīlillāhil-lażīna yuqātilūnakum wa lā ta‘tadū, innallāha lā yuḥibbul-mu‘tadīn(a).
+            - paragraph [ref=f2e4235]: Perangilah di jalan Allah orang-orang yang memerangi kamu dan jangan melampaui batas. Sesungguhnya Allah tidak menyukai orang-orang yang melampaui batas.
+          - generic [ref=f2e4236]:
+            - generic [ref=f2e4237]:
+              - generic [ref=f2e4238]:
+                - generic [ref=f2e4239]: "191"
+                - generic [ref=f2e4240]: "QS. Al-Baqarah: 191"
+              - generic [ref=f2e4241]:
+                - button "Putar audio ayat 191" [ref=f2e4242] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4245] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4248] [cursor=pointer]:
+                  - generic [ref=f2e4249]: 📖
+                  - generic [ref=f2e4250]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4251] [cursor=pointer]
+            - generic [ref=f2e4254]:
+              - text: وَاقْتُلُوْهُمْ حَيْثُ ثَقِفْتُمُوْهُمْ وَاَخْرِجُوْهُمْ مِّنْ حَيْثُ اَخْرَجُوْكُمْ وَالْفِتْنَةُ اَشَدُّ مِنَ الْقَتْلِ ۚ وَلَا تُقٰتِلُوْهُمْ عِنْدَ الْمَسْجِدِ الْحَرَامِ حَتّٰى يُقٰتِلُوْكُمْ فِيْهِۚ فَاِنْ قٰتَلُوْكُمْ فَاقْتُلُوْهُمْۗ كَذٰلِكَ جَزَاۤءُ الْكٰفِرِيْنَ
+              - generic [ref=f2e4255]: ۝١٩١
+            - paragraph [ref=f2e4256]: Waqtulūhum ḥaiṡu ṡaqiftumūhum wa akhrijūhum min ḥaiṡu akhrajūkum wal-fitnatu asyaddu minal-qatl(i), wa lā tuqātilūhum ‘indal-masjidil-ḥarāmi ḥattā yuqātilūkum fīh(i), fa'in qātalūkum faqtulūhum, każālika jazā'ul-kāfirīn(a).
+            - paragraph [ref=f2e4257]: Bunuhlah mereka (yang memerangimu) di mana pun kamu jumpai dan usirlah mereka dari tempat mereka mengusirmu. Padahal, fitnah itu lebih kejam daripada pembunuhan. Lalu janganlah kamu perangi mereka di Masjidilharam, kecuali jika mereka memerangimu di tempat itu. Jika mereka memerangimu, maka perangilah mereka. Demikianlah balasan bagi orang-orang kafir.
+          - generic [ref=f2e4258]:
+            - generic [ref=f2e4259]:
+              - generic [ref=f2e4260]:
+                - generic [ref=f2e4261]: "192"
+                - generic [ref=f2e4262]: "QS. Al-Baqarah: 192"
+              - generic [ref=f2e4263]:
+                - button "Putar audio ayat 192" [ref=f2e4264] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4267] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4270] [cursor=pointer]:
+                  - generic [ref=f2e4271]: 📖
+                  - generic [ref=f2e4272]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4273] [cursor=pointer]
+            - generic [ref=f2e4276]:
+              - text: فَاِنِ انْتَهَوْا فَاِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ
+              - generic [ref=f2e4277]: ۝١٩٢
+            - paragraph [ref=f2e4278]: Fa'inintahau fa'innallāha gafūrur raḥīm(un).
+            - paragraph [ref=f2e4279]: Namun, jika mereka berhenti (memusuhimu), sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.
+          - generic [ref=f2e4280]:
+            - generic [ref=f2e4281]:
+              - generic [ref=f2e4282]:
+                - generic [ref=f2e4283]: "193"
+                - generic [ref=f2e4284]: "QS. Al-Baqarah: 193"
+              - generic [ref=f2e4285]:
+                - button "Putar audio ayat 193" [ref=f2e4286] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4289] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4292] [cursor=pointer]:
+                  - generic [ref=f2e4293]: 📖
+                  - generic [ref=f2e4294]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4295] [cursor=pointer]
+            - generic [ref=f2e4298]:
+              - text: وَقٰتِلُوْهُمْ حَتّٰى لَا تَكُوْنَ فِتْنَةٌ وَّيَكُوْنَ الدِّيْنُ لِلّٰهِ ۗ فَاِنِ انْتَهَوْا فَلَا عُدْوَانَ اِلَّا عَلَى الظّٰلِمِيْنَ
+              - generic [ref=f2e4299]: ۝١٩٣
+            - paragraph [ref=f2e4300]: Wa qātilūhum ḥattā lā takūna fitnatuw wa yakūnad-dīnu lillāh(i), fa inintahau falā ‘udwāna illā ‘alaẓ-ẓālimīn(a).
+            - paragraph [ref=f2e4301]: Perangilah mereka itu sampai tidak ada lagi fitnah dan agama (ketaatan) hanya bagi Allah semata. Jika mereka berhenti (melakukan fitnah), tidak ada (lagi) permusuhan, kecuali terhadap orang-orang zalim.
+          - generic [ref=f2e4302]:
+            - generic [ref=f2e4303]:
+              - generic [ref=f2e4304]:
+                - generic [ref=f2e4305]: "194"
+                - generic [ref=f2e4306]: "QS. Al-Baqarah: 194"
+              - generic [ref=f2e4307]:
+                - button "Putar audio ayat 194" [ref=f2e4308] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4311] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4314] [cursor=pointer]:
+                  - generic [ref=f2e4315]: 📖
+                  - generic [ref=f2e4316]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4317] [cursor=pointer]
+            - generic [ref=f2e4320]:
+              - text: اَلشَّهْرُ الْحَرَامُ بِالشَّهْرِ الْحَرَامِ وَالْحُرُمٰتُ قِصَاصٌۗ فَمَنِ اعْتَدٰى عَلَيْكُمْ فَاعْتَدُوْا عَلَيْهِ بِمِثْلِ مَا اعْتَدٰى عَلَيْكُمْ ۖ وَاتَّقُوا اللّٰهَ وَاعْلَمُوْٓا اَنَّ اللّٰهَ مَعَ الْمُتَّقِيْنَ
+              - generic [ref=f2e4321]: ۝١٩٤
+            - paragraph [ref=f2e4322]: Asy-syahrul-ḥarāmu bisy-syahril-ḥarāmi wal-ḥurumātu qiṣāṣ(un), famani‘tadā ‘alaikum fa‘tadū ‘alaihi bimiṡli ma‘tadā ‘alaikum, wattaqullāha wa‘lamū annallāha ma‘al-muttaqīn(a).
+            - paragraph [ref=f2e4323]: Bulan haram dengan bulan haram dan (terhadap) sesuatu yang dihormati berlaku (hukum) kisas. Oleh sebab itu, siapa yang menyerang kamu, seranglah setimpal dengan serangannya terhadapmu. Bertakwalah kepada Allah dan ketahuilah bahwa Allah bersama orang-orang yang bertakwa.
+          - generic [ref=f2e4324]:
+            - generic [ref=f2e4325]:
+              - generic [ref=f2e4326]:
+                - generic [ref=f2e4327]: "195"
+                - generic [ref=f2e4328]: "QS. Al-Baqarah: 195"
+              - generic [ref=f2e4329]:
+                - button "Putar audio ayat 195" [ref=f2e4330] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4333] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4336] [cursor=pointer]:
+                  - generic [ref=f2e4337]: 📖
+                  - generic [ref=f2e4338]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4339] [cursor=pointer]
+            - generic [ref=f2e4342]:
+              - text: وَاَنْفِقُوْا فِيْ سَبِيْلِ اللّٰهِ وَلَا تُلْقُوْا بِاَيْدِيْكُمْ اِلَى التَّهْلُكَةِ ۛ وَاَحْسِنُوْا ۛ اِنَّ اللّٰهَ يُحِبُّ الْمُحْسِنِيْنَ
+              - generic [ref=f2e4343]: ۝١٩٥
+            - paragraph [ref=f2e4344]: Wa anfiqū fī sabīlillāhi wa lā tulqū bi'aidīkum ilat-tahlukah(ti), wa aḥsinū, innallāha yuḥibbul-muḥsinīn(a).
+            - paragraph [ref=f2e4345]: Berinfaklah di jalan Allah, janganlah jerumuskan dirimu ke dalam kebinasaan, dan berbuatbaiklah. Sesungguhnya Allah menyukai orang-orang yang berbuat baik.
+          - generic [ref=f2e4346]:
+            - generic [ref=f2e4347]:
+              - generic [ref=f2e4348]:
+                - generic [ref=f2e4349]: "196"
+                - generic [ref=f2e4350]: "QS. Al-Baqarah: 196"
+              - generic [ref=f2e4351]:
+                - button "Putar audio ayat 196" [ref=f2e4352] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4355] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4358] [cursor=pointer]:
+                  - generic [ref=f2e4359]: 📖
+                  - generic [ref=f2e4360]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4361] [cursor=pointer]
+            - generic [ref=f2e4364]:
+              - text: وَاَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلّٰهِ ۗ فَاِنْ اُحْصِرْتُمْ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِۚ وَلَا تَحْلِقُوْا رُءُوْسَكُمْ حَتّٰى يَبْلُغَ الْهَدْيُ مَحِلَّهٗ ۗ فَمَنْ كَانَ مِنْكُمْ مَّرِيْضًا اَوْ بِهٖٓ اَذًى مِّنْ رَّأْسِهٖ فَفِدْيَةٌ مِّنْ صِيَامٍ اَوْ صَدَقَةٍ اَوْ نُسُكٍ ۚ فَاِذَآ اَمِنْتُمْ ۗ فَمَنْ تَمَتَّعَ بِالْعُمْرَةِ اِلَى الْحَجِّ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِۚ فَمَنْ لَّمْ يَجِدْ فَصِيَامُ ثَلٰثَةِ اَيَّامٍ فِى الْحَجِّ وَسَبْعَةٍ اِذَا رَجَعْتُمْ ۗ تِلْكَ عَشَرَةٌ كَامِلَةٌ ۗذٰلِكَ لِمَنْ لَّمْ يَكُنْ اَهْلُهٗ حَاضِرِى الْمَسْجِدِ الْحَرَامِ ۗ وَاتَّقُوا اللّٰهَ وَاعْلَمُوْٓا اَنَّ اللّٰهَ شَدِيْدُ الْعِقَابِ ࣖ
+              - generic [ref=f2e4365]: ۝١٩٦
+            - paragraph [ref=f2e4366]: Wa atimmul-ḥajja wal-‘umrata lillāh(i), fa'in uḥṣirtum famastaisara minal-hady(i), wa lā taḥliqū ru'ūsakum ḥattā yablugal-hadyu maḥillah(ū), faman kāna minkum marīḍan au bihī ażam mir ra'sihī fafidyatum min ṣiyāmin au ṣadaqatin au nusuk(in), fa'iżā amintum, faman tamatta‘a bil-‘umrati ilal-ḥajji famastaisara minal-hady(i), famal lam yajid faṣiyāmu ṡalāṡati ayyāmin fil-ḥajji wa sab‘atin iżā raja‘tum, tilka ‘asyaratun kāmilah(tun), żālika limal lam yakun ahluhū ḥāḍiril-masjidil-ḥarām(i), wattaqullāha wa‘lamū annallāha syadīdul-‘iqāb(i).
+            - paragraph [ref=f2e4367]: Sempurnakanlah ibadah haji dan umrah karena Allah. Akan tetapi, jika kamu terkepung (oleh musuh), (sembelihlah) hadyu yang mudah didapat dan jangan mencukur (rambut) kepalamu sebelum hadyu sampai di tempat penyembelihannya. Jika ada di antara kamu yang sakit atau ada gangguan di kepala (lalu dia bercukur), dia wajib berfidyah, yaitu berpuasa, bersedekah, atau berkurban. Apabila kamu dalam keadaan aman, siapa yang mengerjakan umrah sebelum haji (tamatu’), dia (wajib menyembelih) hadyu yang mudah didapat. Akan tetapi, jika tidak mendapatkannya, dia (wajib) berpuasa tiga hari dalam (masa) haji dan tujuh (hari) setelah kamu kembali. Itulah sepuluh hari yang sempurna. Ketentuan itu berlaku bagi orang yang keluarganya tidak menetap di sekitar Masjidilharam. Bertakwalah kepada Allah dan ketahuilah bahwa Allah Maha Keras hukuman-Nya.
+          - generic [ref=f2e4368]:
+            - generic [ref=f2e4369]:
+              - generic [ref=f2e4370]:
+                - generic [ref=f2e4371]: "197"
+                - generic [ref=f2e4372]: "QS. Al-Baqarah: 197"
+              - generic [ref=f2e4373]:
+                - button "Putar audio ayat 197" [ref=f2e4374] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4377] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4380] [cursor=pointer]:
+                  - generic [ref=f2e4381]: 📖
+                  - generic [ref=f2e4382]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4383] [cursor=pointer]
+            - generic [ref=f2e4386]:
+              - text: اَلْحَجُّ اَشْهُرٌ مَّعْلُوْمٰتٌ ۚ فَمَنْ فَرَضَ فِيْهِنَّ الْحَجَّ فَلَا رَفَثَ وَلَا فُسُوْقَ وَلَا جِدَالَ فِى الْحَجِّ ۗ وَمَا تَفْعَلُوْا مِنْ خَيْرٍ يَّعْلَمْهُ اللّٰهُ ۗ وَتَزَوَّدُوْا فَاِنَّ خَيْرَ الزَّادِ التَّقْوٰىۖ وَاتَّقُوْنِ يٰٓاُولِى الْاَلْبَابِ
+              - generic [ref=f2e4387]: ۝١٩٧
+            - paragraph [ref=f2e4388]: Al-ḥajju asyhurum ma‘lūmāt(un), faman faraḍa fīhinnal-ḥajja falā rafaṡa wa lā fusūqa wa lā jidāla fil-ḥajj(i), wa mā taf‘alū min khairiy ya‘lamhullāh(u), wa tazawwadū fa'inna khairaz-zādit-taqwā, wattaqūni yā ulil-albāb(i).
+            - paragraph [ref=f2e4389]: (Musim) haji itu (berlangsung pada) bulan-bulan yang telah dimaklumi. Siapa yang mengerjakan (ibadah) haji dalam (bulan-bulan) itu, janganlah berbuat rafaṡ, berbuat maksiat, dan bertengkar dalam (melakukan ibadah) haji. Segala kebaikan yang kamu kerjakan (pasti) Allah mengetahuinya. Berbekallah karena sesungguhnya sebaik-baik bekal adalah takwa. Bertakwalah kepada-Ku wahai orang-orang yang mempunyai akal sehat.
+          - generic [ref=f2e4390]:
+            - generic [ref=f2e4391]:
+              - generic [ref=f2e4392]:
+                - generic [ref=f2e4393]: "198"
+                - generic [ref=f2e4394]: "QS. Al-Baqarah: 198"
+              - generic [ref=f2e4395]:
+                - button "Putar audio ayat 198" [ref=f2e4396] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4399] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4402] [cursor=pointer]:
+                  - generic [ref=f2e4403]: 📖
+                  - generic [ref=f2e4404]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4405] [cursor=pointer]
+            - generic [ref=f2e4408]:
+              - text: لَيْسَ عَلَيْكُمْ جُنَاحٌ اَنْ تَبْتَغُوْا فَضْلًا مِّنْ رَّبِّكُمْ ۗ فَاِذَآ اَفَضْتُمْ مِّنْ عَرَفٰتٍ فَاذْكُرُوا اللّٰهَ عِنْدَ الْمَشْعَرِ الْحَرَامِ ۖ وَاذْكُرُوْهُ كَمَا هَدٰىكُمْ ۚ وَاِنْ كُنْتُمْ مِّنْ قَبْلِهٖ لَمِنَ الضَّاۤلِّيْنَ
+              - generic [ref=f2e4409]: ۝١٩٨
+            - paragraph [ref=f2e4410]: Laisa ‘alaikum junāḥun an tabtagū faḍlam mir rabbikum, fa'iżā afaḍtum min ‘arafātin fażkurullāha ‘indal-masy‘aril-ḥarām(i), ważkurūhu kamā hadākum, wa in kuntum min qablihī laminaḍ-ḍāllīn(a).
+            - paragraph [ref=f2e4411]: Bukanlah suatu dosa bagimu mencari karunia dari Tuhanmu (pada musim haji). Apabila kamu bertolak dari Arafah, berzikirlah kepada Allah di Masyarilharam. Berzikirlah kepada-Nya karena Dia telah memberi petunjuk kepadamu meskipun sebelumnya kamu benar-benar termasuk orang-orang yang sesat.
+          - generic [ref=f2e4412]:
+            - generic [ref=f2e4413]:
+              - generic [ref=f2e4414]:
+                - generic [ref=f2e4415]: "199"
+                - generic [ref=f2e4416]: "QS. Al-Baqarah: 199"
+              - generic [ref=f2e4417]:
+                - button "Putar audio ayat 199" [ref=f2e4418] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4421] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4424] [cursor=pointer]:
+                  - generic [ref=f2e4425]: 📖
+                  - generic [ref=f2e4426]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4427] [cursor=pointer]
+            - generic [ref=f2e4430]:
+              - text: ثُمَّ اَفِيْضُوْا مِنْ حَيْثُ اَفَاضَ النَّاسُ وَاسْتَغْفِرُوا اللّٰهَ ۗ اِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ
+              - generic [ref=f2e4431]: ۝١٩٩
+            - paragraph [ref=f2e4432]: Ṡumma afīḍū min ḥaiṡu afāḍan-nāsu wastagfirullāh(a), innallāha gafūrur raḥīm(un).
+            - paragraph [ref=f2e4433]: Kemudian, bertolaklah kamu dari tempat orang-orang bertolak (Arafah) dan mohonlah ampunan kepada Allah. Sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.
+          - generic [ref=f2e4434]:
+            - generic [ref=f2e4435]:
+              - generic [ref=f2e4436]:
+                - generic [ref=f2e4437]: "200"
+                - generic [ref=f2e4438]: "QS. Al-Baqarah: 200"
+              - generic [ref=f2e4439]:
+                - button "Putar audio ayat 200" [ref=f2e4440] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4443] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4446] [cursor=pointer]:
+                  - generic [ref=f2e4447]: 📖
+                  - generic [ref=f2e4448]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4449] [cursor=pointer]
+            - generic [ref=f2e4452]:
+              - text: فَاِذَا قَضَيْتُمْ مَّنَاسِكَكُمْ فَاذْكُرُوا اللّٰهَ كَذِكْرِكُمْ اٰبَاۤءَكُمْ اَوْ اَشَدَّ ذِكْرًا ۗ فَمِنَ النَّاسِ مَنْ يَّقُوْلُ رَبَّنَآ اٰتِنَا فِى الدُّنْيَا وَمَا لَهٗ فِى الْاٰخِرَةِ مِنْ خَلَاقٍ
+              - generic [ref=f2e4453]: ۝٢٠٠
+            - paragraph [ref=f2e4454]: Fa iżā qaḍaitum manāsikakum fażkurullāha każikrikum ābā'akum au asyadda żikrā(n), faminan-nāsi may yaqūlu rabbanā ātinā fid-dun-yā wa mā lahū fil-ākhirati min khalāq(in).
+            - paragraph [ref=f2e4455]: Apabila kamu telah menyelesaikan manasik (rangkaian ibadah) haji, berzikirlah kepada Allah sebagaimana kamu menyebut-nyebut nenek moyang kamu, bahkan berzikirlah lebih dari itu. Di antara manusia ada yang berdoa, “Ya Tuhan kami, berilah kami (kebaikan) di dunia,” sedangkan di akhirat dia tidak memperoleh bagian apa pun.
+          - generic [ref=f2e4456]:
+            - generic [ref=f2e4457]:
+              - generic [ref=f2e4458]:
+                - generic [ref=f2e4459]: "201"
+                - generic [ref=f2e4460]: "QS. Al-Baqarah: 201"
+              - generic [ref=f2e4461]:
+                - button "Putar audio ayat 201" [ref=f2e4462] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4465] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4468] [cursor=pointer]:
+                  - generic [ref=f2e4469]: 📖
+                  - generic [ref=f2e4470]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4471] [cursor=pointer]
+            - generic [ref=f2e4474]:
+              - text: وَمِنْهُمْ مَّنْ يَّقُوْلُ رَبَّنَآ اٰتِنَا فِى الدُّنْيَا حَسَنَةً وَّفِى الْاٰخِرَةِ حَسَنَةً وَّقِنَا عَذَابَ النَّارِ
+              - generic [ref=f2e4475]: ۝٢٠١
+            - paragraph [ref=f2e4476]: Wa minhum may yaqūlu rabbanā ātinā fid-dun-yā ḥasanataw wa fil-ākhirati ḥasanataw wa qinā ‘ażāban-nār(i).
+            - paragraph [ref=f2e4477]: Di antara mereka ada juga yang berdoa, “Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat serta lindungilah kami dari azab neraka.”
+          - generic [ref=f2e4478]:
+            - generic [ref=f2e4479]:
+              - generic [ref=f2e4480]:
+                - generic [ref=f2e4481]: "202"
+                - generic [ref=f2e4482]: "QS. Al-Baqarah: 202"
+              - generic [ref=f2e4483]:
+                - button "Putar audio ayat 202" [ref=f2e4484] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4487] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4490] [cursor=pointer]:
+                  - generic [ref=f2e4491]: 📖
+                  - generic [ref=f2e4492]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4493] [cursor=pointer]
+            - generic [ref=f2e4496]:
+              - text: اُولٰۤىِٕكَ لَهُمْ نَصِيْبٌ مِّمَّا كَسَبُوْا ۗ وَاللّٰهُ سَرِيْعُ الْحِسَابِ
+              - generic [ref=f2e4497]: ۝٢٠٢
+            - paragraph [ref=f2e4498]: Ulā'ika lahum naṣībum mimmā kasabū, wallāhu sarī‘ul-ḥisāb(i).
+            - paragraph [ref=f2e4499]: Mereka itulah yang memperoleh bagian dari apa yang telah mereka kerjakan. Allah Maha Cepat perhitungan-Nya.
+          - generic [ref=f2e4500]:
+            - generic [ref=f2e4501]:
+              - generic [ref=f2e4502]:
+                - generic [ref=f2e4503]: "203"
+                - generic [ref=f2e4504]: "QS. Al-Baqarah: 203"
+              - generic [ref=f2e4505]:
+                - button "Putar audio ayat 203" [ref=f2e4506] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4509] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4512] [cursor=pointer]:
+                  - generic [ref=f2e4513]: 📖
+                  - generic [ref=f2e4514]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4515] [cursor=pointer]
+            - generic [ref=f2e4518]:
+              - text: ۞ وَاذْكُرُوا اللّٰهَ فِيْٓ اَيَّامٍ مَّعْدُوْدٰتٍ ۗ فَمَنْ تَعَجَّلَ فِيْ يَوْمَيْنِ فَلَآ اِثْمَ عَلَيْهِ ۚوَمَنْ تَاَخَّرَ فَلَآ اِثْمَ عَلَيْهِۙ لِمَنِ اتَّقٰىۗ وَاتَّقُوا اللّٰهَ وَاعْلَمُوْٓا اَنَّكُمْ اِلَيْهِ تُحْشَرُوْنَ
+              - generic [ref=f2e4519]: ۝٢٠٣
+            - paragraph [ref=f2e4520]: Ważkurullāha fī ayyāmim ma‘dūdāt(in), faman ta‘ajjala fī yaumaini falā iṡma ‘alaih(i), wa man ta'akhkhara falā iṡma ‘alaihi limanittaqā, wattaqullāha wa‘lamū annakum ilaihi tuḥsyarūn(a).
+            - paragraph [ref=f2e4521]: Berzikirlah kepada Allah pada hari yang telah ditentukan jumlahnya. Siapa yang mempercepat (meninggalkan Mina) setelah dua hari, tidak ada dosa baginya. Siapa yang mengakhirkannya tidak ada dosa (pula) baginya, (yakni) bagi orang yang bertakwa. Bertakwalah kepada Allah dan ketahuilah bahwa hanya kepada-Nya kamu akan dikumpulkan.
+          - generic [ref=f2e4522]:
+            - generic [ref=f2e4523]:
+              - generic [ref=f2e4524]:
+                - generic [ref=f2e4525]: "204"
+                - generic [ref=f2e4526]: "QS. Al-Baqarah: 204"
+              - generic [ref=f2e4527]:
+                - button "Putar audio ayat 204" [ref=f2e4528] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4531] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4534] [cursor=pointer]:
+                  - generic [ref=f2e4535]: 📖
+                  - generic [ref=f2e4536]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4537] [cursor=pointer]
+            - generic [ref=f2e4540]:
+              - text: وَمِنَ النَّاسِ مَنْ يُّعْجِبُكَ قَوْلُهٗ فِى الْحَيٰوةِ الدُّنْيَا وَيُشْهِدُ اللّٰهَ عَلٰى مَا فِيْ قَلْبِهٖ ۙ وَهُوَ اَلَدُّ الْخِصَامِ
+              - generic [ref=f2e4541]: ۝٢٠٤
+            - paragraph [ref=f2e4542]: Wa minan-nāsi may yu‘jibuka qauluhū fil-ḥayātid-dun-yā wa yusyhidullāha ‘alā mā fī qalbih(ī), wa huwa aladdul-khiṣām(i).
+            - paragraph [ref=f2e4543]: Di antara manusia ada yang pembicaraannya tentang kehidupan dunia mengagumkan engkau (Nabi Muhammad) dan dia menjadikan Allah sebagai saksi atas (kebenaran) isi hatinya. Padahal, dia adalah penentang yang paling keras.
+          - generic [ref=f2e4544]:
+            - generic [ref=f2e4545]:
+              - generic [ref=f2e4546]:
+                - generic [ref=f2e4547]: "205"
+                - generic [ref=f2e4548]: "QS. Al-Baqarah: 205"
+              - generic [ref=f2e4549]:
+                - button "Putar audio ayat 205" [ref=f2e4550] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4553] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4556] [cursor=pointer]:
+                  - generic [ref=f2e4557]: 📖
+                  - generic [ref=f2e4558]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4559] [cursor=pointer]
+            - generic [ref=f2e4562]:
+              - text: وَاِذَا تَوَلّٰى سَعٰى فِى الْاَرْضِ لِيُفْسِدَ فِيْهَا وَيُهْلِكَ الْحَرْثَ وَالنَّسْلَ ۗ وَ اللّٰهُ لَا يُحِبُّ الْفَسَادَ
+              - generic [ref=f2e4563]: ۝٢٠٥
+            - paragraph [ref=f2e4564]: Wa iżā tawallā sa‘ā fil-arḍi liyufsida fīhā wa yuhlikal-ḥarṡa wan-nasl(a), wallāhu lā yuḥibbul-fasād(a).
+            - paragraph [ref=f2e4565]: Apabila berpaling (dari engkau atau berkuasa), dia berusaha untuk berbuat kerusakan di bumi serta merusak tanam-tanaman dan ternak. Allah tidak menyukai kerusakan.
+          - generic [ref=f2e4566]:
+            - generic [ref=f2e4567]:
+              - generic [ref=f2e4568]:
+                - generic [ref=f2e4569]: "206"
+                - generic [ref=f2e4570]: "QS. Al-Baqarah: 206"
+              - generic [ref=f2e4571]:
+                - button "Putar audio ayat 206" [ref=f2e4572] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4575] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4578] [cursor=pointer]:
+                  - generic [ref=f2e4579]: 📖
+                  - generic [ref=f2e4580]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4581] [cursor=pointer]
+            - generic [ref=f2e4584]:
+              - text: وَاِذَا قِيْلَ لَهُ اتَّقِ اللّٰهَ اَخَذَتْهُ الْعِزَّةُ بِالْاِثْمِ فَحَسْبُهٗ جَهَنَّمُ ۗ وَلَبِئْسَ الْمِهَادُ
+              - generic [ref=f2e4585]: ۝٢٠٦
+            - paragraph [ref=f2e4586]: Wa iżā qīla lahuttaqillāha akhażathul-‘izzatu bil-iṡmi faḥasbuhū jahannam(u), wa labi'sal-mihād(u).
+            - paragraph [ref=f2e4587]: Apabila dikatakan kepadanya, “Bertakwalah kepada Allah,” bangkitlah kesombongan yang menyebabkan dia berbuat dosa (lebih banyak lagi). Maka, cukuplah (balasan) baginya (neraka) Jahanam. Sungguh (neraka Jahanam) itu seburuk-buruk tempat tinggal.
+          - generic [ref=f2e4588]:
+            - generic [ref=f2e4589]:
+              - generic [ref=f2e4590]:
+                - generic [ref=f2e4591]: "207"
+                - generic [ref=f2e4592]: "QS. Al-Baqarah: 207"
+              - generic [ref=f2e4593]:
+                - button "Putar audio ayat 207" [ref=f2e4594] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4597] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4600] [cursor=pointer]:
+                  - generic [ref=f2e4601]: 📖
+                  - generic [ref=f2e4602]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4603] [cursor=pointer]
+            - generic [ref=f2e4606]:
+              - text: وَمِنَ النَّاسِ مَنْ يَّشْرِيْ نَفْسَهُ ابْتِغَاۤءَ مَرْضَاتِ اللّٰهِ ۗوَاللّٰهُ رَءُوْفٌۢ بِالْعِبَادِ
+              - generic [ref=f2e4607]: ۝٢٠٧
+            - paragraph [ref=f2e4608]: Wa minan-nāsi may yasyrī nafsahubtigā'a marḍātillāh(i), wallāhu ra'ūfum bil-‘ibād(i).
+            - paragraph [ref=f2e4609]: Di antara manusia ada orang yang mengorbankan dirinya untuk mencari rida Allah. Allah Maha Penyantun kepada hamba-hamba(-Nya).
+          - generic [ref=f2e4610]:
+            - generic [ref=f2e4611]:
+              - generic [ref=f2e4612]:
+                - generic [ref=f2e4613]: "208"
+                - generic [ref=f2e4614]: "QS. Al-Baqarah: 208"
+              - generic [ref=f2e4615]:
+                - button "Putar audio ayat 208" [ref=f2e4616] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4619] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4622] [cursor=pointer]:
+                  - generic [ref=f2e4623]: 📖
+                  - generic [ref=f2e4624]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4625] [cursor=pointer]
+            - generic [ref=f2e4628]:
+              - text: يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا ادْخُلُوْا فِى السِّلْمِ كَاۤفَّةً ۖوَّلَا تَتَّبِعُوْا خُطُوٰتِ الشَّيْطٰنِۗ اِنَّهٗ لَكُمْ عَدُوٌّ مُّبِيْنٌ
+              - generic [ref=f2e4629]: ۝٢٠٨
+            - paragraph [ref=f2e4630]: Yā ayyuhal-lażīna āmanudkhulū fis-silmi kāffah(tan), wa lā tattabi‘ū khuṭuwātisy-syaiṭān(i), innahū lakum ‘aduwwum mubīn(un).
+            - paragraph [ref=f2e4631]: Wahai orang-orang yang beriman, masuklah ke dalam Islam (kedamaian) secara menyeluruh dan janganlah ikuti langkah-langkah setan! Sesungguhnya ia musuh yang nyata bagimu.
+          - generic [ref=f2e4632]:
+            - generic [ref=f2e4633]:
+              - generic [ref=f2e4634]:
+                - generic [ref=f2e4635]: "209"
+                - generic [ref=f2e4636]: "QS. Al-Baqarah: 209"
+              - generic [ref=f2e4637]:
+                - button "Putar audio ayat 209" [ref=f2e4638] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4641] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4644] [cursor=pointer]:
+                  - generic [ref=f2e4645]: 📖
+                  - generic [ref=f2e4646]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4647] [cursor=pointer]
+            - generic [ref=f2e4650]:
+              - text: فَاِنْ زَلَلْتُمْ مِّنْۢ بَعْدِ مَا جَاۤءَتْكُمُ الْبَيِّنٰتُ فَاعْلَمُوْٓا اَنَّ اللّٰهَ عَزِيْزٌ حَكِيْمٌ
+              - generic [ref=f2e4651]: ۝٢٠٩
+            - paragraph [ref=f2e4652]: Fa'in zalaltum mim ba‘di mā jā'atkumul-bayyinātu fa‘lamū annallāha ‘azīzun ḥakīm(un).
+            - paragraph [ref=f2e4653]: Maka, jika kamu menyimpang (dari jalan Allah) setelah bukti-bukti kebenaran yang nyata sampai kepadamu, ketahuilah bahwa Allah Maha Perkasa lagi Maha Bijaksana.
+          - generic [ref=f2e4654]:
+            - generic [ref=f2e4655]:
+              - generic [ref=f2e4656]:
+                - generic [ref=f2e4657]: "210"
+                - generic [ref=f2e4658]: "QS. Al-Baqarah: 210"
+              - generic [ref=f2e4659]:
+                - button "Putar audio ayat 210" [ref=f2e4660] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4663] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4666] [cursor=pointer]:
+                  - generic [ref=f2e4667]: 📖
+                  - generic [ref=f2e4668]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4669] [cursor=pointer]
+            - generic [ref=f2e4672]:
+              - text: هَلْ يَنْظُرُوْنَ اِلَّآ اَنْ يَّأْتِيَهُمُ اللّٰهُ فِيْ ظُلَلٍ مِّنَ الْغَمَامِ وَالْمَلٰۤىِٕكَةُ وَقُضِيَ الْاَمْرُ ۗ وَاِلَى اللّٰهِ تُرْجَعُ الْاُمُوْرُ ࣖ
+              - generic [ref=f2e4673]: ۝٢١٠
+            - paragraph [ref=f2e4674]: Hal yanẓurūna illā ay ya'tiyahumullāhu fī ẓulalim minal-gamāmi wal-malā'ikatu wa quḍiyal-amr(u), wa ilallāhi turja‘ul-umūr(u).
+            - paragraph [ref=f2e4675]: Tidak ada yang mereka tunggu-tunggu (pada hari Kiamat), kecuali kedatangan Allah dalam naungan awan bersama malaikat (untuk melakukan perhitungan), sedangkan perkara (mereka) telah diputuskan. Kepada Allahlah segala perkara dikembalikan.
+          - generic [ref=f2e4676]:
+            - generic [ref=f2e4677]:
+              - generic [ref=f2e4678]:
+                - generic [ref=f2e4679]: "211"
+                - generic [ref=f2e4680]: "QS. Al-Baqarah: 211"
+              - generic [ref=f2e4681]:
+                - button "Putar audio ayat 211" [ref=f2e4682] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4685] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4688] [cursor=pointer]:
+                  - generic [ref=f2e4689]: 📖
+                  - generic [ref=f2e4690]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4691] [cursor=pointer]
+            - generic [ref=f2e4694]:
+              - text: سَلْ بَنِيْٓ اِسْرَاۤءِيْلَ كَمْ اٰتَيْنٰهُمْ مِّنْ اٰيَةٍ ۢ بَيِّنَةٍ ۗ وَمَنْ يُّبَدِّلْ نِعْمَةَ اللّٰهِ مِنْۢ بَعْدِ مَا جَاۤءَتْهُ فَاِنَّ اللّٰهَ شَدِيْدُ الْعِقَابِ
+              - generic [ref=f2e4695]: ۝٢١١
+            - paragraph [ref=f2e4696]: Sal banī isrā'īla kam ātaināhum min āyatim bayyinah(tin), wa may yubaddil ni‘matallāhi mim ba‘di mā jā'athu fa innallāha syadīdul-‘iqāb(i).
+            - paragraph [ref=f2e4697]: Tanyakanlah kepada Bani Israil, “Berapa banyak bukti nyata (kebenaran) yang telah Kami anugerahkan kepada mereka?” Siapa yang menukar nikmat Allah (dengan kekufuran) setelah (nikmat itu) datang kepadanya, sesungguhnya Allah Maha Keras hukuman-Nya.
+          - generic [ref=f2e4698]:
+            - generic [ref=f2e4699]:
+              - generic [ref=f2e4700]:
+                - generic [ref=f2e4701]: "212"
+                - generic [ref=f2e4702]: "QS. Al-Baqarah: 212"
+              - generic [ref=f2e4703]:
+                - button "Putar audio ayat 212" [ref=f2e4704] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4707] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4710] [cursor=pointer]:
+                  - generic [ref=f2e4711]: 📖
+                  - generic [ref=f2e4712]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4713] [cursor=pointer]
+            - generic [ref=f2e4716]:
+              - text: زُيِّنَ لِلَّذِيْنَ كَفَرُوا الْحَيٰوةُ الدُّنْيَا وَيَسْخَرُوْنَ مِنَ الَّذِيْنَ اٰمَنُوْا ۘ وَالَّذِيْنَ اتَّقَوْا فَوْقَهُمْ يَوْمَ الْقِيٰمَةِ ۗ وَاللّٰهُ يَرْزُقُ مَنْ يَّشَاۤءُ بِغَيْرِ حِسَابٍ
+              - generic [ref=f2e4717]: ۝٢١٢
+            - paragraph [ref=f2e4718]: Zuyyina lil-lażīna kafarul-ḥayātud-dun-yā wa yaskharūna minal-lażīna āmanū, wal-lażīnattaqau fauqahum yaumal-qiyāmah(ti), wallāhu yarzuqu may yasyā'u bigairi ḥisāb(in).
+            - paragraph [ref=f2e4719]: Kehidupan dunia dijadikan terasa indah dalam pandangan orang-orang yang kufur dan mereka (terus) menghina orang-orang yang beriman. Padahal orang-orang yang bertakwa itu berada di atas mereka pada hari Kiamat. Allah memberi rezeki kepada orang yang Dia kehendaki tanpa perhitungan.
+          - generic [ref=f2e4720]:
+            - generic [ref=f2e4721]:
+              - generic [ref=f2e4722]:
+                - generic [ref=f2e4723]: "213"
+                - generic [ref=f2e4724]: "QS. Al-Baqarah: 213"
+              - generic [ref=f2e4725]:
+                - button "Putar audio ayat 213" [ref=f2e4726] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4729] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4732] [cursor=pointer]:
+                  - generic [ref=f2e4733]: 📖
+                  - generic [ref=f2e4734]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4735] [cursor=pointer]
+            - generic [ref=f2e4738]:
+              - text: كَانَ النَّاسُ اُمَّةً وَّاحِدَةً ۗ فَبَعَثَ اللّٰهُ النَّبِيّٖنَ مُبَشِّرِيْنَ وَمُنْذِرِيْنَ ۖ وَاَنْزَلَ مَعَهُمُ الْكِتٰبَ بِالْحَقِّ لِيَحْكُمَ بَيْنَ النَّاسِ فِيْمَا اخْتَلَفُوْا فِيْهِ ۗ وَمَا اخْتَلَفَ فِيْهِ اِلَّا الَّذِيْنَ اُوْتُوْهُ مِنْۢ بَعْدِ مَا جَاۤءَتْهُمُ الْبَيِّنٰتُ بَغْيًا ۢ بَيْنَهُمْ ۚ فَهَدَى اللّٰهُ الَّذِيْنَ اٰمَنُوْا لِمَا اخْتَلَفُوْا فِيْهِ مِنَ الْحَقِّ بِاِذْنِهٖ ۗ وَاللّٰهُ يَهْدِيْ مَنْ يَّشَاۤءُ اِلٰى صِرَاطٍ مُّسْتَقِيْمٍ
+              - generic [ref=f2e4739]: ۝٢١٣
+            - paragraph [ref=f2e4740]: Kānan-nāsu ummataw wāḥidah(tan), fa ba‘aṡallāhun-nabiyyīna mubasysyirīna wa munżirīn(a), wa anzala ma‘ahumul-kitāba bil-ḥaqqi liyaḥkuma bainan-nāsi fīmakhtalafū fīh(i), wa makhtalafa fīhi illal-lażīna ūtūhu mim ba‘di mā jā'athumul-bayyinātu bagyam bainahum, fahadallāhul-lażīna āmanū limakhtalafū fīhi minal-ḥaqqi bi'iżnih(ī), wallāhu yahdī may yasyā'u ilā ṣirāṭim mustaqīm(in).
+            - paragraph [ref=f2e4741]: Manusia itu (dahulunya) umat yang satu (dalam ketauhidan). (Setelah timbul perselisihan,) lalu Allah mengutus para nabi (untuk) menyampaikan kabar gembira dan peringatan. Allah menurunkan bersama mereka Kitab yang mengandung kebenaran untuk memberi keputusan di antara manusia tentang perkara yang mereka perselisihkan. Tidak ada yang berselisih tentangnya, kecuali orang-orang yang telah diberi (Kitab) setelah bukti-bukti yang nyata sampai kepada mereka, karena kedengkian di antara mereka sendiri. Maka, dengan kehendak-Nya, Allah memberi petunjuk kepada mereka yang beriman tentang kebenaran yang mereka perselisihkan. Allah memberi petunjuk kepada siapa yang Dia kehendaki ke jalan yang lurus (berdasarkan kesiapannya untuk menerima petunjuk).
+          - generic [ref=f2e4742]:
+            - generic [ref=f2e4743]:
+              - generic [ref=f2e4744]:
+                - generic [ref=f2e4745]: "214"
+                - generic [ref=f2e4746]: "QS. Al-Baqarah: 214"
+              - generic [ref=f2e4747]:
+                - button "Putar audio ayat 214" [ref=f2e4748] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4751] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4754] [cursor=pointer]:
+                  - generic [ref=f2e4755]: 📖
+                  - generic [ref=f2e4756]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4757] [cursor=pointer]
+            - generic [ref=f2e4760]:
+              - text: اَمْ حَسِبْتُمْ اَنْ تَدْخُلُوا الْجَنَّةَ وَلَمَّا يَأْتِكُمْ مَّثَلُ الَّذِيْنَ خَلَوْا مِنْ قَبْلِكُمْ ۗ مَسَّتْهُمُ الْبَأْسَاۤءُ وَالضَّرَّاۤءُ وَزُلْزِلُوْا حَتّٰى يَقُوْلَ الرَّسُوْلُ وَالَّذِيْنَ اٰمَنُوْا مَعَهٗ مَتٰى نَصْرُ اللّٰهِ ۗ اَلَآ اِنَّ نَصْرَ اللّٰهِ قَرِيْبٌ
+              - generic [ref=f2e4761]: ۝٢١٤
+            - paragraph [ref=f2e4762]: Am ḥasibtum an tadkhulul-jannata wa lammā ya'tikum maṡalul-lażīna khalau min qablikum, massathumul-ba'sā'u waḍ-ḍarrā'u wa zulzilū ḥattā yaqūlar-rasūlu wal-lażīna āmanū ma‘ahū matā naṣrullāh(i), alā inna naṣrallāhi qarīb(un).
+            - paragraph [ref=f2e4763]: Apakah kamu mengira bahwa kamu akan masuk surga, padahal belum datang kepadamu (cobaan) seperti (yang dialami) orang-orang terdahulu sebelum kamu. Mereka ditimpa kemelaratan, penderitaan, dan diguncang (dengan berbagai cobaan) sehingga Rasul dan orang-orang yang beriman bersamanya berkata, “Kapankah datang pertolongan Allah?” Ingatlah, sesungguhnya pertolongan Allah itu dekat.
+          - generic [ref=f2e4764]:
+            - generic [ref=f2e4765]:
+              - generic [ref=f2e4766]:
+                - generic [ref=f2e4767]: "215"
+                - generic [ref=f2e4768]: "QS. Al-Baqarah: 215"
+              - generic [ref=f2e4769]:
+                - button "Putar audio ayat 215" [ref=f2e4770] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4773] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4776] [cursor=pointer]:
+                  - generic [ref=f2e4777]: 📖
+                  - generic [ref=f2e4778]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4779] [cursor=pointer]
+            - generic [ref=f2e4782]:
+              - text: يَسْـَٔلُوْنَكَ مَاذَا يُنْفِقُوْنَ ۗ قُلْ مَآ اَنْفَقْتُمْ مِّنْ خَيْرٍ فَلِلْوَالِدَيْنِ وَالْاَقْرَبِيْنَ وَالْيَتٰمٰى وَالْمَسٰكِيْنِ وَابْنِ السَّبِيْلِ ۗ وَمَا تَفْعَلُوْا مِنْ خَيْرٍ فَاِنَّ اللّٰهَ بِهٖ عَلِيْمٌ
+              - generic [ref=f2e4783]: ۝٢١٥
+            - paragraph [ref=f2e4784]: Yas'alūnaka māżā yunfiqūn(a), qul mā anfaqtum min khairin falil-wālidaini wal-aqrabīna wal-yatāmā wal-masākīni wabnis-sabīl(i), wa mā taf‘alū min khairin fa innallāha bihī ‘alīm(un).
+            - paragraph [ref=f2e4785]: Mereka bertanya kepadamu (Nabi Muhammad) tentang apa yang harus mereka infakkan. Katakanlah, “Harta apa saja yang kamu infakkan, hendaknya diperuntukkan bagi kedua orang tua, kerabat, anak-anak yatim, orang-orang miskin, dan orang yang dalam perjalanan (dan membutuhkan pertolongan).” Kebaikan apa saja yang kamu kerjakan, sesungguhnya Allah Maha Mengetahuinya.
+          - generic [ref=f2e4786]:
+            - generic [ref=f2e4787]:
+              - generic [ref=f2e4788]:
+                - generic [ref=f2e4789]: "216"
+                - generic [ref=f2e4790]: "QS. Al-Baqarah: 216"
+              - generic [ref=f2e4791]:
+                - button "Putar audio ayat 216" [ref=f2e4792] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4795] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4798] [cursor=pointer]:
+                  - generic [ref=f2e4799]: 📖
+                  - generic [ref=f2e4800]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4801] [cursor=pointer]
+            - generic [ref=f2e4804]:
+              - text: كُتِبَ عَلَيْكُمُ الْقِتَالُ وَهُوَ كُرْهٌ لَّكُمْ ۚ وَعَسٰٓى اَنْ تَكْرَهُوْا شَيْـًٔا وَّهُوَ خَيْرٌ لَّكُمْ ۚ وَعَسٰٓى اَنْ تُحِبُّوْا شَيْـًٔا وَّهُوَ شَرٌّ لَّكُمْ ۗ وَاللّٰهُ يَعْلَمُ وَاَنْتُمْ لَا تَعْلَمُوْنَ ࣖ
+              - generic [ref=f2e4805]: ۝٢١٦
+            - paragraph [ref=f2e4806]: Kutiba ‘alaikumul-qitālu wa huwa kurhul lakum, wa ‘asā an takrahū syai'aw wa huwa khairul lakum, wa ‘asā an tuḥibbū syai'aw wa huwa syarrul lakum, wallāhu ya‘lamu wa antum lā ta‘lamūn(a).
+            - paragraph [ref=f2e4807]: Diwajibkan atasmu berperang, padahal itu kamu benci. Boleh jadi kamu membenci sesuatu, padahal itu baik bagimu dan boleh jadi kamu menyukai sesuatu, padahal itu buruk bagimu. Allah mengetahui, sedangkan kamu tidak mengetahui.
+          - generic [ref=f2e4808]:
+            - generic [ref=f2e4809]:
+              - generic [ref=f2e4810]:
+                - generic [ref=f2e4811]: "217"
+                - generic [ref=f2e4812]: "QS. Al-Baqarah: 217"
+              - generic [ref=f2e4813]:
+                - button "Putar audio ayat 217" [ref=f2e4814] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4817] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4820] [cursor=pointer]:
+                  - generic [ref=f2e4821]: 📖
+                  - generic [ref=f2e4822]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4823] [cursor=pointer]
+            - generic [ref=f2e4826]:
+              - text: يَسْـَٔلُوْنَكَ عَنِ الشَّهْرِ الْحَرَامِ قِتَالٍ فِيْهِۗ قُلْ قِتَالٌ فِيْهِ كَبِيْرٌ ۗ وَصَدٌّ عَنْ سَبِيْلِ اللّٰهِ وَكُفْرٌۢ بِهٖ وَالْمَسْجِدِ الْحَرَامِ وَاِخْرَاجُ اَهْلِهٖ مِنْهُ اَكْبَرُ عِنْدَ اللّٰهِ ۚ وَالْفِتْنَةُ اَكْبَرُ مِنَ الْقَتْلِ ۗ وَلَا يَزَالُوْنَ يُقَاتِلُوْنَكُمْ حَتّٰى يَرُدُّوْكُمْ عَنْ دِيْنِكُمْ اِنِ اسْتَطَاعُوْا ۗ وَمَنْ يَّرْتَدِدْ مِنْكُمْ عَنْ دِيْنِهٖ فَيَمُتْ وَهُوَ كَافِرٌ فَاُولٰۤىِٕكَ حَبِطَتْ اَعْمَالُهُمْ فِى الدُّنْيَا وَالْاٰخِرَةِ ۚ وَاُولٰۤىِٕكَ اَصْحٰبُ النَّارِۚ هُمْ فِيْهَا خٰلِدُوْنَ
+              - generic [ref=f2e4827]: ۝٢١٧
+            - paragraph [ref=f2e4828]: Yas'alūnaka ‘anisy-syahril-ḥarāmi qitālin fīh(i), qul qitālun fīhi kabīr(un), wa ṣaddun ‘an sabīlillāhi wa kufrum bihī wal-masjidil-ḥarām(i), wa ikhrāju ahlihī minhu akbaru ‘indallāh(i), wal-fitnatu akbaru minal-qatl(i), wa lā yazālūna yuqātilūnakum ḥattā yaruddūkum ‘an dīnikum inistaṭā‘ū, wa may yartadid minkum ‘an dīnihī fa yamut wa huwa kāfirun fa ulā'ika ḥabiṭat a‘māluhum fid-dun-yā wal-ākhirah(ti), wa ulā'ika aṣḥābun-nār(i), hum fīhā khālidūn(a).
+            - paragraph [ref=f2e4829]: Mereka bertanya kepadamu (Nabi Muhammad) tentang berperang pada bulan haram. Katakanlah, “Berperang dalam bulan itu adalah (dosa) besar. Namun, menghalangi (orang) dari jalan Allah, ingkar kepada-Nya, (menghalangi orang masuk) Masjidilharam, dan mengusir penduduk dari sekitarnya, lebih besar (dosanya) dalam pandangan Allah. Fitnah (pemusyrikan dan penindasan) lebih kejam daripada pembunuhan.” Mereka tidak akan berhenti memerangi kamu sampai kamu murtad (keluar) dari agamamu jika mereka sanggup. Siapa di antara kamu yang murtad dari agamanya lalu dia mati dalam kekafiran, sia-sialah amal mereka di dunia dan akhirat. Mereka itulah penghuni neraka. Mereka kekal di dalamnya.
+          - generic [ref=f2e4830]:
+            - generic [ref=f2e4831]:
+              - generic [ref=f2e4832]:
+                - generic [ref=f2e4833]: "218"
+                - generic [ref=f2e4834]: "QS. Al-Baqarah: 218"
+              - generic [ref=f2e4835]:
+                - button "Putar audio ayat 218" [ref=f2e4836] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4839] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4842] [cursor=pointer]:
+                  - generic [ref=f2e4843]: 📖
+                  - generic [ref=f2e4844]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4845] [cursor=pointer]
+            - generic [ref=f2e4848]:
+              - text: اِنَّ الَّذِيْنَ اٰمَنُوْا وَالَّذِيْنَ هَاجَرُوْا وَجَاهَدُوْا فِيْ سَبِيْلِ اللّٰهِ ۙ اُولٰۤىِٕكَ يَرْجُوْنَ رَحْمَتَ اللّٰهِ ۗوَاللّٰهُ غَفُوْرٌ رَّحِيْمٌ
+              - generic [ref=f2e4849]: ۝٢١٨
+            - paragraph [ref=f2e4850]: Innal-lażīna āmanū wal-lażīna hājarū wa jāhadū fī sabīlillāh(i), ulā'ika yarjūna raḥmatallāh(i), wallāhu gafūrur raḥīm(un).
+            - paragraph [ref=f2e4851]: Sesungguhnya orang-orang yang beriman serta orang-orang yang berhijrah dan berjihad di jalan Allah, mereka itu mengharapkan rahmat Allah. Allah Maha Pengampun lagi Maha Penyayang.
+          - generic [ref=f2e4852]:
+            - generic [ref=f2e4853]:
+              - generic [ref=f2e4854]:
+                - generic [ref=f2e4855]: "219"
+                - generic [ref=f2e4856]: "QS. Al-Baqarah: 219"
+              - generic [ref=f2e4857]:
+                - button "Putar audio ayat 219" [ref=f2e4858] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4861] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4864] [cursor=pointer]:
+                  - generic [ref=f2e4865]: 📖
+                  - generic [ref=f2e4866]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4867] [cursor=pointer]
+            - generic [ref=f2e4870]:
+              - text: ۞ يَسْـَٔلُوْنَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِۗ قُلْ فِيْهِمَآ اِثْمٌ كَبِيْرٌ وَّمَنَافِعُ لِلنَّاسِۖ وَاِثْمُهُمَآ اَكْبَرُ مِنْ نَّفْعِهِمَاۗ وَيَسْـَٔلُوْنَكَ مَاذَا يُنْفِقُوْنَ ەۗ قُلِ الْعَفْوَۗ كَذٰلِكَ يُبَيِّنُ اللّٰهُ لَكُمُ الْاٰيٰتِ لَعَلَّكُمْ تَتَفَكَّرُوْنَۙ
+              - generic [ref=f2e4871]: ۝٢١٩
+            - paragraph [ref=f2e4872]: Yas'alūnaka ‘anil-khamri wal-maisir(i), qul fīhimā iṡmun kabīrw wa manāfi‘u lin nās(i), wa iṡmuhumā akbaru min naf‘ihimā, wa yas'alūnaka māżā yunfiqūn(a), qulil-‘afw(a), każālika yubayyinullāhu lakumul-āyāti la‘allakum tatafakkarūn(a).
+            - paragraph [ref=f2e4873]: Mereka bertanya kepadamu (Nabi Muhammad) tentang khamar dan judi. Katakanlah, “Pada keduanya terdapat dosa besar dan beberapa manfaat bagi manusia. (Akan tetapi,) dosa keduanya lebih besar daripada manfaatnya.” Mereka (juga) bertanya kepadamu (tentang) apa yang mereka infakkan. Katakanlah, “(Yang diinfakkan adalah) kelebihan (dari apa yang diperlukan).” Demikianlah Allah menerangkan ayat-ayat-Nya kepadamu agar kamu berpikir
+          - generic [ref=f2e4874]:
+            - generic [ref=f2e4875]:
+              - generic [ref=f2e4876]:
+                - generic [ref=f2e4877]: "220"
+                - generic [ref=f2e4878]: "QS. Al-Baqarah: 220"
+              - generic [ref=f2e4879]:
+                - button "Putar audio ayat 220" [ref=f2e4880] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4883] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4886] [cursor=pointer]:
+                  - generic [ref=f2e4887]: 📖
+                  - generic [ref=f2e4888]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4889] [cursor=pointer]
+            - generic [ref=f2e4892]:
+              - text: فِى الدُّنْيَا وَالْاٰخِرَةِ ۗ وَيَسْـَٔلُوْنَكَ عَنِ الْيَتٰمٰىۗ قُلْ اِصْلَاحٌ لَّهُمْ خَيْرٌ ۗ وَاِنْ تُخَالِطُوْهُمْ فَاِخْوَانُكُمْ ۗ وَاللّٰهُ يَعْلَمُ الْمُفْسِدَ مِنَ الْمُصْلِحِ ۗ وَلَوْ شَاۤءَ اللّٰهُ لَاَعْنَتَكُمْ اِنَّ اللّٰهَ عَزِيْزٌ حَكِيْمٌ
+              - generic [ref=f2e4893]: ۝٢٢٠
+            - paragraph [ref=f2e4894]: Fid-dun-yā wal-ākhirah(ti), wa yas'alūnaka ‘anil-yatāmā, qul iṣlāḥul lahum khair(un), wa in tukhāliṭūhum fa'ikhwānukum, wallāhu ya‘lamul-mufsida minal-muṣliḥ(i), wa lau syā'allāhu la'a‘natakum innallāha ‘azizun ḥakīm(un).
+            - paragraph [ref=f2e4895]: tentang dunia dan akhirat. Mereka bertanya kepadamu (Nabi Muhammad) tentang anak-anak yatim. Katakanlah, “Memperbaiki keadaan mereka adalah baik.” Jika kamu mempergauli mereka, mereka adalah saudara-saudaramu. Allah mengetahui orang yang berbuat kerusakan dan yang berbuat kebaikan. Seandainya Allah menghendaki, niscaya Dia mendatangkan kesulitan kepadamu. Sesungguhnya Allah Maha Perkasa lagi Maha Bijaksana.
+          - generic [ref=f2e4896]:
+            - generic [ref=f2e4897]:
+              - generic [ref=f2e4898]:
+                - generic [ref=f2e4899]: "221"
+                - generic [ref=f2e4900]: "QS. Al-Baqarah: 221"
+              - generic [ref=f2e4901]:
+                - button "Putar audio ayat 221" [ref=f2e4902] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4905] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4908] [cursor=pointer]:
+                  - generic [ref=f2e4909]: 📖
+                  - generic [ref=f2e4910]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4911] [cursor=pointer]
+            - generic [ref=f2e4914]:
+              - text: وَلَا تَنْكِحُوا الْمُشْرِكٰتِ حَتّٰى يُؤْمِنَّ ۗ وَلَاَمَةٌ مُّؤْمِنَةٌ خَيْرٌ مِّنْ مُّشْرِكَةٍ وَّلَوْ اَعْجَبَتْكُمْ ۚ وَلَا تُنْكِحُوا الْمُشْرِكِيْنَ حَتّٰى يُؤْمِنُوْا ۗ وَلَعَبْدٌ مُّؤْمِنٌ خَيْرٌ مِّنْ مُّشْرِكٍ وَّلَوْ اَعْجَبَكُمْ ۗ اُولٰۤىِٕكَ يَدْعُوْنَ اِلَى النَّارِ ۖ وَاللّٰهُ يَدْعُوْٓا اِلَى الْجَنَّةِ وَالْمَغْفِرَةِ بِاِذْنِهٖۚ وَيُبَيِّنُ اٰيٰتِهٖ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُوْنَ ࣖ
+              - generic [ref=f2e4915]: ۝٢٢١
+            - paragraph [ref=f2e4916]: Wa lā tankiḥul-musyrikāti ḥattā yu'minn(a), wa la'amatum mu'minatun khairum mim musyrikatiw wa lau a‘jabatkum, wa lā tunkiḥul-musyrikīna ḥattā yu'minū, wa la‘abdum mu'minun khairum mim musyrikiw wa lau a‘jabakum, ulā'ika yad‘ūna ilan-nār(i), wallāhu yad‘ū ilal-jannati wal-magfirati bi'iżnih(ī), wa yubayyinu āyātihī lin-nāsi la‘allahum yatażakkarūn(a).
+            - paragraph [ref=f2e4917]: Janganlah kamu menikahi perempuan musyrik hingga mereka beriman! Sungguh, hamba sahaya perempuan yang beriman lebih baik daripada perempuan musyrik, meskipun dia menarik hatimu. Jangan pula kamu menikahkan laki-laki musyrik (dengan perempuan yang beriman) hingga mereka beriman. Sungguh, hamba sahaya laki-laki yang beriman lebih baik daripada laki-laki musyrik meskipun dia menarik hatimu. Mereka mengajak ke neraka, sedangkan Allah mengajak ke surga dan ampunan dengan izin-Nya. (Allah) menerangkan ayat-ayat-Nya kepada manusia agar mereka mengambil pelajaran.
+          - generic [ref=f2e4918]:
+            - generic [ref=f2e4919]:
+              - generic [ref=f2e4920]:
+                - generic [ref=f2e4921]: "222"
+                - generic [ref=f2e4922]: "QS. Al-Baqarah: 222"
+              - generic [ref=f2e4923]:
+                - button "Putar audio ayat 222" [ref=f2e4924] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4927] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4930] [cursor=pointer]:
+                  - generic [ref=f2e4931]: 📖
+                  - generic [ref=f2e4932]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4933] [cursor=pointer]
+            - generic [ref=f2e4936]:
+              - text: وَيَسْـَٔلُوْنَكَ عَنِ الْمَحِيْضِ ۗ قُلْ هُوَ اَذًىۙ فَاعْتَزِلُوا النِّسَاۤءَ فِى الْمَحِيْضِۙ وَلَا تَقْرَبُوْهُنَّ حَتّٰى يَطْهُرْنَ ۚ فَاِذَا تَطَهَّرْنَ فَأْتُوْهُنَّ مِنْ حَيْثُ اَمَرَكُمُ اللّٰهُ ۗ اِنَّ اللّٰهَ يُحِبُّ التَّوَّابِيْنَ وَيُحِبُّ الْمُتَطَهِّرِيْنَ
+              - generic [ref=f2e4937]: ۝٢٢٢
+            - paragraph [ref=f2e4938]: Wa yas'alūnaka ‘anil-maḥīḍ(i), qul huwa ażā(n), fa‘tazilun-nisā'a fil-maḥīḍ(i), wa lā taqrabūhunna ḥattā yaṭhurn(a), fa'iżā taṭahharna fa'tūhunna min ḥaiṡu amarakumullāh(u), innallāha yuḥibbut-tawwābīna wa yuḥibbul-mutaṭahhirīn(a).
+            - paragraph [ref=f2e4939]: Mereka bertanya kepadamu (Nabi Muhammad) tentang haid. Katakanlah, “Itu adalah suatu kotoran.” Maka, jauhilah para istri (dari melakukan hubungan intim) pada waktu haid dan jangan kamu dekati mereka (untuk melakukan hubungan intim) hingga mereka suci (habis masa haid). Apabila mereka benar-benar suci (setelah mandi wajib), campurilah mereka sesuai dengan (ketentuan) yang diperintahkan Allah kepadamu. Sesungguhnya Allah menyukai orang-orang yang bertobat dan menyukai orang-orang yang menyucikan diri.
+          - generic [ref=f2e4940]:
+            - generic [ref=f2e4941]:
+              - generic [ref=f2e4942]:
+                - generic [ref=f2e4943]: "223"
+                - generic [ref=f2e4944]: "QS. Al-Baqarah: 223"
+              - generic [ref=f2e4945]:
+                - button "Putar audio ayat 223" [ref=f2e4946] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4949] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4952] [cursor=pointer]:
+                  - generic [ref=f2e4953]: 📖
+                  - generic [ref=f2e4954]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4955] [cursor=pointer]
+            - generic [ref=f2e4958]:
+              - text: نِسَاۤؤُكُمْ حَرْثٌ لَّكُمْ ۖ فَأْتُوْا حَرْثَكُمْ اَنّٰى شِئْتُمْ ۖ وَقَدِّمُوْا لِاَنْفُسِكُمْ ۗ وَاتَّقُوا اللّٰهَ وَاعْلَمُوْٓا اَنَّكُمْ مُّلٰقُوْهُ ۗ وَبَشِّرِ الْمُؤْمِنِيْنَ
+              - generic [ref=f2e4959]: ۝٢٢٣
+            - paragraph [ref=f2e4960]: Nisā'ukum ḥarṡul lakum, fa'tū ḥarṡakum annā syi'tum, wa qaddimū li anfusikum, wattaqullāha wa‘lamū annakum mulāqūh(u), wa basysyiril-mu'minīn(a).
+            - paragraph [ref=f2e4961]: Istrimu adalah ladang bagimu. Maka, datangilah ladangmu itu (bercampurlah dengan benar dan wajar) kapan dan bagaimana yang kamu sukai. Utamakanlah (hal yang terbaik) untuk dirimu. Bertakwalah kepada Allah dan ketahuilah bahwa kamu (kelak) akan menghadap kepada-Nya. Sampaikanlah kabar gembira kepada orang-orang mukmin.
+          - generic [ref=f2e4962]:
+            - generic [ref=f2e4963]:
+              - generic [ref=f2e4964]:
+                - generic [ref=f2e4965]: "224"
+                - generic [ref=f2e4966]: "QS. Al-Baqarah: 224"
+              - generic [ref=f2e4967]:
+                - button "Putar audio ayat 224" [ref=f2e4968] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4971] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4974] [cursor=pointer]:
+                  - generic [ref=f2e4975]: 📖
+                  - generic [ref=f2e4976]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4977] [cursor=pointer]
+            - generic [ref=f2e4980]:
+              - text: وَلَا تَجْعَلُوا اللّٰهَ عُرْضَةً لِّاَيْمَانِكُمْ اَنْ تَبَرُّوْا وَتَتَّقُوْا وَتُصْلِحُوْا بَيْنَ النَّاسِۗ وَاللّٰهُ سَمِيْعٌ عَلِيْمٌ
+              - generic [ref=f2e4981]: ۝٢٢٤
+            - paragraph [ref=f2e4982]: Wa lā taj‘alullāha ‘urḍatal li'aimānikum an tabarrū wa tattaqū wa tuṣliḥū bainan-nās(i), wallāhu samī‘un ‘alīm(un).
+            - paragraph [ref=f2e4983]: Janganlah kamu jadikan (nama) Allah dalam sumpahmu sebagai penghalang dari berbuat baik, bertakwa, dan menciptakan kedamaian di antara manusia. Allah Maha Mendengar lagi Maha Mengetahui.
+          - generic [ref=f2e4984]:
+            - generic [ref=f2e4985]:
+              - generic [ref=f2e4986]:
+                - generic [ref=f2e4987]: "225"
+                - generic [ref=f2e4988]: "QS. Al-Baqarah: 225"
+              - generic [ref=f2e4989]:
+                - button "Putar audio ayat 225" [ref=f2e4990] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e4993] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e4996] [cursor=pointer]:
+                  - generic [ref=f2e4997]: 📖
+                  - generic [ref=f2e4998]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e4999] [cursor=pointer]
+            - generic [ref=f2e5002]:
+              - text: لَا يُؤَاخِذُكُمُ اللّٰهُ بِاللَّغْوِ فِيْٓ اَيْمَانِكُمْ وَلٰكِنْ يُّؤَاخِذُكُمْ بِمَا كَسَبَتْ قُلُوْبُكُمْ ۗ وَاللّٰهُ غَفُوْرٌ حَلِيْمٌ
+              - generic [ref=f2e5003]: ۝٢٢٥
+            - paragraph [ref=f2e5004]: Lā yu'ākhiżukumullāhu bil-lagwi fī aimānikum wa lākiy yu'ākhiżukum bimā kasabat qulūbukum, wallāhu gafūrun ḥalīm(un).
+            - paragraph [ref=f2e5005]: Allah tidak menghukummu karena sumpahmu yang tidak kamu sengaja, tetapi Dia menghukummu karena sumpah yang diniatkan oleh hatimu. Allah Maha Pengampun lagi Maha Penyantun.
+          - generic [ref=f2e5006]:
+            - generic [ref=f2e5007]:
+              - generic [ref=f2e5008]:
+                - generic [ref=f2e5009]: "226"
+                - generic [ref=f2e5010]: "QS. Al-Baqarah: 226"
+              - generic [ref=f2e5011]:
+                - button "Putar audio ayat 226" [ref=f2e5012] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5015] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5018] [cursor=pointer]:
+                  - generic [ref=f2e5019]: 📖
+                  - generic [ref=f2e5020]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5021] [cursor=pointer]
+            - generic [ref=f2e5024]:
+              - text: لِلَّذِيْنَ يُؤْلُوْنَ مِنْ نِّسَاۤىِٕهِمْ تَرَبُّصُ اَرْبَعَةِ اَشْهُرٍۚ فَاِنْ فَاۤءُوْ فَاِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ
+              - generic [ref=f2e5025]: ۝٢٢٦
+            - paragraph [ref=f2e5026]: Lil-lażīna yu'lūna min nisā'ihim tarabbuṣu arba‘ati asyhur(in), fa'in fā'ū fa'innalāha gafūrur raḥīm(un).
+            - paragraph [ref=f2e5027]: Orang yang meng-ila’ (bersumpah tidak mencampuri) istrinya diberi tenggang waktu empat bulan. Jika mereka kembali (mencampuri istrinya), sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.
+          - generic [ref=f2e5028]:
+            - generic [ref=f2e5029]:
+              - generic [ref=f2e5030]:
+                - generic [ref=f2e5031]: "227"
+                - generic [ref=f2e5032]: "QS. Al-Baqarah: 227"
+              - generic [ref=f2e5033]:
+                - button "Putar audio ayat 227" [ref=f2e5034] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5037] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5040] [cursor=pointer]:
+                  - generic [ref=f2e5041]: 📖
+                  - generic [ref=f2e5042]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5043] [cursor=pointer]
+            - generic [ref=f2e5046]:
+              - text: وَاِنْ عَزَمُوا الطَّلَاقَ فَاِنَّ اللّٰهَ سَمِيْعٌ عَلِيْمٌ
+              - generic [ref=f2e5047]: ۝٢٢٧
+            - paragraph [ref=f2e5048]: Wa in ‘azamuṭ-ṭalāqa fa innallāha samī‘un ‘alīm(un).
+            - paragraph [ref=f2e5049]: Jika mereka berketetapan hati untuk bercerai, sesungguhnya Allah Maha Mendengar lagi Maha Mengetahui.
+          - generic [ref=f2e5050]:
+            - generic [ref=f2e5051]:
+              - generic [ref=f2e5052]:
+                - generic [ref=f2e5053]: "228"
+                - generic [ref=f2e5054]: "QS. Al-Baqarah: 228"
+              - generic [ref=f2e5055]:
+                - button "Putar audio ayat 228" [ref=f2e5056] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5059] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5062] [cursor=pointer]:
+                  - generic [ref=f2e5063]: 📖
+                  - generic [ref=f2e5064]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5065] [cursor=pointer]
+            - generic [ref=f2e5068]:
+              - text: وَالْمُطَلَّقٰتُ يَتَرَبَّصْنَ بِاَنْفُسِهِنَّ ثَلٰثَةَ قُرُوْۤءٍۗ وَلَا يَحِلُّ لَهُنَّ اَنْ يَّكْتُمْنَ مَا خَلَقَ اللّٰهُ فِيْٓ اَرْحَامِهِنَّ اِنْ كُنَّ يُؤْمِنَّ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِۗ وَبُعُوْلَتُهُنَّ اَحَقُّ بِرَدِّهِنَّ فِيْ ذٰلِكَ اِنْ اَرَادُوْٓا اِصْلَاحًا ۗوَلَهُنَّ مِثْلُ الَّذِيْ عَلَيْهِنَّ بِالْمَعْرُوْفِۖ وَلِلرِّجَالِ عَلَيْهِنَّ دَرَجَةٌ ۗ وَاللّٰهُ عَزِيْزٌ حَكِيْمٌ ࣖ
+              - generic [ref=f2e5069]: ۝٢٢٨
+            - paragraph [ref=f2e5070]: Wal-muṭallaqātu yatarabbaṣna bi anfusihinna ṡalāṡata qurū'(in), wa lā yaḥillu lahunna ay yaktumna mā khalaqallāhu fī arḥāmihinna in kunna yu'minna billāhi wal-yaumil-ākhir(i), wa bu‘ūlatuhunna aḥaqqu biraddiūhinna fī żālika in arādū iṣlāḥā(n), wa lahunna miṡlul-lażī ‘alaihinna bil-ma‘rūf(i), wa lir-rijāli ‘alaihinna darajah(tun), wallāhu ‘azīzun ḥakīm(un).
+            - paragraph [ref=f2e5071]: Para istri yang diceraikan (wajib) menahan diri mereka (menunggu) tiga kali qurū’ (suci atau haid). Tidak boleh bagi mereka menyembunyikan apa yang diciptakan Allah dalam rahim mereka, jika mereka beriman kepada Allah dan hari Akhir. Suami-suami mereka lebih berhak untuk kembali kepada mereka dalam (masa) itu, jika mereka menghendaki perbaikan. Mereka (para perempuan) mempunyai hak seimbang dengan kewajibannya menurut cara yang patut. Akan tetapi, para suami mempunyai kelebihan atas mereka. Allah Maha Perkasa lagi Maha Bijaksana.
+          - generic [ref=f2e5072]:
+            - generic [ref=f2e5073]:
+              - generic [ref=f2e5074]:
+                - generic [ref=f2e5075]: "229"
+                - generic [ref=f2e5076]: "QS. Al-Baqarah: 229"
+              - generic [ref=f2e5077]:
+                - button "Putar audio ayat 229" [ref=f2e5078] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5081] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5084] [cursor=pointer]:
+                  - generic [ref=f2e5085]: 📖
+                  - generic [ref=f2e5086]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5087] [cursor=pointer]
+            - generic [ref=f2e5090]:
+              - text: اَلطَّلَاقُ مَرَّتٰنِ ۖ فَاِمْسَاكٌۢ بِمَعْرُوْفٍ اَوْ تَسْرِيْحٌۢ بِاِحْسَانٍ ۗ وَلَا يَحِلُّ لَكُمْ اَنْ تَأْخُذُوْا مِمَّآ اٰتَيْتُمُوْهُنَّ شَيْـًٔا اِلَّآ اَنْ يَّخَافَآ اَلَّا يُقِيْمَا حُدُوْدَ اللّٰهِ ۗ فَاِنْ خِفْتُمْ اَلَّا يُقِيْمَا حُدُوْدَ اللّٰهِ ۙ فَلَا جُنَاحَ عَلَيْهِمَا فِيْمَا افْتَدَتْ بِهٖ ۗ تِلْكَ حُدُوْدُ اللّٰهِ فَلَا تَعْتَدُوْهَا ۚوَمَنْ يَّتَعَدَّ حُدُوْدَ اللّٰهِ فَاُولٰۤىِٕكَ هُمُ الظّٰلِمُوْنَ
+              - generic [ref=f2e5091]: ۝٢٢٩
+            - paragraph [ref=f2e5092]: Aṭ-ṭalāqu marratān(i), fa imsākum bima‘rūfin au tasrīḥum bi'iḥsān(in), wa lā yaḥillu lakum an ta'khużū mimmā ātaitumūhunna syai'an illā ay yakhāfā allā yuqīmā ḥudūdullāh(i), fa in khiftum allā yuqīmā ḥudūdullāh(i) falā junāḥa ‘alaihimā fīmaftadat bih(ī), tilka ḥudūdullāhi falā ta‘tadūhā, wa may yata‘adda ḥudūdullāhi fa'ulā'ika humuẓ-ẓālimūn(a).
+            - paragraph [ref=f2e5093]: Talak (yang dapat dirujuk) itu dua kali. (Setelah itu suami dapat) menahan (rujuk) dengan cara yang patut atau melepaskan (menceraikan) dengan baik. Tidak halal bagi kamu mengambil kembali sesuatu (mahar) yang telah kamu berikan kepada mereka, kecuali keduanya (suami dan istri) khawatir tidak mampu menjalankan batas-batas ketentuan Allah. Jika kamu (wali) khawatir bahwa keduanya tidak mampu menjalankan batas-batas (ketentuan) Allah, maka keduanya tidak berdosa atas bayaran yang (harus) diberikan (oleh istri) untuk menebus dirinya. Itulah batas-batas (ketentuan) Allah, janganlah kamu melanggarnya. Siapa yang melanggar batas-batas (ketentuan) Allah, mereka itulah orang-orang zalim.
+          - generic [ref=f2e5094]:
+            - generic [ref=f2e5095]:
+              - generic [ref=f2e5096]:
+                - generic [ref=f2e5097]: "230"
+                - generic [ref=f2e5098]: "QS. Al-Baqarah: 230"
+              - generic [ref=f2e5099]:
+                - button "Putar audio ayat 230" [ref=f2e5100] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5103] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5106] [cursor=pointer]:
+                  - generic [ref=f2e5107]: 📖
+                  - generic [ref=f2e5108]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5109] [cursor=pointer]
+            - generic [ref=f2e5112]:
+              - text: فَاِنْ طَلَّقَهَا فَلَا تَحِلُّ لَهٗ مِنْۢ بَعْدُ حَتّٰى تَنْكِحَ زَوْجًا غَيْرَهٗ ۗ فَاِنْ طَلَّقَهَا فَلَا جُنَاحَ عَلَيْهِمَآ اَنْ يَّتَرَاجَعَآ اِنْ ظَنَّآ اَنْ يُّقِيْمَا حُدُوْدَ اللّٰهِ ۗ وَتِلْكَ حُدُوْدُ اللّٰهِ يُبَيِّنُهَا لِقَوْمٍ يَّعْلَمُوْنَ
+              - generic [ref=f2e5113]: ۝٢٣٠
+            - paragraph [ref=f2e5114]: Fa'in ṭallaqahā falā taḥillu lahū mim ba‘du ḥattā tankiḥa zaujan gairah(ū), fa'in ṭallaqahā falā junāḥa ‘alaihimā ay yatarāja‘ā in ẓannā ay yuqīmā ḥudūdullāh(i), tilka ḥudūdullāhi yubayyinuhā liqaumiy ya‘lamūn(a).
+            - paragraph [ref=f2e5115]: Jika dia menceraikannya kembali (setelah talak kedua), perempuan itu tidak halal lagi baginya hingga dia menikah dengan laki-laki yang lain. Jika (suami yang lain itu) sudah menceraikannya, tidak ada dosa bagi keduanya (suami pertama dan mantan istri) untuk menikah kembali jika keduanya menduga akan dapat menjalankan hukum-hukum Allah. Itulah ketentuan-ketentuan Allah yang diterangkan-Nya kepada orang-orang yang (mau) mengetahui.
+          - generic [ref=f2e5116]:
+            - generic [ref=f2e5117]:
+              - generic [ref=f2e5118]:
+                - generic [ref=f2e5119]: "231"
+                - generic [ref=f2e5120]: "QS. Al-Baqarah: 231"
+              - generic [ref=f2e5121]:
+                - button "Putar audio ayat 231" [ref=f2e5122] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5125] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5128] [cursor=pointer]:
+                  - generic [ref=f2e5129]: 📖
+                  - generic [ref=f2e5130]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5131] [cursor=pointer]
+            - generic [ref=f2e5134]:
+              - text: وَاِذَا طَلَّقْتُمُ النِّسَاۤءَ فَبَلَغْنَ اَجَلَهُنَّ فَاَمْسِكُوْهُنَّ بِمَعْرُوْفٍ اَوْ سَرِّحُوْهُنَّ بِمَعْرُوْفٍۗ وَلَا تُمْسِكُوْهُنَّ ضِرَارًا لِّتَعْتَدُوْا ۚ وَمَنْ يَّفْعَلْ ذٰلِكَ فَقَدْ ظَلَمَ نَفْسَهٗ ۗ وَلَا تَتَّخِذُوْٓا اٰيٰتِ اللّٰهِ هُزُوًا وَّاذْكُرُوْا نِعْمَتَ اللّٰهِ عَلَيْكُمْ وَمَآ اَنْزَلَ عَلَيْكُمْ مِّنَ الْكِتٰبِ وَالْحِكْمَةِ يَعِظُكُمْ بِهٖ ۗوَاتَّقُوا اللّٰهَ وَاعْلَمُوْٓا اَنَّ اللّٰهَ بِكُلِّ شَيْءٍ عَلِيْمٌ ࣖ
+              - generic [ref=f2e5135]: ۝٢٣١
+            - paragraph [ref=f2e5136]: Wa iżā ṭallaqtumun-nisā'a fabalagna ajalahunna fa'amsikūhunna bima‘rūfin au sarriḥūhunna bima‘rūf(in), wa lā tumsikūhunna ḍirāral lita‘tadū, wa may yaf‘al żālika faqad ẓalama nafasah(ū), wa lā tattakhiżū āyātillāhi huzuwaw ważkurū ni‘matallāhi ‘alaikum wa mā anzala ‘alaikum minal-kitābi wal-ḥikmati ya‘iẓukum bih(ī), wattaqullāha wa‘lamū annallāha bikulli syai'in ‘alīm(un).
+            - paragraph [ref=f2e5137]: Apabila kamu menceraikan istri(-mu), hingga (hampir) berakhir masa idahnya, tahanlah (rujuk) mereka dengan cara yang patut atau ceraikanlah mereka dengan cara yang patut (pula). Janganlah kamu menahan (rujuk) mereka untuk memberi kemudaratan sehingga kamu melampaui batas. Siapa yang melakukan demikian, dia sungguh telah menzalimi dirinya sendiri. Janganlah kamu jadikan ayat-ayat (hukum-hukum) Allah sebagai bahan ejekan. Ingatlah nikmat Allah kepadamu dan apa yang telah diturunkan Allah kepadamu, yaitu Kitab (Al-Qur’an) dan Hikmah (Sunah), untuk memberi pengajaran kepadamu. Bertakwalah kepada Allah dan ketahuilah bahwa sesungguhnya Allah Maha Mengetahui segala sesuatu.
+          - generic [ref=f2e5138]:
+            - generic [ref=f2e5139]:
+              - generic [ref=f2e5140]:
+                - generic [ref=f2e5141]: "232"
+                - generic [ref=f2e5142]: "QS. Al-Baqarah: 232"
+              - generic [ref=f2e5143]:
+                - button "Putar audio ayat 232" [ref=f2e5144] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5147] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5150] [cursor=pointer]:
+                  - generic [ref=f2e5151]: 📖
+                  - generic [ref=f2e5152]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5153] [cursor=pointer]
+            - generic [ref=f2e5156]:
+              - text: وَاِذَا طَلَّقْتُمُ النِّسَاۤءَ فَبَلَغْنَ اَجَلَهُنَّ فَلَا تَعْضُلُوْهُنَّ اَنْ يَّنْكِحْنَ اَزْوَاجَهُنَّ اِذَا تَرَاضَوْا بَيْنَهُمْ بِالْمَعْرُوْفِ ۗ ذٰلِكَ يُوْعَظُ بِهٖ مَنْ كَانَ مِنْكُمْ يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِ ۗ ذٰلِكُمْ اَزْكٰى لَكُمْ وَاَطْهَرُ ۗ وَاللّٰهُ يَعْلَمُ وَاَنْتُمْ لَا تَعْلَمُوْنَ
+              - generic [ref=f2e5157]: ۝٢٣٢
+            - paragraph [ref=f2e5158]: Wa iżā ṭallaqtumun-nisā'a fabalagna ajalahunna falā ta‘ḍulūhunna ay yankiḥna azwājahunna iżā tarāḍau bainahum bil-ma‘rūf(i), żālika yū‘aẓu bihī man kāna minkum yu'minu billāhi wal-yaumil-ākhir(i), żālikum azkā lakum wa aṭhar(u), wallāhu ya‘lamu wa antum lā ta‘lamūn(a).
+            - paragraph [ref=f2e5159]: Apabila kamu (sudah) menceraikan istri(-mu) lalu telah sampai (habis) masa idahnya, janganlah kamu menghalangi mereka untuk menikah dengan (calon) suaminya apabila telah terdapat kerelaan di antara mereka dengan cara yang patut. Itulah yang dinasihatkan kepada orang-orang di antara kamu yang beriman kepada Allah dan hari Akhir. Hal itu lebih bersih bagi (jiwa)-mu dan lebih suci (bagi kehormatanmu). Allah mengetahui, sedangkan kamu tidak mengetahui.
+          - generic [ref=f2e5160]:
+            - generic [ref=f2e5161]:
+              - generic [ref=f2e5162]:
+                - generic [ref=f2e5163]: "233"
+                - generic [ref=f2e5164]: "QS. Al-Baqarah: 233"
+              - generic [ref=f2e5165]:
+                - button "Putar audio ayat 233" [ref=f2e5166] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5169] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5172] [cursor=pointer]:
+                  - generic [ref=f2e5173]: 📖
+                  - generic [ref=f2e5174]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5175] [cursor=pointer]
+            - generic [ref=f2e5178]:
+              - text: ۞ وَالْوٰلِدٰتُ يُرْضِعْنَ اَوْلَادَهُنَّ حَوْلَيْنِ كَامِلَيْنِ لِمَنْ اَرَادَ اَنْ يُّتِمَّ الرَّضَاعَةَ ۗ وَعَلَى الْمَوْلُوْدِ لَهٗ رِزْقُهُنَّ وَكِسْوَتُهُنَّ بِالْمَعْرُوْفِۗ لَا تُكَلَّفُ نَفْسٌ اِلَّا وُسْعَهَا ۚ لَا تُضَاۤرَّ وَالِدَةٌ ۢبِوَلَدِهَا وَلَا مَوْلُوْدٌ لَّهٗ بِوَلَدِهٖ وَعَلَى الْوَارِثِ مِثْلُ ذٰلِكَ ۚ فَاِنْ اَرَادَا فِصَالًا عَنْ تَرَاضٍ مِّنْهُمَا وَتَشَاوُرٍ فَلَا جُنَاحَ عَلَيْهِمَا ۗوَاِنْ اَرَدْتُّمْ اَنْ تَسْتَرْضِعُوْٓا اَوْلَادَكُمْ فَلَا جُنَاحَ عَلَيْكُمْ اِذَا سَلَّمْتُمْ مَّآ اٰتَيْتُمْ بِالْمَعْرُوْفِۗ وَاتَّقُوا اللّٰهَ وَاعْلَمُوْٓا اَنَّ اللّٰهَ بِمَا تَعْمَلُوْنَ بَصِيْرٌ
+              - generic [ref=f2e5179]: ۝٢٣٣
+            - paragraph [ref=f2e5180]: Wal-wālidātu yurḍi‘na aulādahunna ḥaulaini kāmilaini liman arāda ay yutimmar-raḍā‘ah(ta), wa ‘alal-maulūdi lahū rizquhunna wa kiswatuhunna bil-ma‘rūf(i), lā tukallafu nafsun illā wus‘ahā, lā tuḍārra wālidatum biwaladihā wa lā maulūdul lahū biwaladihī wa ‘alal-wāriṡi miṡlu żālik(a), fa'in arādā fiṣālan ‘an tarāḍim minhumā wa tasyāwurin falā junāḥa ‘alaihimā, wa in arattum an tastarḍi‘ū aulādakum falā junāḥa ‘alaikum iżā sallamtum mā ātaitum bil-ma‘rūf(i), wattaqullāha wa‘lamū annallāha bimā ta‘malūna baṣīr(un).
+            - paragraph [ref=f2e5181]: Ibu-ibu hendaklah menyusui anak-anaknya selama dua tahun penuh, bagi yang ingin menyempurnakan penyusuan. Kewajiban ayah menanggung makan dan pakaian mereka dengan cara yang patut. Seseorang tidak dibebani, kecuali sesuai dengan kemampuannya. Janganlah seorang ibu dibuat menderita karena anaknya dan jangan pula ayahnya dibuat menderita karena anaknya. Ahli waris pun seperti itu pula. Apabila keduanya ingin menyapih (sebelum dua tahun) berdasarkan persetujuan dan musyawarah antara keduanya, tidak ada dosa atas keduanya. Apabila kamu ingin menyusukan anakmu (kepada orang lain), tidak ada dosa bagimu jika kamu memberikan pembayaran dengan cara yang patut. Bertakwalah kepada Allah dan ketahuilah bahwa sesungguhnya Allah Maha Melihat apa yang kamu kerjakan.
+          - generic [ref=f2e5182]:
+            - generic [ref=f2e5183]:
+              - generic [ref=f2e5184]:
+                - generic [ref=f2e5185]: "234"
+                - generic [ref=f2e5186]: "QS. Al-Baqarah: 234"
+              - generic [ref=f2e5187]:
+                - button "Putar audio ayat 234" [ref=f2e5188] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5191] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5194] [cursor=pointer]:
+                  - generic [ref=f2e5195]: 📖
+                  - generic [ref=f2e5196]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5197] [cursor=pointer]
+            - generic [ref=f2e5200]:
+              - text: وَالَّذِيْنَ يُتَوَفَّوْنَ مِنْكُمْ وَيَذَرُوْنَ اَزْوَاجًا يَّتَرَبَّصْنَ بِاَنْفُسِهِنَّ اَرْبَعَةَ اَشْهُرٍ وَّعَشْرًا ۚ فَاِذَا بَلَغْنَ اَجَلَهُنَّ فَلَا جُنَاحَ عَلَيْكُمْ فِيْمَا فَعَلْنَ فِيْٓ اَنْفُسِهِنَّ بِالْمَعْرُوْفِۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ خَبِيْرٌ
+              - generic [ref=f2e5201]: ۝٢٣٤
+            - paragraph [ref=f2e5202]: Wal-lażīna yutawaffauna minkum wa yażarūna azwājay yatarabbaṣna bi'anfusihinna arba‘ata asyhuriw wa ‘asyrā(n), fa'iżā balagna ajalahunna falā junāḥa ‘alaikum fīmā fa‘alna fī anfusihinna bil-ma‘rūf(i),wallāhu bimā ta‘malūna khabīr(un).
+            - paragraph [ref=f2e5203]: Orang-orang yang mati di antara kamu dan meninggalkan istri-istri hendaklah mereka (istri-istri) menunggu dirinya (beridah) empat bulan sepuluh hari. Kemudian, apabila telah sampai (akhir) idah mereka, tidak ada dosa bagimu (wali) mengenai apa yang mereka lakukan terhadap diri mereka menurut cara yang patut. Allah Maha Mengetahui apa yang kamu kerjakan.
+          - generic [ref=f2e5204]:
+            - generic [ref=f2e5205]:
+              - generic [ref=f2e5206]:
+                - generic [ref=f2e5207]: "235"
+                - generic [ref=f2e5208]: "QS. Al-Baqarah: 235"
+              - generic [ref=f2e5209]:
+                - button "Putar audio ayat 235" [ref=f2e5210] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5213] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5216] [cursor=pointer]:
+                  - generic [ref=f2e5217]: 📖
+                  - generic [ref=f2e5218]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5219] [cursor=pointer]
+            - generic [ref=f2e5222]:
+              - text: وَلَا جُنَاحَ عَلَيْكُمْ فِيْمَا عَرَّضْتُمْ بِهٖ مِنْ خِطْبَةِ النِّسَاۤءِ اَوْ اَكْنَنْتُمْ فِيْٓ اَنْفُسِكُمْ ۗ عَلِمَ اللّٰهُ اَنَّكُمْ سَتَذْكُرُوْنَهُنَّ وَلٰكِنْ لَّا تُوَاعِدُوْهُنَّ سِرًّا اِلَّآ اَنْ تَقُوْلُوْا قَوْلًا مَّعْرُوْفًا ەۗ وَلَا تَعْزِمُوْا عُقْدَةَ النِّكَاحِ حَتّٰى يَبْلُغَ الْكِتٰبُ اَجَلَهٗ ۗوَاعْلَمُوْٓا اَنَّ اللّٰهَ يَعْلَمُ مَا فِيْٓ اَنْفُسِكُمْ فَاحْذَرُوْهُ ۚوَاعْلَمُوْٓا اَنَّ اللّٰهَ غَفُوْرٌ حَلِيْمٌ ࣖ
+              - generic [ref=f2e5223]: ۝٢٣٥
+            - paragraph [ref=f2e5224]: Wa lā junāḥa ‘alaikum fīmā ‘arraḍtum bihī min khiṭbatin-nisā'i au aknantum fī anfusikum, ‘alimallāhu annakum satażkurūnahunna wa lākil lā tuwā‘idūhunna sirran illā an taqūlū qaulam ma‘rūfā(n), wa lā ta‘zimū ‘uqdatan-nikāḥi ḥattā yablugal-kitābu ajalah(ū), wa‘lamū annallāha ya‘lamu mā fī anfusikum faḥżarūh(u), wa‘lamū annallāha gafūrun ḥalīm(un).
+            - paragraph [ref=f2e5225]: Tidak ada dosa bagimu atas kata sindiran untuk meminang perempuan-perempuan atau (keinginan menikah) yang kamu sembunyikan dalam hati. Allah mengetahui bahwa kamu akan menyebut-nyebut mereka. Akan tetapi, janganlah kamu berjanji secara diam-diam untuk (menikahi) mereka, kecuali sekadar mengucapkan kata-kata yang patut (sindiran). Jangan pulalah kamu menetapkan akad nikah sebelum berakhirnya masa idah. Ketahuilah bahwa Allah mengetahui apa yang ada dalam hatimu. Maka, takutlah kepada-Nya. Ketahuilah bahwa Allah Maha Pengampun lagi Maha Penyantun.
+          - generic [ref=f2e5226]:
+            - generic [ref=f2e5227]:
+              - generic [ref=f2e5228]:
+                - generic [ref=f2e5229]: "236"
+                - generic [ref=f2e5230]: "QS. Al-Baqarah: 236"
+              - generic [ref=f2e5231]:
+                - button "Putar audio ayat 236" [ref=f2e5232] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5235] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5238] [cursor=pointer]:
+                  - generic [ref=f2e5239]: 📖
+                  - generic [ref=f2e5240]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5241] [cursor=pointer]
+            - generic [ref=f2e5244]:
+              - text: لَا جُنَاحَ عَلَيْكُمْ اِنْ طَلَّقْتُمُ النِّسَاۤءَ مَا لَمْ تَمَسُّوْهُنَّ اَوْ تَفْرِضُوْا لَهُنَّ فَرِيْضَةً ۖ وَّمَتِّعُوْهُنَّ عَلَى الْمُوْسِعِ قَدَرُهٗ وَعَلَى الْمُقْتِرِ قَدَرُهٗ ۚ مَتَاعًا ۢبِالْمَعْرُوْفِۚ حَقًّا عَلَى الْمُحْسِنِيْنَ
+              - generic [ref=f2e5245]: ۝٢٣٦
+            - paragraph [ref=f2e5246]: Lā junāḥa ‘alaikum in ṭallaqtumun-nisā'a mā lam tamassūhunna au tafriḍū lahunna farīḍah(tan), wa matti‘ūhunna ‘alal-mūsi‘i qadaruhū wa ‘alal-muqtiri qadaruhū matā‘am bil-ma‘rūf(i), ḥaqqan ‘alal-muḥsinīn(a).
+            - paragraph [ref=f2e5247]: Tidak ada dosa bagimu (untuk tidak membayar mahar) jika kamu menceraikan istri-istrimu yang belum kamu sentuh (campuri) atau belum kamu tentukan maharnya. Berilah mereka mut‘ah, bagi yang kaya sesuai dengan kemampuannya dan bagi yang miskin sesuai dengan kemampuannya pula, sebagai pemberian dengan cara yang patut dan ketentuan bagi orang-orang yang berbuat ihsan.
+          - generic [ref=f2e5248]:
+            - generic [ref=f2e5249]:
+              - generic [ref=f2e5250]:
+                - generic [ref=f2e5251]: "237"
+                - generic [ref=f2e5252]: "QS. Al-Baqarah: 237"
+              - generic [ref=f2e5253]:
+                - button "Putar audio ayat 237" [ref=f2e5254] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5257] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5260] [cursor=pointer]:
+                  - generic [ref=f2e5261]: 📖
+                  - generic [ref=f2e5262]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5263] [cursor=pointer]
+            - generic [ref=f2e5266]:
+              - text: وَاِنْ طَلَّقْتُمُوْهُنَّ مِنْ قَبْلِ اَنْ تَمَسُّوْهُنَّ وَقَدْ فَرَضْتُمْ لَهُنَّ فَرِيْضَةً فَنِصْفُ مَا فَرَضْتُمْ اِلَّآ اَنْ يَّعْفُوْنَ اَوْ يَعْفُوَا الَّذِيْ بِيَدِهٖ عُقْدَةُ النِّكَاحِ ۗ وَاَنْ تَعْفُوْٓا اَقْرَبُ لِلتَّقْوٰىۗ وَلَا تَنْسَوُا الْفَضْلَ بَيْنَكُمْ ۗ اِنَّ اللّٰهَ بِمَا تَعْمَلُوْنَ بَصِيْرٌ
+              - generic [ref=f2e5267]: ۝٢٣٧
+            - paragraph [ref=f2e5268]: Wa in ṭallaqtumūhunna min qabli an tamassūhunna wa qad faraḍtum lahunna farīḍatan faniṣfu mā faraḍtum illā ay ya‘fūna au ya‘fuwal-lażī biyadihī ‘uqdatun-nikāḥ(i), wa an ta‘fū aqrabu lit-taqwā, wa lā tansawul-faḍla bainakum, innallāha bimā ta‘malūna baṣīr(un).
+            - paragraph [ref=f2e5269]: Jika kamu menceraikan mereka sebelum kamu sentuh (campuri), padahal kamu sudah menentukan maharnya, maka (bayarlah) separuh dari apa yang telah kamu tentukan, kecuali jika mereka atau pihak yang memiliki kewenangan nikah (suami atau wali) membebaskannya. Pembebasanmu itu lebih dekat pada ketakwaan. Janganlah melupakan kebaikan di antara kamu. Sesungguhnya Allah Maha Melihat apa yang kamu kerjakan.
+          - generic [ref=f2e5270]:
+            - generic [ref=f2e5271]:
+              - generic [ref=f2e5272]:
+                - generic [ref=f2e5273]: "238"
+                - generic [ref=f2e5274]: "QS. Al-Baqarah: 238"
+              - generic [ref=f2e5275]:
+                - button "Putar audio ayat 238" [ref=f2e5276] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5279] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5282] [cursor=pointer]:
+                  - generic [ref=f2e5283]: 📖
+                  - generic [ref=f2e5284]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5285] [cursor=pointer]
+            - generic [ref=f2e5288]:
+              - text: حَافِظُوْا عَلَى الصَّلَوٰتِ وَالصَّلٰوةِ الْوُسْطٰى وَقُوْمُوْا لِلّٰهِ قٰنِتِيْنَ
+              - generic [ref=f2e5289]: ۝٢٣٨
+            - paragraph [ref=f2e5290]: Ḥāfiẓū ‘alaṣ-ṣalawāti waṣ-ṣalātil-wusṭā, wa qūmū lillāhi qānitīn(a).
+            - paragraph [ref=f2e5291]: Peliharalah semua salat (fardu) dan salat Wusṭā. Berdirilah karena Allah (dalam salat) dengan khusyuk.
+          - generic [ref=f2e5292]:
+            - generic [ref=f2e5293]:
+              - generic [ref=f2e5294]:
+                - generic [ref=f2e5295]: "239"
+                - generic [ref=f2e5296]: "QS. Al-Baqarah: 239"
+              - generic [ref=f2e5297]:
+                - button "Putar audio ayat 239" [ref=f2e5298] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5301] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5304] [cursor=pointer]:
+                  - generic [ref=f2e5305]: 📖
+                  - generic [ref=f2e5306]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5307] [cursor=pointer]
+            - generic [ref=f2e5310]:
+              - text: فَاِنْ خِفْتُمْ فَرِجَالًا اَوْ رُكْبَانًا ۚ فَاِذَآ اَمِنْتُمْ فَاذْكُرُوا اللّٰهَ كَمَا عَلَّمَكُمْ مَّا لَمْ تَكُوْنُوْا تَعْلَمُوْنَ
+              - generic [ref=f2e5311]: ۝٢٣٩
+            - paragraph [ref=f2e5312]: Fa'in khiftum farijālan au rukbānā(n), fa'iżā amintum fażkurullāha kamā ‘allamakum mā lam takūnū ta‘lamūn(a).
+            - paragraph [ref=f2e5313]: Jika kamu berada dalam keadaan takut, salatlah dengan berjalan kaki atau berkendaraan. Lalu, apabila kamu telah aman, ingatlah Allah (salatlah) sebagaimana Dia telah mengajarkan kepadamu apa yang tidak kamu ketahui.
+          - generic [ref=f2e5314]:
+            - generic [ref=f2e5315]:
+              - generic [ref=f2e5316]:
+                - generic [ref=f2e5317]: "240"
+                - generic [ref=f2e5318]: "QS. Al-Baqarah: 240"
+              - generic [ref=f2e5319]:
+                - button "Putar audio ayat 240" [ref=f2e5320] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5323] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5326] [cursor=pointer]:
+                  - generic [ref=f2e5327]: 📖
+                  - generic [ref=f2e5328]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5329] [cursor=pointer]
+            - generic [ref=f2e5332]:
+              - text: وَالَّذِيْنَ يُتَوَفَّوْنَ مِنْكُمْ وَيَذَرُوْنَ اَزْوَاجًاۖ وَّصِيَّةً لِّاَزْوَاجِهِمْ مَّتَاعًا اِلَى الْحَوْلِ غَيْرَ اِخْرَاجٍ ۚ فَاِنْ خَرَجْنَ فَلَا جُنَاحَ عَلَيْكُمْ فِيْ مَا فَعَلْنَ فِيْٓ اَنْفُسِهِنَّ مِنْ مَّعْرُوْفٍۗ وَاللّٰهُ عَزِيْزٌ حَكِيْمٌ
+              - generic [ref=f2e5333]: ۝٢٤٠
+            - paragraph [ref=f2e5334]: Wal-lażīna yutawaffauna minkum wa yażarūna azwājā(n), waṣiyyatal li'azwājihim matā‘an ilal-ḥauli gaira ikhrāj(in), fa'in kharajna falā junāḥa ‘alaikum fī mā fa‘alna fī anfusihinna mim ma‘rūf(in), wallāhu ‘azīzun ḥakīm(un).
+            - paragraph [ref=f2e5335]: Orang-orang yang akan mati di antara kamu dan meninggalkan istri-istri hendaklah membuat wasiat untuk istri-istrinya, (yaitu) nafkah sampai setahun tanpa mengeluarkannya (dari rumah). Akan tetapi, jika mereka keluar (sendiri), tidak ada dosa bagimu mengenai hal-hal yang patut yang mereka lakukan terhadap diri mereka sendiri. Allah Maha Perkasa lagi Maha Bijaksana.
+          - generic [ref=f2e5336]:
+            - generic [ref=f2e5337]:
+              - generic [ref=f2e5338]:
+                - generic [ref=f2e5339]: "241"
+                - generic [ref=f2e5340]: "QS. Al-Baqarah: 241"
+              - generic [ref=f2e5341]:
+                - button "Putar audio ayat 241" [ref=f2e5342] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5345] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5348] [cursor=pointer]:
+                  - generic [ref=f2e5349]: 📖
+                  - generic [ref=f2e5350]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5351] [cursor=pointer]
+            - generic [ref=f2e5354]:
+              - text: وَلِلْمُطَلَّقٰتِ مَتَاعٌ ۢبِالْمَعْرُوْفِۗ حَقًّا عَلَى الْمُتَّقِيْنَ
+              - generic [ref=f2e5355]: ۝٢٤١
+            - paragraph [ref=f2e5356]: Wa lil-muṭallaqāti matā‘um bil-ma‘rūf(i), ḥaqqan ‘alal-muttaqīn(a).
+            - paragraph [ref=f2e5357]: Bagi istri-istri yang diceraikan terdapat hak mut‘ah dengan cara yang patut. Demikian ini adalah ketentuan bagi orang-orang yang bertakwa.
+          - generic [ref=f2e5358]:
+            - generic [ref=f2e5359]:
+              - generic [ref=f2e5360]:
+                - generic [ref=f2e5361]: "242"
+                - generic [ref=f2e5362]: "QS. Al-Baqarah: 242"
+              - generic [ref=f2e5363]:
+                - button "Putar audio ayat 242" [ref=f2e5364] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5367] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5370] [cursor=pointer]:
+                  - generic [ref=f2e5371]: 📖
+                  - generic [ref=f2e5372]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5373] [cursor=pointer]
+            - generic [ref=f2e5376]:
+              - text: كَذٰلِكَ يُبَيِّنُ اللّٰهُ لَكُمْ اٰيٰتِهٖ لَعَلَّكُمْ تَعْقِلُوْنَ ࣖ
+              - generic [ref=f2e5377]: ۝٢٤٢
+            - paragraph [ref=f2e5378]: Każālika yubayyinullāhu lakum āyātihī la‘allakum ta‘qilūn(a).
+            - paragraph [ref=f2e5379]: Demikianlah Allah menerangkan kepadamu ayat-ayat-Nya agar kamu mengerti.
+          - generic [ref=f2e5380]:
+            - generic [ref=f2e5381]:
+              - generic [ref=f2e5382]:
+                - generic [ref=f2e5383]: "243"
+                - generic [ref=f2e5384]: "QS. Al-Baqarah: 243"
+              - generic [ref=f2e5385]:
+                - button "Putar audio ayat 243" [ref=f2e5386] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5389] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5392] [cursor=pointer]:
+                  - generic [ref=f2e5393]: 📖
+                  - generic [ref=f2e5394]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5395] [cursor=pointer]
+            - generic [ref=f2e5398]:
+              - text: ۞ اَلَمْ تَرَ اِلَى الَّذِيْنَ خَرَجُوْا مِنْ دِيَارِهِمْ وَهُمْ اُلُوْفٌ حَذَرَ الْمَوْتِۖ فَقَالَ لَهُمُ اللّٰهُ مُوْتُوْا ۗ ثُمَّ اَحْيَاهُمْ ۗ اِنَّ اللّٰهَ لَذُوْ فَضْلٍ عَلَى النَّاسِ وَلٰكِنَّ اَكْثَرَ النَّاسِ لَا يَشْكُرُوْنَ
+              - generic [ref=f2e5399]: ۝٢٤٣
+            - paragraph [ref=f2e5400]: Alam tara ilal-lażīna kharajū min diyārihim wa hum ulūfun ḥażaral-maut(i), faqāla lahumullāhu mūtū, ṡumma aḥyāhum, inallāha lażū faḍlin ‘alan-nāsi wa lākinna akṡaran-nāsi lā yasykurūn(a).
+            - paragraph [ref=f2e5401]: Tidakkah kamu memperhatikan orang-orang yang keluar dari kampung halamannya dalam jumlah ribuan karena takut mati? Lalu, Allah berfirman kepada mereka, “Matilah kamu!” Kemudian, Allah menghidupkan mereka. Sesungguhnya Allah Pemberi karunia kepada manusia, tetapi kebanyakan manusia tidak bersyukur.
+          - generic [ref=f2e5402]:
+            - generic [ref=f2e5403]:
+              - generic [ref=f2e5404]:
+                - generic [ref=f2e5405]: "244"
+                - generic [ref=f2e5406]: "QS. Al-Baqarah: 244"
+              - generic [ref=f2e5407]:
+                - button "Putar audio ayat 244" [ref=f2e5408] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5411] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5414] [cursor=pointer]:
+                  - generic [ref=f2e5415]: 📖
+                  - generic [ref=f2e5416]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5417] [cursor=pointer]
+            - generic [ref=f2e5420]:
+              - text: وَقَاتِلُوْا فِيْ سَبِيْلِ اللّٰهِ وَاعْلَمُوْٓا اَنَّ اللّٰهَ سَمِيْعٌ عَلِيْمٌ
+              - generic [ref=f2e5421]: ۝٢٤٤
+            - paragraph [ref=f2e5422]: Wa qātilū fī sabīlillāhi wa‘lamū annallāha samī‘un ‘alīm(un).
+            - paragraph [ref=f2e5423]: Berperanglah kamu di jalan Allah dan ketahuilah bahwa Allah Maha Mendengar lagi Maha Mengetahui.
+          - generic [ref=f2e5424]:
+            - generic [ref=f2e5425]:
+              - generic [ref=f2e5426]:
+                - generic [ref=f2e5427]: "245"
+                - generic [ref=f2e5428]: "QS. Al-Baqarah: 245"
+              - generic [ref=f2e5429]:
+                - button "Putar audio ayat 245" [ref=f2e5430] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5433] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5436] [cursor=pointer]:
+                  - generic [ref=f2e5437]: 📖
+                  - generic [ref=f2e5438]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5439] [cursor=pointer]
+            - generic [ref=f2e5442]:
+              - text: مَنْ ذَا الَّذِيْ يُقْرِضُ اللّٰهَ قَرْضًا حَسَنًا فَيُضٰعِفَهٗ لَهٗٓ اَضْعَافًا كَثِيْرَةً ۗوَاللّٰهُ يَقْبِضُ وَيَبْصُۣطُۖ وَاِلَيْهِ تُرْجَعُوْنَ
+              - generic [ref=f2e5443]: ۝٢٤٥
+            - paragraph [ref=f2e5444]: Man żal-lażī yuqriḍullāha qarḍan ḥasanan fayuḍā‘ifahū lahū aḍ‘āfan kaṡīrah(tan), wallāhu yaqbiḍu wa yabsuṭ(u), wa ilaihi turja‘ūn(a).
+            - paragraph [ref=f2e5445]: Siapakah yang mau memberi pinjaman yang baik kepada Allah? Dia akan melipatgandakan (pembayaran atas pinjaman itu) baginya berkali-kali lipat. Allah menyempitkan dan melapangkan (rezeki). Kepada-Nyalah kamu dikembalikan.
+          - generic [ref=f2e5446]:
+            - generic [ref=f2e5447]:
+              - generic [ref=f2e5448]:
+                - generic [ref=f2e5449]: "246"
+                - generic [ref=f2e5450]: "QS. Al-Baqarah: 246"
+              - generic [ref=f2e5451]:
+                - button "Putar audio ayat 246" [ref=f2e5452] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5455] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5458] [cursor=pointer]:
+                  - generic [ref=f2e5459]: 📖
+                  - generic [ref=f2e5460]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5461] [cursor=pointer]
+            - generic [ref=f2e5464]:
+              - text: اَلَمْ تَرَ اِلَى الْمَلَاِ مِنْۢ بَنِيْٓ اِسْرَاۤءِيْلَ مِنْۢ بَعْدِ مُوْسٰىۘ اِذْ قَالُوْا لِنَبِيٍّ لَّهُمُ ابْعَثْ لَنَا مَلِكًا نُّقَاتِلْ فِيْ سَبِيْلِ اللّٰهِ ۗ قَالَ هَلْ عَسَيْتُمْ اِنْ كُتِبَ عَلَيْكُمُ الْقِتَالُ اَلَّا تُقَاتِلُوْا ۗ قَالُوْا وَمَا لَنَآ اَلَّا نُقَاتِلَ فِيْ سَبِيْلِ اللّٰهِ وَقَدْاُخْرِجْنَا مِنْ دِيَارِنَا وَاَبْنَاۤىِٕنَا ۗ فَلَمَّا كُتِبَ عَلَيْهِمُ الْقِتَالُ تَوَلَّوْا اِلَّا قَلِيْلًا مِّنْهُمْ ۗوَاللّٰهُ عَلِيْمٌ ۢبِالظّٰلِمِيْنَ
+              - generic [ref=f2e5465]: ۝٢٤٦
+            - paragraph [ref=f2e5466]: Alam tara ilal-mala'i mim banī isrā'īla mim ba‘di mūsā, iż qālū linabiyyil lahumub‘aṡ lanā malikan nuqātil fī sabīlillāh(i), qāla hal ‘asaitum in kutiba ‘alaikumul-qitālu allā tuqātilū, qālū wa mā lanā allā nuqātila fī sabīlillāhi wa qad ukhrijnā min diyārinā wa abnā'inā, falammā kutiba ‘alaihimul-qitālu tawallau illā qalīlam minhum, wallāhu ‘alīmum biẓ-ẓālimīn(a).
+            - paragraph [ref=f2e5467]: Tidakkah kamu perhatikan para pemuka Bani Israil setelah Musa wafat, (yaitu) ketika mereka berkata kepada seorang nabi mereka, “Angkatlah seorang raja untuk kami, niscaya kami berperang di jalan Allah.” Dia menjawab, “Jangan-jangan jika diwajibkan atasmu berperang, kamu tidak akan berperang juga.” Mereka menjawab, “Mengapa kami tidak akan berperang di jalan Allah, sedangkan sungguh kami telah diusir dari kampung halaman kami dan (dipisahkan dari) anak-anak kami?” Akan tetapi, ketika perang diwajibkan atas mereka, mereka berpaling, kecuali sebagian kecil dari mereka. Allah Maha Mengetahui orang-orang zalim.
+          - generic [ref=f2e5468]:
+            - generic [ref=f2e5469]:
+              - generic [ref=f2e5470]:
+                - generic [ref=f2e5471]: "247"
+                - generic [ref=f2e5472]: "QS. Al-Baqarah: 247"
+              - generic [ref=f2e5473]:
+                - button "Putar audio ayat 247" [ref=f2e5474] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5477] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5480] [cursor=pointer]:
+                  - generic [ref=f2e5481]: 📖
+                  - generic [ref=f2e5482]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5483] [cursor=pointer]
+            - generic [ref=f2e5486]:
+              - text: وَقَالَ لَهُمْ نَبِيُّهُمْ اِنَّ اللّٰهَ قَدْ بَعَثَ لَكُمْ طَالُوْتَ مَلِكًا ۗ قَالُوْٓا اَنّٰى يَكُوْنُ لَهُ الْمُلْكُ عَلَيْنَا وَنَحْنُ اَحَقُّ بِالْمُلْكِ مِنْهُ وَلَمْ يُؤْتَ سَعَةً مِّنَ الْمَالِۗ قَالَ اِنَّ اللّٰهَ اصْطَفٰىهُ عَلَيْكُمْ وَزَادَهٗ بَسْطَةً فِى الْعِلْمِ وَالْجِسْمِ ۗ وَاللّٰهُ يُؤْتِيْ مُلْكَهٗ مَنْ يَّشَاۤءُ ۗ وَاللّٰهُ وَاسِعٌ عَلِيْمٌ
+              - generic [ref=f2e5487]: ۝٢٤٧
+            - paragraph [ref=f2e5488]: Wa qāla lahum nabiyyuhum innallāha qad ba‘aṡa lakum ṭālūta malikā(n), qālū annā yakūnu lahul-mulku ‘alainā wa naḥnu aḥaqqu bil-mulki minhu wa lam yu'ta sa‘atam minal-māl(i), qāla innallāhaṣṭafāhu ‘alaikum wa zādahū basṭatan fil-‘ilmi wal-jism(i), wallāhu yu'tī mulkahū may yasyā'(u), wallāhu wāsi‘un ‘alīm(un).
+            - paragraph [ref=f2e5489]: Nabi mereka berkata kepada mereka, “Sesungguhnya Allah telah mengangkat Talut menjadi rajamu.” Mereka menjawab, “Bagaimana (mungkin) dia memperoleh kerajaan (kekuasaan) atas kami, sedangkan kami lebih berhak atas kerajaan itu daripadanya dan dia tidak diberi kekayaan yang banyak?” (Nabi mereka) menjawab, “Sesungguhnya Allah telah memilihnya (menjadi raja) kamu dan memberikan kepadanya kelebihan ilmu dan fisik.” Allah menganugerahkan kerajaan-Nya kepada siapa yang Dia kehendaki. Allah Maha Luas (kekuasaan dan rezeki-Nya) lagi Maha Mengetahui.
+          - generic [ref=f2e5490]:
+            - generic [ref=f2e5491]:
+              - generic [ref=f2e5492]:
+                - generic [ref=f2e5493]: "248"
+                - generic [ref=f2e5494]: "QS. Al-Baqarah: 248"
+              - generic [ref=f2e5495]:
+                - button "Putar audio ayat 248" [ref=f2e5496] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5499] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5502] [cursor=pointer]:
+                  - generic [ref=f2e5503]: 📖
+                  - generic [ref=f2e5504]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5505] [cursor=pointer]
+            - generic [ref=f2e5508]:
+              - text: وَقَالَ لَهُمْ نَبِيُّهُمْ اِنَّ اٰيَةَ مُلْكِهٖٓ اَنْ يَّأْتِيَكُمُ التَّابُوْتُ فِيْهِ سَكِيْنَةٌ مِّنْ رَّبِّكُمْ وَبَقِيَّةٌ مِّمَّا تَرَكَ اٰلُ مُوْسٰى وَاٰلُ هٰرُوْنَ تَحْمِلُهُ الْمَلٰۤىِٕكَةُ ۗ اِنَّ فِيْ ذٰلِكَ لَاٰيَةً لَّكُمْ اِنْ كُنْتُمْ مُّؤْمِنِيْنَ ࣖ
+              - generic [ref=f2e5509]: ۝٢٤٨
+            - paragraph [ref=f2e5510]: Wa qāla lahum nabiyyuhum inna āyata mulkihī ay ya'tiyakumut-tābūtu fīhi sakīnatum mir rabbikum wa baqiyyatum mimmā taraka ālu mūsā wa ālu hārūna taḥmiluhul-malā'ikah(tu), inna fī żālika la āyatal lakum in kuntum mu'minīn(a).
+            - paragraph [ref=f2e5511]: Nabi mereka berkata kepada mereka, “Sesungguhnya tanda kerajaannya ialah datangnya Tabut kepadamu yang di dalamnya terdapat ketenangan dari Tuhanmu dan sisa dari apa yang ditinggalkan oleh keluarga Musa dan keluarga Harun yang dibawa oleh para malaikat. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda (kebesaran Allah) bagimu jika kamu orang-orang mukmin.
+          - generic [ref=f2e5512]:
+            - generic [ref=f2e5513]:
+              - generic [ref=f2e5514]:
+                - generic [ref=f2e5515]: "249"
+                - generic [ref=f2e5516]: "QS. Al-Baqarah: 249"
+              - generic [ref=f2e5517]:
+                - button "Putar audio ayat 249" [ref=f2e5518] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5521] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5524] [cursor=pointer]:
+                  - generic [ref=f2e5525]: 📖
+                  - generic [ref=f2e5526]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5527] [cursor=pointer]
+            - generic [ref=f2e5530]:
+              - text: فَلَمَّا فَصَلَ طَالُوْتُ بِالْجُنُوْدِ قَالَ اِنَّ اللّٰهَ مُبْتَلِيْكُمْ بِنَهَرٍۚ فَمَنْ شَرِبَ مِنْهُ فَلَيْسَ مِنِّيْۚ وَمَنْ لَّمْ يَطْعَمْهُ فَاِنَّهٗ مِنِّيْٓ اِلَّا مَنِ اغْتَرَفَ غُرْفَةً ۢبِيَدِهٖ ۚ فَشَرِبُوْا مِنْهُ اِلَّا قَلِيْلًا مِّنْهُمْ ۗ فَلَمَّا جَاوَزَهٗ هُوَ وَالَّذِيْنَ اٰمَنُوْا مَعَهٗۙ قَالُوْا لَا طَاقَةَ لَنَا الْيَوْمَ بِجَالُوْتَ وَجُنُوْدِهٖ ۗ قَالَ الَّذِيْنَ يَظُنُّوْنَ اَنَّهُمْ مُّلٰقُوا اللّٰهِ ۙ كَمْ مِّنْ فِئَةٍ قَلِيْلَةٍ غَلَبَتْ فِئَةً كَثِيْرَةً ۢبِاِذْنِ اللّٰهِ ۗ وَاللّٰهُ مَعَ الصّٰبِرِيْنَ
+              - generic [ref=f2e5531]: ۝٢٤٩
+            - paragraph [ref=f2e5532]: Falammā faṣala ṭālūtu bil-junūd(i), qāla innallāha mubtalīkum binahar(in), faman syariba minhu falaisa minnī, wa mal lam yaṭ‘amhu fa innahū minnī illā manigtarafa gurfatam biyadih(ī), fa syaribū minhu illā qalīlam minhum, falammā jāwazahū huwa wal-lażīna āmanū ma‘ah(ū), qālū lā ṭāqata lanal-yauma bijālūta wa junūdih(ī), qālal-lażīna yaẓunnūna annahum mulāqullāh(i), kam min fi'atin qalīlatin galabat fi'atan kaṡīratam bi'iżnillāh(i), wallāhu ma‘aṣ-ṣābirīn(a).
+            - paragraph [ref=f2e5533]: Maka, ketika Talut keluar membawa bala tentara(-nya), dia berkata, “Sesungguhnya Allah akan mengujimu dengan sebuah sungai. Maka, siapa yang meminum (airnya), sesungguhnya dia tidak termasuk (golongan)-ku. Siapa yang tidak meminumnya, sesungguhnya dia termasuk (golongan)-ku kecuali menciduk seciduk dengan tangan.” Akan tetapi, mereka meminumnya kecuali sebagian kecil di antara mereka. Ketika dia (Talut) dan orang-orang yang beriman bersamanya menyeberangi sungai itu, mereka berkata, “Kami tidak kuat lagi pada hari ini melawan Jalut dan bala tentaranya.” Mereka yang meyakini bahwa mereka akan menemui Allah berkata, “Betapa banyak kelompok kecil mengalahkan kelompok besar dengan izin Allah.” Allah bersama orang-orang yang sabar.
+          - generic [ref=f2e5534]:
+            - generic [ref=f2e5535]:
+              - generic [ref=f2e5536]:
+                - generic [ref=f2e5537]: "250"
+                - generic [ref=f2e5538]: "QS. Al-Baqarah: 250"
+              - generic [ref=f2e5539]:
+                - button "Putar audio ayat 250" [ref=f2e5540] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5543] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5546] [cursor=pointer]:
+                  - generic [ref=f2e5547]: 📖
+                  - generic [ref=f2e5548]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5549] [cursor=pointer]
+            - generic [ref=f2e5552]:
+              - text: وَلَمَّا بَرَزُوْا لِجَالُوْتَ وَجُنُوْدِهٖ قَالُوْا رَبَّنَآ اَفْرِغْ عَلَيْنَا صَبْرًا وَّثَبِّتْ اَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكٰفِرِيْنَ ۗ
+              - generic [ref=f2e5553]: ۝٢٥٠
+            - paragraph [ref=f2e5554]: Wa lammā barazū lijālūta wa junūdihī qālū rabbanā afrig ‘alainā ṣabraw wa ṡabbit aqdāmanā wanṣurnā ‘alal-qaumil-kāfirīn(a).
+            - paragraph [ref=f2e5555]: Ketika mereka maju melawan Jalut dan bala tentaranya, mereka berdoa, “Ya Tuhan kami, limpahkanlah kesabaran kepada kami, kukuhkanlah langkah kami, dan menangkanlah kami atas kaum yang kafir.”
+          - generic [ref=f2e5556]:
+            - generic [ref=f2e5557]:
+              - generic [ref=f2e5558]:
+                - generic [ref=f2e5559]: "251"
+                - generic [ref=f2e5560]: "QS. Al-Baqarah: 251"
+              - generic [ref=f2e5561]:
+                - button "Putar audio ayat 251" [ref=f2e5562] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5565] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5568] [cursor=pointer]:
+                  - generic [ref=f2e5569]: 📖
+                  - generic [ref=f2e5570]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5571] [cursor=pointer]
+            - generic [ref=f2e5574]:
+              - text: فَهَزَمُوْهُمْ بِاِذْنِ اللّٰهِ ۗوَقَتَلَ دَاوٗدُ جَالُوْتَ وَاٰتٰىهُ اللّٰهُ الْمُلْكَ وَالْحِكْمَةَ وَعَلَّمَهٗ مِمَّا يَشَاۤءُ ۗ وَلَوْلَا دَفْعُ اللّٰهِ النَّاسَ بَعْضَهُمْ بِبَعْضٍ لَّفَسَدَتِ الْاَرْضُ وَلٰكِنَّ اللّٰهَ ذُوْ فَضْلٍ عَلَى الْعٰلَمِيْنَ
+              - generic [ref=f2e5575]: ۝٢٥١
+            - paragraph [ref=f2e5576]: Fahazamūhum bi'iżnillāh(i), wa qatala dāwūdu jālūta wa ātāhullāhul-mulka wal-ḥikmata wa ‘allamahū mimmā yasyā'(u), wa lau lā daf‘ullāhin-nāsa ba‘ḍahum biba‘ḍil lafasadatil-arḍu wa lākinnallāha żū faḍlin ‘alal-‘ālamīn(a).
+            - paragraph [ref=f2e5577]: Mereka (tentara Talut) mengalahkan tentara Jalut dengan izin Allah dan Daud membunuh Jalut. Kemudian, Allah menganugerahinya (Daud) kerajaan dan hikmah (kenabian); Dia (juga) mengajarinya apa yang Dia kehendaki. Seandainya Allah tidak menolak (keganasan) sebagian manusia dengan sebagian yang lain, niscaya rusaklah bumi ini. Akan tetapi, Allah mempunyai karunia (yang dilimpahkan-Nya) atas seluruh alam.
+          - generic [ref=f2e5578]:
+            - generic [ref=f2e5579]:
+              - generic [ref=f2e5580]:
+                - generic [ref=f2e5581]: "252"
+                - generic [ref=f2e5582]: "QS. Al-Baqarah: 252"
+              - generic [ref=f2e5583]:
+                - button "Putar audio ayat 252" [ref=f2e5584] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5587] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5590] [cursor=pointer]:
+                  - generic [ref=f2e5591]: 📖
+                  - generic [ref=f2e5592]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5593] [cursor=pointer]
+            - generic [ref=f2e5596]:
+              - text: تِلْكَ اٰيٰتُ اللّٰهِ نَتْلُوْهَا عَلَيْكَ بِالْحَقِّ ۗ وَاِنَّكَ لَمِنَ الْمُرْسَلِيْنَ ۔
+              - generic [ref=f2e5597]: ۝٢٥٢
+            - paragraph [ref=f2e5598]: Tilka āyātullāhi natlūhā ‘alaika bil-ḥaqq(i), wa innaka laminal-mursalīn(a).
+            - paragraph [ref=f2e5599]: Itulah ayat-ayat Allah. Kami membacakannya kepadamu (Nabi Muhammad) dengan benar. Sesungguhnya engkau benar-benar termasuk di antara para rasul.
+          - generic [ref=f2e5600]:
+            - generic [ref=f2e5601]:
+              - generic [ref=f2e5602]:
+                - generic [ref=f2e5603]: "253"
+                - generic [ref=f2e5604]: "QS. Al-Baqarah: 253"
+              - generic [ref=f2e5605]:
+                - button "Putar audio ayat 253" [ref=f2e5606] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5609] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5612] [cursor=pointer]:
+                  - generic [ref=f2e5613]: 📖
+                  - generic [ref=f2e5614]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5615] [cursor=pointer]
+            - generic [ref=f2e5618]:
+              - text: ۞ تِلْكَ الرُّسُلُ فَضَّلْنَا بَعْضَهُمْ عَلٰى بَعْضٍۘ مِنْهُمْ مَّنْ كَلَّمَ اللّٰهُ وَرَفَعَ بَعْضَهُمْ دَرَجٰتٍۗ وَاٰتَيْنَا عِيْسَى ابْنَ مَرْيَمَ الْبَيِّنٰتِ وَاَيَّدْنٰهُ بِرُوْحِ الْقُدُسِۗ وَلَوْ شَاۤءَ اللّٰهُ مَا اقْتَتَلَ الَّذِيْنَ مِنْۢ بَعْدِهِمْ مِّنْۢ بَعْدِ مَا جَاۤءَتْهُمُ الْبَيِّنٰتُ وَلٰكِنِ اخْتَلَفُوْا فَمِنْهُمْ مَّنْ اٰمَنَ وَمِنْهُمْ مَّنْ كَفَرَ ۗوَلَوْ شَاۤءَ اللّٰهُ مَا اقْتَتَلُوْاۗ وَلٰكِنَّ اللّٰهَ يَفْعَلُ مَا يُرِيْدُ ࣖ
+              - generic [ref=f2e5619]: ۝٢٥٣
+            - paragraph [ref=f2e5620]: Tilkar-rusulu faḍḍalnā ba‘ḍahum ‘alā ba‘ḍ(in), minhum man kallamallāhu wa rafa‘a ba‘ḍahum darajāt(in), wa ātainā ‘īsabna maryamal-bayyināti wa ayyadnāhu birūḥil-qudus(i), wa lau syā'allāhu maqtatalal-lażīna mim ba‘dihim mim ba‘di mā jā'athumul-bayyinātu wa lākinikhtalafū fa minhum man āmana wa minhum man kafar(a), wa lau syā'allāhu maqtatalū, wa lākinnallāha yaf‘alu mā yurīd(u).
+            - paragraph [ref=f2e5621]: Para rasul itu Kami lebihkan sebagian mereka atas sebagian (yang lain). Di antara mereka ada yang Allah berbicara (langsung) dengannya dan sebagian lagi Dia tinggikan beberapa derajat. Kami telah menganugerahkan kepada Isa putra Maryam bukti-bukti yang sangat jelas (mukjizat) dan Kami memperkuat dia dengan Ruhulkudus (Jibril). Seandainya Allah menghendaki, niscaya orang-orang setelah mereka tidak akan saling membunuh setelah bukti-bukti sampai kepada mereka. Akan tetapi, mereka berselisih sehingga ada di antara mereka yang beriman dan ada (pula) yang kufur. Andaikata Allah menghendaki, tidaklah mereka saling membunuh. Namun, Allah melakukan apa yang Dia kehendaki.
+          - generic [ref=f2e5622]:
+            - generic [ref=f2e5623]:
+              - generic [ref=f2e5624]:
+                - generic [ref=f2e5625]: "254"
+                - generic [ref=f2e5626]: "QS. Al-Baqarah: 254"
+              - generic [ref=f2e5627]:
+                - button "Putar audio ayat 254" [ref=f2e5628] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5631] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5634] [cursor=pointer]:
+                  - generic [ref=f2e5635]: 📖
+                  - generic [ref=f2e5636]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5637] [cursor=pointer]
+            - generic [ref=f2e5640]:
+              - text: يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اَنْفِقُوْا مِمَّا رَزَقْنٰكُمْ مِّنْ قَبْلِ اَنْ يَّأْتِيَ يَوْمٌ لَّا بَيْعٌ فِيْهِ وَلَا خُلَّةٌ وَّلَا شَفَاعَةٌ ۗوَالْكٰفِرُوْنَ هُمُ الظّٰلِمُوْنَ
+              - generic [ref=f2e5641]: ۝٢٥٤
+            - paragraph [ref=f2e5642]: Yā ayyuhal-lażīna āmanū anfiqū mimmā razaqnākum min qabli ay ya'tiya yaumul lā bai‘un fīhi wa lā khullatuw wa lā syafā‘ah(tun), wal-kāfirūna humuẓ-ẓālimūn(a).
+            - paragraph [ref=f2e5643]: Wahai orang-orang yang beriman, infakkanlah sebagian dari rezeki yang telah Kami anugerahkan kepadamu sebelum datang hari (Kiamat) yang tidak ada (lagi) jual beli padanya (hari itu), tidak ada juga persahabatan yang akrab, dan tidak ada pula syafaat. Orang-orang kafir itulah orang-orang zalim.
+          - generic [ref=f2e5644]:
+            - generic [ref=f2e5645]:
+              - generic [ref=f2e5646]:
+                - generic [ref=f2e5647]: "255"
+                - generic [ref=f2e5648]: "QS. Al-Baqarah: 255"
+              - generic [ref=f2e5649]:
+                - button "Putar audio ayat 255" [ref=f2e5650] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5653] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5656] [cursor=pointer]:
+                  - generic [ref=f2e5657]: 📖
+                  - generic [ref=f2e5658]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5659] [cursor=pointer]
+            - generic [ref=f2e5662]:
+              - text: اَللّٰهُ لَآ اِلٰهَ اِلَّا هُوَۚ اَلْحَيُّ الْقَيُّوْمُ ەۚ لَا تَأْخُذُهٗ سِنَةٌ وَّلَا نَوْمٌۗ لَهٗ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِۗ مَنْ ذَا الَّذِيْ يَشْفَعُ عِنْدَهٗٓ اِلَّا بِاِذْنِهٖۗ يَعْلَمُ مَا بَيْنَ اَيْدِيْهِمْ وَمَا خَلْفَهُمْۚ وَلَا يُحِيْطُوْنَ بِشَيْءٍ مِّنْ عِلْمِهٖٓ اِلَّا بِمَا شَاۤءَۚ وَسِعَ كُرْسِيُّهُ السَّمٰوٰتِ وَالْاَرْضَۚ وَلَا يَـُٔوْدُهٗ حِفْظُهُمَاۚ وَهُوَ الْعَلِيُّ الْعَظِيْمُ
+              - generic [ref=f2e5663]: ۝٢٥٥
+            - paragraph [ref=f2e5664]: Allāhu lā ilāha illā huw(a), al-ḥayyul-qayyūm(u), lā ta'khużuhū sinatuw wa lā naum(un), lahū mā fis-samāwāti wa mā fil-arḍ(i), man żal-lażī yasyfa‘u ‘indahū illā bi'iżnih(ī), ya‘lamu mā baina aidīhim wa mā khalfahum, wa lā yuḥīṭūna bisyai'im min ‘ilmihī illā bimā syā'(a), wasi‘a kursiyyuhus-samāwāti wal-arḍ(a), wa lā ya'ūduhū ḥifẓuhumā, wa huwal-‘aliyyul-‘aẓīm(u).
+            - paragraph [ref=f2e5665]: Allah, tidak ada tuhan selain Dia, Yang Maha Hidup lagi terus-menerus mengurus (makhluk-Nya). Dia tidak dilanda oleh kantuk dan tidak (pula) oleh tidur. Milik-Nyalah apa yang ada di langit dan apa yang ada di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang ada di hadapan mereka dan apa yang ada di belakang mereka. Mereka tidak mengetahui sesuatu apa pun dari ilmu-Nya, kecuali apa yang Dia kehendaki. Kursi-Nya (ilmu dan kekuasaan-Nya) meliputi langit dan bumi. Dia tidak merasa berat memelihara keduanya. Dialah yang Maha Tinggi lagi Maha Agung.
+          - generic [ref=f2e5666]:
+            - generic [ref=f2e5667]:
+              - generic [ref=f2e5668]:
+                - generic [ref=f2e5669]: "256"
+                - generic [ref=f2e5670]: "QS. Al-Baqarah: 256"
+              - generic [ref=f2e5671]:
+                - button "Putar audio ayat 256" [ref=f2e5672] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5675] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5678] [cursor=pointer]:
+                  - generic [ref=f2e5679]: 📖
+                  - generic [ref=f2e5680]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5681] [cursor=pointer]
+            - generic [ref=f2e5684]:
+              - text: لَآ اِكْرَاهَ فِى الدِّيْنِۗ قَدْ تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ ۚ فَمَنْ يَّكْفُرْ بِالطَّاغُوْتِ وَيُؤْمِنْۢ بِاللّٰهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقٰى لَا انْفِصَامَ لَهَا ۗوَاللّٰهُ سَمِيْعٌ عَلِيْمٌ
+              - generic [ref=f2e5685]: ۝٢٥٦
+            - paragraph [ref=f2e5686]: Lā ikrāha fid-dīn(i), qat tabayyanar-rusydu minal-gayy(i), famay yakfur biṭ-ṭāgūti wa yu'mim billāhi fa qadistamsaka bil-‘urwatil-wuṡqā, lanfiṣāma lahā, wallāhu samī‘un ‘alīm(un).
+            - paragraph [ref=f2e5687]: Tidak ada paksaan dalam (menganut) agama (Islam). Sungguh, telah jelas jalan yang benar dari jalan yang sesat. Siapa yang ingkar kepada tagut dan beriman kepada Allah sungguh telah berpegang teguh pada tali yang sangat kuat yang tidak akan putus. Allah Maha Mendengar lagi Maha Mengetahui.
+          - generic [ref=f2e5688]:
+            - generic [ref=f2e5689]:
+              - generic [ref=f2e5690]:
+                - generic [ref=f2e5691]: "257"
+                - generic [ref=f2e5692]: "QS. Al-Baqarah: 257"
+              - generic [ref=f2e5693]:
+                - button "Putar audio ayat 257" [ref=f2e5694] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5697] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5700] [cursor=pointer]:
+                  - generic [ref=f2e5701]: 📖
+                  - generic [ref=f2e5702]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5703] [cursor=pointer]
+            - generic [ref=f2e5706]:
+              - text: اَللّٰهُ وَلِيُّ الَّذِيْنَ اٰمَنُوْا يُخْرِجُهُمْ مِّنَ الظُّلُمٰتِ اِلَى النُّوْرِۗ وَالَّذِيْنَ كَفَرُوْٓا اَوْلِيَاۤؤُهُمُ الطَّاغُوْتُ يُخْرِجُوْنَهُمْ مِّنَ النُّوْرِ اِلَى الظُّلُمٰتِۗ اُولٰۤىِٕكَ اَصْحٰبُ النَّارِۚ هُمْ فِيْهَا خٰلِدُوْنَ ࣖ
+              - generic [ref=f2e5707]: ۝٢٥٧
+            - paragraph [ref=f2e5708]: Allāhu waliyyul-lażīna āmanū yukhrijuhum minaẓ-ẓulumāti ilan-nūr(i), wal-lażīna kafarū auliyā'uhumuṭ-ṭāgūtu yukhrijuhum minan-nūri ilaẓ-ẓulumāt(i), ulā'ika aṣḥābun-nār(i), hum fīhā khālidūn(a).
+            - paragraph [ref=f2e5709]: Allah adalah pelindung orang-orang yang beriman. Dia mengeluarkan mereka dari aneka kegelapan menuju cahaya (iman). Sedangkan orang-orang yang kufur, pelindung-pelindung mereka adalah tagut. Mereka (tagut) mengeluarkan mereka (orang-orang kafir itu) dari cahaya menuju aneka kegelapan. Mereka itulah para penghuni neraka. Mereka kekal di dalamnya.
+          - generic [ref=f2e5710]:
+            - generic [ref=f2e5711]:
+              - generic [ref=f2e5712]:
+                - generic [ref=f2e5713]: "258"
+                - generic [ref=f2e5714]: "QS. Al-Baqarah: 258"
+              - generic [ref=f2e5715]:
+                - button "Putar audio ayat 258" [ref=f2e5716] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5719] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5722] [cursor=pointer]:
+                  - generic [ref=f2e5723]: 📖
+                  - generic [ref=f2e5724]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5725] [cursor=pointer]
+            - generic [ref=f2e5728]:
+              - text: اَلَمْ تَرَ اِلَى الَّذِيْ حَاۤجَّ اِبْرٰهٖمَ فِيْ رَبِّهٖٓ اَنْ اٰتٰىهُ اللّٰهُ الْمُلْكَ ۘ اِذْ قَالَ اِبْرٰهٖمُ رَبِّيَ الَّذِيْ يُحْيٖ وَيُمِيْتُۙ قَالَ اَنَا۠ اُحْيٖ وَاُمِيْتُ ۗ قَالَ اِبْرٰهٖمُ فَاِنَّ اللّٰهَ يَأْتِيْ بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ فَبُهِتَ الَّذِيْ كَفَرَ ۗوَاللّٰهُ لَا يَهْدِى الْقَوْمَ الظّٰلِمِيْنَۚ
+              - generic [ref=f2e5729]: ۝٢٥٨
+            - paragraph [ref=f2e5730]: Alam tara ilal-lażī ḥājja ibrāhīma fī rabbihī an ātāhullāhul-mulk(a), iż qāla ibrāhīmu rabbiyal-lażī yuḥyī wa yumīt(u), qāla ana uḥyī wa umīt(u), qāla ibrāhīmu fa innallāha ya'tī bisy-syamsi minal-masyriqi fa'ti bihā minal-magribi fabuhital-lażī kafar(a), wallāhu lā yahdil-qaumaẓ-ẓālimīn(a).
+            - paragraph [ref=f2e5731]: Tidakkah kamu memperhatikan orang yang mendebat Ibrahim mengenai Tuhannya karena Allah telah menganugerahkan kepadanya (orang itu) kerajaan (kekuasaan), (yakni) ketika Ibrahim berkata, “Tuhankulah yang menghidupkan dan mematikan.” (Orang itu) berkata, “Aku (pun) dapat menghidupkan dan mematikan.” Ibrahim berkata, “Kalau begitu, sesungguhnya Allah menerbitkan matahari dari timur. Maka, terbitkanlah ia dari barat.” Akhirnya, bingunglah orang yang kufur itu. Allah tidak memberi petunjuk kepada kaum yang zalim.
+          - generic [ref=f2e5732]:
+            - generic [ref=f2e5733]:
+              - generic [ref=f2e5734]:
+                - generic [ref=f2e5735]: "259"
+                - generic [ref=f2e5736]: "QS. Al-Baqarah: 259"
+              - generic [ref=f2e5737]:
+                - button "Putar audio ayat 259" [ref=f2e5738] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5741] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5744] [cursor=pointer]:
+                  - generic [ref=f2e5745]: 📖
+                  - generic [ref=f2e5746]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5747] [cursor=pointer]
+            - generic [ref=f2e5750]:
+              - text: اَوْ كَالَّذِيْ مَرَّ عَلٰى قَرْيَةٍ وَّهِيَ خَاوِيَةٌ عَلٰى عُرُوْشِهَاۚ قَالَ اَنّٰى يُحْيٖ هٰذِهِ اللّٰهُ بَعْدَ مَوْتِهَا ۚ فَاَمَاتَهُ اللّٰهُ مِائَةَ عَامٍ ثُمَّ بَعَثَهٗ ۗ قَالَ كَمْ لَبِثْتَ ۗ قَالَ لَبِثْتُ يَوْمًا اَوْ بَعْضَ يَوْمٍۗ قَالَ بَلْ لَّبِثْتَ مِائَةَ عَامٍ فَانْظُرْ اِلٰى طَعَامِكَ وَشَرَابِكَ لَمْ يَتَسَنَّهْ ۚ وَانْظُرْ اِلٰى حِمَارِكَۗ وَلِنَجْعَلَكَ اٰيَةً لِّلنَّاسِ وَانْظُرْ اِلَى الْعِظَامِ كَيْفَ نُنْشِزُهَا ثُمَّ نَكْسُوْهَا لَحْمًا ۗ فَلَمَّا تَبَيَّنَ لَهٗ ۙ قَالَ اَعْلَمُ اَنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ
+              - generic [ref=f2e5751]: ۝٢٥٩
+            - paragraph [ref=f2e5752]: Au kal-lażī marra ‘alā qaryatiw wa hiya khāwiyatun ‘alā ‘urūsyihā, qāla annā yuḥyī hāżihillāhu ba‘da mautihā, fa'amātahullāhu mi'ata ‘āmin ṡumma ba‘aṡah(ū), qāla kam labiṡt(a), qāla labiṡtu yauman au ba‘ḍa yaum(in), qāla bal labiṡta mi'ata ‘āmin fanẓur ilā ṭa‘āmika wa syarābika lam yatasannah, wanẓur ilā ḥimārik(a), wa linaj‘alaka āyatal lin-nāsi wanẓur ilal-‘iẓāmi kaifa nunsyizuhā ṡumma naksūhā laḥmā(n), falammā tabayyana lah(ū), qāla a‘lamu annallāha ‘alā kulli syai'in qadīr(un).
+            - paragraph [ref=f2e5753]: Atau, seperti orang yang melewati suatu negeri yang (bangunan-bangunannya) telah roboh menutupi (reruntuhan) atap-atapnya. Dia berkata, “Bagaimana Allah menghidupkan kembali (negeri) ini setelah kehancurannya?” Lalu, Allah mematikannya selama seratus tahun, kemudian membangkitkannya (kembali). Dia (Allah) bertanya, “Berapa lama engkau tinggal (di sini)?” Dia menjawab, “Aku tinggal (di sini) sehari atau setengah hari.” Allah berfirman, “Sebenarnya engkau telah tinggal selama seratus tahun. Lihatlah makanan dan minumanmu yang belum berubah, (tetapi) lihatlah keledaimu (yang telah menjadi tulang-belulang) dan Kami akan menjadikanmu sebagai tanda (kekuasaan Kami) bagi manusia. Lihatlah tulang-belulang (keledai itu), bagaimana Kami menyusunnya kembali, kemudian Kami membalutnya dengan daging (sehingga hidup kembali).” Maka, ketika telah nyata baginya, dia pun berkata, “Aku mengetahui bahwa Allah Maha Kuasa atas segala sesuatu.”
+          - generic [ref=f2e5754]:
+            - generic [ref=f2e5755]:
+              - generic [ref=f2e5756]:
+                - generic [ref=f2e5757]: "260"
+                - generic [ref=f2e5758]: "QS. Al-Baqarah: 260"
+              - generic [ref=f2e5759]:
+                - button "Putar audio ayat 260" [ref=f2e5760] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5763] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5766] [cursor=pointer]:
+                  - generic [ref=f2e5767]: 📖
+                  - generic [ref=f2e5768]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5769] [cursor=pointer]
+            - generic [ref=f2e5772]:
+              - text: وَاِذْ قَالَ اِبْرٰهٖمُ رَبِّ اَرِنِيْ كَيْفَ تُحْيِ الْمَوْتٰىۗ قَالَ اَوَلَمْ تُؤْمِنْ ۗقَالَ بَلٰى وَلٰكِنْ لِّيَطْمَىِٕنَّ قَلْبِيْ ۗقَالَ فَخُذْ اَرْبَعَةً مِّنَ الطَّيْرِ فَصُرْهُنَّ اِلَيْكَ ثُمَّ اجْعَلْ عَلٰى كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ثُمَّ ادْعُهُنَّ يَأْتِيْنَكَ سَعْيًا ۗوَاعْلَمْ اَنَّ اللّٰهَ عَزِيْزٌ حَكِيْمٌ ࣖ
+              - generic [ref=f2e5773]: ۝٢٦٠
+            - paragraph [ref=f2e5774]: Wa iż qāla ibrāhīmu rabbi arinī kaifa tuḥyil-mautā, qāla awalam tu'min, qāla balā wa lākil liyaṭma'inna qalbī, qāla fakhuż arba‘atam minaṭ-ṭairi faṣurhunna ilaika ṡummaj‘al ‘alā kulli jabalim minhunna juz'an ṡummad‘uhunna ya'tīnaka sa‘yā(n), wa‘lam annallāha ‘azīzun ḥakīm(un).
+            - paragraph [ref=f2e5775]: (Ingatlah) ketika Ibrahim berkata, “Ya Tuhanku, perlihatkanlah kepadaku bagaimana Engkau menghidupkan orang-orang mati.” Dia (Allah) berfirman, “Belum percayakah engkau?” Dia (Ibrahim) menjawab, “Aku percaya, tetapi agar hatiku tenang.” Dia (Allah) berfirman, “Kalau begitu, ambillah empat ekor burung, lalu dekatkanlah kepadamu (potong-potonglah). Kemudian, letakkanlah di atas setiap bukit satu bagian dari tiap-tiap burung. Selanjutnya, panggillah mereka, niscaya mereka datang kepadamu dengan segera.” Ketahuilah bahwa Allah Maha Perkasa lagi Maha Bijaksana.
+          - generic [ref=f2e5776]:
+            - generic [ref=f2e5777]:
+              - generic [ref=f2e5778]:
+                - generic [ref=f2e5779]: "261"
+                - generic [ref=f2e5780]: "QS. Al-Baqarah: 261"
+              - generic [ref=f2e5781]:
+                - button "Putar audio ayat 261" [ref=f2e5782] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5785] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5788] [cursor=pointer]:
+                  - generic [ref=f2e5789]: 📖
+                  - generic [ref=f2e5790]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5791] [cursor=pointer]
+            - generic [ref=f2e5794]:
+              - text: مَثَلُ الَّذِيْنَ يُنْفِقُوْنَ اَمْوَالَهُمْ فِيْ سَبِيْلِ اللّٰهِ كَمَثَلِ حَبَّةٍ اَنْۢبَتَتْ سَبْعَ سَنَابِلَ فِيْ كُلِّ سُنْۢبُلَةٍ مِّائَةُ حَبَّةٍ ۗ وَاللّٰهُ يُضٰعِفُ لِمَنْ يَّشَاۤءُ ۗوَاللّٰهُ وَاسِعٌ عَلِيْمٌ
+              - generic [ref=f2e5795]: ۝٢٦١
+            - paragraph [ref=f2e5796]: Maṡalul-lażīna yunfiqūna amwālahum fī sabīlillāhi kamaṡali ḥabbatin ambatat sab‘a sanābila fī kulli sumbulatim mi'atu ḥabbah(tin), wallāhu yuḍā‘ifu limay yasyā'(u), wallāhu wāsi‘un ‘alīm(un).
+            - paragraph [ref=f2e5797]: Perumpamaan orang-orang yang menginfakkan hartanya di jalan Allah adalah seperti (orang-orang yang menabur) sebutir biji (benih) yang menumbuhkan tujuh tangkai, pada setiap tangkai ada seratus biji. Allah melipatgandakan (pahala) bagi siapa yang Dia kehendaki. Allah Maha Luas lagi Maha Mengetahui.
+          - generic [ref=f2e5798]:
+            - generic [ref=f2e5799]:
+              - generic [ref=f2e5800]:
+                - generic [ref=f2e5801]: "262"
+                - generic [ref=f2e5802]: "QS. Al-Baqarah: 262"
+              - generic [ref=f2e5803]:
+                - button "Putar audio ayat 262" [ref=f2e5804] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5807] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5810] [cursor=pointer]:
+                  - generic [ref=f2e5811]: 📖
+                  - generic [ref=f2e5812]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5813] [cursor=pointer]
+            - generic [ref=f2e5816]:
+              - text: اَلَّذِيْنَ يُنْفِقُوْنَ اَمْوَالَهُمْ فِيْ سَبِيْلِ اللّٰهِ ثُمَّ لَا يُتْبِعُوْنَ مَآ اَنْفَقُوْا مَنًّا وَّلَآ اَذًىۙ لَّهُمْ اَجْرُهُمْ عِنْدَ رَبِّهِمْۚ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُوْنَ
+              - generic [ref=f2e5817]: ۝٢٦٢
+            - paragraph [ref=f2e5818]: Allażīna yunfiqūna amwālahum fī sabīlillāhi ṡumma lā yutbi‘ūna mā anfaqū mannaw wa lā ażā(n), lahum ajruhum ‘inda rabbihim, wa lā khaufun ‘alaihim wa lā hum yaḥzanūn(a).
+            - paragraph [ref=f2e5819]: Orang-orang yang menginfakkan harta mereka di jalan Allah, kemudian tidak mengiringi apa yang mereka infakkan itu dengan menyebut-nyebutnya dan menyakiti (perasaan penerima), bagi mereka pahala di sisi Tuhan mereka. Tidak ada rasa takut pada mereka dan mereka tidak bersedih.
+          - generic [ref=f2e5820]:
+            - generic [ref=f2e5821]:
+              - generic [ref=f2e5822]:
+                - generic [ref=f2e5823]: "263"
+                - generic [ref=f2e5824]: "QS. Al-Baqarah: 263"
+              - generic [ref=f2e5825]:
+                - button "Putar audio ayat 263" [ref=f2e5826] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5829] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5832] [cursor=pointer]:
+                  - generic [ref=f2e5833]: 📖
+                  - generic [ref=f2e5834]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5835] [cursor=pointer]
+            - generic [ref=f2e5838]:
+              - text: ۞ قَوْلٌ مَّعْرُوْفٌ وَّمَغْفِرَةٌ خَيْرٌ مِّنْ صَدَقَةٍ يَّتْبَعُهَآ اَذًى ۗ وَاللّٰهُ غَنِيٌّ حَلِيْمٌ
+              - generic [ref=f2e5839]: ۝٢٦٣
+            - paragraph [ref=f2e5840]: Qaulum ma‘rūfuw wa magfiratun khairum min ṣadaqatiy yatba‘uhā ażā(n), wallāhu ganiyyun ḥalīm(un).
+            - paragraph [ref=f2e5841]: Perkataan yang baik dan pemberian maaf itu lebih baik daripada sedekah yang diiringi tindakan yang menyakiti. Allah Maha Kaya lagi Maha Penyantun.
+          - generic [ref=f2e5842]:
+            - generic [ref=f2e5843]:
+              - generic [ref=f2e5844]:
+                - generic [ref=f2e5845]: "264"
+                - generic [ref=f2e5846]: "QS. Al-Baqarah: 264"
+              - generic [ref=f2e5847]:
+                - button "Putar audio ayat 264" [ref=f2e5848] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5851] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5854] [cursor=pointer]:
+                  - generic [ref=f2e5855]: 📖
+                  - generic [ref=f2e5856]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5857] [cursor=pointer]
+            - generic [ref=f2e5860]:
+              - text: يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تُبْطِلُوْا صَدَقٰتِكُمْ بِالْمَنِّ وَالْاَذٰىۙ كَالَّذِيْ يُنْفِقُ مَالَهٗ رِئَاۤءَ النَّاسِ وَلَا يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِۗ فَمَثَلُهٗ كَمَثَلِ صَفْوَانٍ عَلَيْهِ تُرَابٌ فَاَصَابَهٗ وَابِلٌ فَتَرَكَهٗ صَلْدًا ۗ لَا يَقْدِرُوْنَ عَلٰى شَيْءٍ مِّمَّا كَسَبُوْا ۗ وَاللّٰهُ لَا يَهْدِى الْقَوْمَ الْكٰفِرِيْنَ
+              - generic [ref=f2e5861]: ۝٢٦٤
+            - paragraph [ref=f2e5862]: Yā ayyuhal-lażīna āmanū lā tubṭilū ṣadaqātikum bil-manni wal-ażā, kal-lażī yunfiqu mālahū ri'ā'an-nāsi wa lā yu'minu billāhi wal-yaumil-ākhir(i), fa maṡaluhū kamaṡali ṣafwānin ‘alaihi turābun fa'aṣābahū wābilun fatarakahū ṣaldā(n), lā yaqdirūna ‘alā syai'im mimmā kasabū, wallāhu lā yahdil-qaumal-kāfirīn(a).
+            - paragraph [ref=f2e5863]: Wahai orang-orang yang beriman, jangan membatalkan (pahala) sedekahmu dengan menyebut-nyebutnya dan menyakiti (perasaan penerima), seperti orang yang menginfakkan hartanya karena riya (pamer) kepada manusia, sedangkan dia tidak beriman kepada Allah dan hari Akhir. Perumpamaannya (orang itu) seperti batu licin yang di atasnya ada debu, lalu batu itu diguyur hujan lebat sehingga tinggallah (batu) itu licin kembali. Mereka tidak menguasai sesuatu pun dari apa yang mereka usahakan. Allah tidak memberi petunjuk kepada kaum kafir.
+          - generic [ref=f2e5864]:
+            - generic [ref=f2e5865]:
+              - generic [ref=f2e5866]:
+                - generic [ref=f2e5867]: "265"
+                - generic [ref=f2e5868]: "QS. Al-Baqarah: 265"
+              - generic [ref=f2e5869]:
+                - button "Putar audio ayat 265" [ref=f2e5870] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5873] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5876] [cursor=pointer]:
+                  - generic [ref=f2e5877]: 📖
+                  - generic [ref=f2e5878]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5879] [cursor=pointer]
+            - generic [ref=f2e5882]:
+              - text: وَمَثَلُ الَّذِيْنَ يُنْفِقُوْنَ اَمْوَالَهُمُ ابْتِغَاۤءَ مَرْضَاتِ اللّٰهِ وَتَثْبِيْتًا مِّنْ اَنْفُسِهِمْ كَمَثَلِ جَنَّةٍۢ بِرَبْوَةٍ اَصَابَهَا وَابِلٌ فَاٰتَتْ اُكُلَهَا ضِعْفَيْنِۚ فَاِنْ لَّمْ يُصِبْهَا وَابِلٌ فَطَلٌّ ۗوَاللّٰهُ بِمَا تَعْمَلُوْنَ بَصِيْرٌ
+              - generic [ref=f2e5883]: ۝٢٦٥
+            - paragraph [ref=f2e5884]: Wa maṡalul-lażīna yunfiqūna amwālahumubtigā'a marḍātillāhi wa taṡbītam min anfusihim kamaṡali jannatim birabwatin aṣābahā wābilun fa'ātat ukulahā ḍi‘fain(i), fa'illam yuṣibhā wābilun faṭall(un), wallāhu bimā ta‘malūna baṣīr(un).
+            - paragraph [ref=f2e5885]: Perumpamaan orang-orang yang menginfakkan harta mereka untuk mencari rida Allah dan memperteguh jiwa mereka adalah seperti sebuah kebun di dataran tinggi yang disiram oleh hujan lebat, lalu ia (kebun itu) menghasilkan buah-buahan dua kali lipat. Jika hujan lebat tidak menyiraminya, hujan gerimis (pun memadai). Allah Maha Melihat apa yang kamu kerjakan.
+          - generic [ref=f2e5886]:
+            - generic [ref=f2e5887]:
+              - generic [ref=f2e5888]:
+                - generic [ref=f2e5889]: "266"
+                - generic [ref=f2e5890]: "QS. Al-Baqarah: 266"
+              - generic [ref=f2e5891]:
+                - button "Putar audio ayat 266" [ref=f2e5892] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5895] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5898] [cursor=pointer]:
+                  - generic [ref=f2e5899]: 📖
+                  - generic [ref=f2e5900]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5901] [cursor=pointer]
+            - generic [ref=f2e5904]:
+              - text: اَيَوَدُّ اَحَدُكُمْ اَنْ تَكُوْنَ لَهٗ جَنَّةٌ مِّنْ نَّخِيْلٍ وَّاَعْنَابٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُۙ لَهٗ فِيْهَا مِنْ كُلِّ الثَّمَرٰتِۙ وَاَصَابَهُ الْكِبَرُ وَلَهٗ ذُرِّيَّةٌ ضُعَفَاۤءُۚ فَاَصَابَهَآ اِعْصَارٌ فِيْهِ نَارٌ فَاحْتَرَقَتْ ۗ كَذٰلِكَ يُبَيِّنُ اللّٰهُ لَكُمُ الْاٰيٰتِ لَعَلَّكُمْ تَتَفَكَّرُوْنَ ࣖ
+              - generic [ref=f2e5905]: ۝٢٦٦
+            - paragraph [ref=f2e5906]: Ayawaddu aḥadukum an takūna lahū jannatum min nakhīliw wa a‘nābin tajrī min taḥtihal-anhār(u), lahū fīhā min kulliṡ-ṡamarāt(i), wa aṣābahul-kibaru wa lahū żurriyyatun ḍu‘afā'(u), fa'aṣābahā i‘ṣārun fīhi nārun faḥtaraqat, każālika yubayyinullāhu lakumul-āyāti la‘allakum tatafakkarūn(a).
+            - paragraph [ref=f2e5907]: Apakah salah seorang di antara kamu ingin memiliki kebun kurma dan anggur yang mengalir di bawahnya sungai-sungai, di sana dia memiliki segala macam buah-buahan. Kemudian, datanglah masa tua, sedangkan dia memiliki keturunan yang masih kecil-kecil. Lalu, kebun itu ditiup angin kencang yang mengandung api sehingga terbakar. Demikianlah Allah menerangkan ayat-ayat-Nya kepadamu agar kamu memikirkan(-nya).
+          - generic [ref=f2e5908]:
+            - generic [ref=f2e5909]:
+              - generic [ref=f2e5910]:
+                - generic [ref=f2e5911]: "267"
+                - generic [ref=f2e5912]: "QS. Al-Baqarah: 267"
+              - generic [ref=f2e5913]:
+                - button "Putar audio ayat 267" [ref=f2e5914] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5917] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5920] [cursor=pointer]:
+                  - generic [ref=f2e5921]: 📖
+                  - generic [ref=f2e5922]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5923] [cursor=pointer]
+            - generic [ref=f2e5926]:
+              - text: يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اَنْفِقُوْا مِنْ طَيِّبٰتِ مَا كَسَبْتُمْ وَمِمَّآ اَخْرَجْنَا لَكُمْ مِّنَ الْاَرْضِ ۗ وَلَا تَيَمَّمُوا الْخَبِيْثَ مِنْهُ تُنْفِقُوْنَ وَلَسْتُمْ بِاٰخِذِيْهِ اِلَّآ اَنْ تُغْمِضُوْا فِيْهِ ۗ وَاعْلَمُوْٓا اَنَّ اللّٰهَ غَنِيٌّ حَمِيْدٌ
+              - generic [ref=f2e5927]: ۝٢٦٧
+            - paragraph [ref=f2e5928]: Yā ayyuhal-lażīna āmanū anfiqū min ṭayyibāti mā kasabtum wa mimmā akhrajnā lakum minal-arḍ(i), wa lā tayammamul-khabīṡa minhu tunfiqūna wa lastum bi'ākhiżīhi illā an tugmiḍū fīh(i), wa‘lamū annallāha ganiyyun ḥamīd(un).
+            - paragraph [ref=f2e5929]: Wahai orang-orang yang beriman, infakkanlah sebagian dari hasil usahamu yang baik-baik dan sebagian dari apa yang Kami keluarkan dari bumi untukmu. Janganlah kamu memilih yang buruk untuk kamu infakkan, padahal kamu tidak mau mengambilnya, kecuali dengan memicingkan mata (enggan) terhadapnya. Ketahuilah bahwa Allah Maha Kaya lagi Maha Terpuji.
+          - generic [ref=f2e5930]:
+            - generic [ref=f2e5931]:
+              - generic [ref=f2e5932]:
+                - generic [ref=f2e5933]: "268"
+                - generic [ref=f2e5934]: "QS. Al-Baqarah: 268"
+              - generic [ref=f2e5935]:
+                - button "Putar audio ayat 268" [ref=f2e5936] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5939] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5942] [cursor=pointer]:
+                  - generic [ref=f2e5943]: 📖
+                  - generic [ref=f2e5944]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5945] [cursor=pointer]
+            - generic [ref=f2e5948]:
+              - text: اَلشَّيْطٰنُ يَعِدُكُمُ الْفَقْرَ وَيَأْمُرُكُمْ بِالْفَحْشَاۤءِ ۚ وَاللّٰهُ يَعِدُكُمْ مَّغْفِرَةً مِّنْهُ وَفَضْلًا ۗ وَاللّٰهُ وَاسِعٌ عَلِيْمٌ ۖ
+              - generic [ref=f2e5949]: ۝٢٦٨
+            - paragraph [ref=f2e5950]: Asy-syaiṭānu ya‘idukumul-faqra wa ya'murukum bil-faḥsyā'(i), wallāhu ya‘idukum magfiratam minhu wa faḍlā(n), wallāhu wāsi'un ‘alīm(un).
+            - paragraph [ref=f2e5951]: Setan menjanjikan (menakut-nakuti) kamu kemiskinan dan menyuruh kamu berbuat keji (kikir), sedangkan Allah menjanjikan kamu ampunan dan karunia-Nya. Allah Maha Luas lagi Maha Mengetahui.
+          - generic [ref=f2e5952]:
+            - generic [ref=f2e5953]:
+              - generic [ref=f2e5954]:
+                - generic [ref=f2e5955]: "269"
+                - generic [ref=f2e5956]: "QS. Al-Baqarah: 269"
+              - generic [ref=f2e5957]:
+                - button "Putar audio ayat 269" [ref=f2e5958] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5961] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5964] [cursor=pointer]:
+                  - generic [ref=f2e5965]: 📖
+                  - generic [ref=f2e5966]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5967] [cursor=pointer]
+            - generic [ref=f2e5970]:
+              - text: يُّؤْتِى الْحِكْمَةَ مَنْ يَّشَاۤءُ ۚ وَمَنْ يُّؤْتَ الْحِكْمَةَ فَقَدْ اُوْتِيَ خَيْرًا كَثِيْرًا ۗ وَمَا يَذَّكَّرُ اِلَّآ اُولُوا الْاَلْبَابِ
+              - generic [ref=f2e5971]: ۝٢٦٩
+            - paragraph [ref=f2e5972]: Yu'til-ḥikmata may yasyā'(u), wa may yu'tal-ḥikmata faqad ūtiya khairan kaṡīrā(n), wa mā yażżakkaru ilā ulul-albāb(i).
+            - paragraph [ref=f2e5973]: Dia (Allah) menganugerahkan hikmah kepada siapa yang Dia kehendaki. Siapa yang dianugerahi hikmah, sungguh dia telah dianugerahi kebaikan yang banyak. Tidak ada yang dapat mengambil pelajaran (darinya), kecuali ululalbab.
+          - generic [ref=f2e5974]:
+            - generic [ref=f2e5975]:
+              - generic [ref=f2e5976]:
+                - generic [ref=f2e5977]: "270"
+                - generic [ref=f2e5978]: "QS. Al-Baqarah: 270"
+              - generic [ref=f2e5979]:
+                - button "Putar audio ayat 270" [ref=f2e5980] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e5983] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e5986] [cursor=pointer]:
+                  - generic [ref=f2e5987]: 📖
+                  - generic [ref=f2e5988]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e5989] [cursor=pointer]
+            - generic [ref=f2e5992]:
+              - text: وَمَآ اَنْفَقْتُمْ مِّنْ نَّفَقَةٍ اَوْ نَذَرْتُمْ مِّنْ نَّذْرٍ فَاِنَّ اللّٰهَ يَعْلَمُهٗ ۗ وَمَا لِلظّٰلِمِيْنَ مِنْ اَنْصَارٍ
+              - generic [ref=f2e5993]: ۝٢٧٠
+            - paragraph [ref=f2e5994]: Wa mā anfaqtum min nafaqatin au nażartum min nażrin fa innallāha ya‘lamuh(ū), wa mā liẓ-ẓālimīna min anṣār(in).
+            - paragraph [ref=f2e5995]: Infak apa pun yang kamu berikan atau nazar apa pun yang kamu janjikan sesungguhnya Allah mengetahuinya. Bagi orang-orang zalim tidak ada satu pun penolong (dari azab Allah).
+          - generic [ref=f2e5996]:
+            - generic [ref=f2e5997]:
+              - generic [ref=f2e5998]:
+                - generic [ref=f2e5999]: "271"
+                - generic [ref=f2e6000]: "QS. Al-Baqarah: 271"
+              - generic [ref=f2e6001]:
+                - button "Putar audio ayat 271" [ref=f2e6002] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6005] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6008] [cursor=pointer]:
+                  - generic [ref=f2e6009]: 📖
+                  - generic [ref=f2e6010]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6011] [cursor=pointer]
+            - generic [ref=f2e6014]:
+              - text: اِنْ تُبْدُوا الصَّدَقٰتِ فَنِعِمَّا هِيَۚ وَاِنْ تُخْفُوْهَا وَتُؤْتُوْهَا الْفُقَرَاۤءَ فَهُوَ خَيْرٌ لَّكُمْ ۗ وَيُكَفِّرُ عَنْكُمْ مِّنْ سَيِّاٰتِكُمْ ۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ خَبِيْرٌ
+              - generic [ref=f2e6015]: ۝٢٧١
+            - paragraph [ref=f2e6016]: In tubduṣ-ṣadaqāti fani‘immā hiy(a), wa in tukhfūhā wa tu'tūhal-fuqarā'a fahuwa khairul lakum, wa yukaffiru ‘ankum min sayyi'ātikum, wallāhu bimā ta‘malūna khabīr(un).
+            - paragraph [ref=f2e6017]: Jika kamu menampakkan sedekahmu, itu baik. (Akan tetapi,) jika kamu menyembunyikannya dan memberikannya kepada orang-orang fakir, itu lebih baik bagimu. Allah akan menghapus sebagian kesalahanmu. Allah Maha Teliti terhadap apa yang kamu kerjakan.
+          - generic [ref=f2e6018]:
+            - generic [ref=f2e6019]:
+              - generic [ref=f2e6020]:
+                - generic [ref=f2e6021]: "272"
+                - generic [ref=f2e6022]: "QS. Al-Baqarah: 272"
+              - generic [ref=f2e6023]:
+                - button "Putar audio ayat 272" [ref=f2e6024] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6027] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6030] [cursor=pointer]:
+                  - generic [ref=f2e6031]: 📖
+                  - generic [ref=f2e6032]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6033] [cursor=pointer]
+            - generic [ref=f2e6036]:
+              - text: ۞ لَيْسَ عَلَيْكَ هُدٰىهُمْ وَلٰكِنَّ اللّٰهَ يَهْدِيْ مَنْ يَّشَاۤءُ ۗوَمَا تُنْفِقُوْا مِنْ خَيْرٍ فَلِاَنْفُسِكُمْ ۗوَمَا تُنْفِقُوْنَ اِلَّا ابْتِغَاۤءَ وَجْهِ اللّٰهِ ۗوَمَا تُنْفِقُوْا مِنْ خَيْرٍ يُّوَفَّ اِلَيْكُمْ وَاَنْتُمْ لَا تُظْلَمُوْنَ
+              - generic [ref=f2e6037]: ۝٢٧٢
+            - paragraph [ref=f2e6038]: Laisa ‘alaika hudāhum wa lākinnallāha yahdī may yasyā'(u), wa mā tunfiqū min khairin fa li'anfusikum, wa mā tunfiqūna illabtigā'a wajhillāh(i), wa mā tunfiqū min khairiy yuwaffa ilaikum wa antum lā tuẓlamūn(a).
+            - paragraph [ref=f2e6039]: Bukanlah kewajibanmu (Nabi Muhammad) menjadikan mereka mendapat petunjuk, tetapi Allahlah yang memberi petunjuk kepada siapa yang Dia kehendaki (berdasarkan kesiapannya untuk menerima petunjuk). Kebaikan apa pun yang kamu infakkan, (manfaatnya) untuk dirimu (sendiri). Kamu (orang-orang mukmin) tidak berinfak, kecuali karena mencari rida Allah. Kebaikan apa pun yang kamu infakkan, niscaya kamu akan diberi (pahala) secara penuh dan kamu tidak akan dizalimi.
+          - generic [ref=f2e6040]:
+            - generic [ref=f2e6041]:
+              - generic [ref=f2e6042]:
+                - generic [ref=f2e6043]: "273"
+                - generic [ref=f2e6044]: "QS. Al-Baqarah: 273"
+              - generic [ref=f2e6045]:
+                - button "Putar audio ayat 273" [ref=f2e6046] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6049] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6052] [cursor=pointer]:
+                  - generic [ref=f2e6053]: 📖
+                  - generic [ref=f2e6054]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6055] [cursor=pointer]
+            - generic [ref=f2e6058]:
+              - text: لِلْفُقَرَاۤءِ الَّذِيْنَ اُحْصِرُوْا فِيْ سَبِيْلِ اللّٰهِ لَا يَسْتَطِيْعُوْنَ ضَرْبًا فِى الْاَرْضِۖ يَحْسَبُهُمُ الْجَاهِلُ اَغْنِيَاۤءَ مِنَ التَّعَفُّفِۚ تَعْرِفُهُمْ بِسِيْمٰهُمْۚ لَا يَسْـَٔلُوْنَ النَّاسَ اِلْحَافًا ۗوَمَا تُنْفِقُوْا مِنْ خَيْرٍ فَاِنَّ اللّٰهَ بِهٖ عَلِيْمٌ ࣖ
+              - generic [ref=f2e6059]: ۝٢٧٣
+            - paragraph [ref=f2e6060]: Lil-fuqarā'il-lażīna uḥṣirū fī sabīlillāhi lā yastaṭī‘ūna ḍarban fil-arḍi yaḥsabuhumul-jāhilu agniyā'a minat-ta‘affuf(i), ta‘rifuhum bisīmāhum, lā yas'alūnan-nāsa ilḥāfā(n), wa mā tunfiqū min khairin fa innallāha bihī ‘alīm(un).
+            - paragraph [ref=f2e6061]: (Apa pun yang kamu infakkan) diperuntukkan bagi orang-orang fakir yang terhalang (usahanya karena jihad) di jalan Allah dan mereka tidak dapat berusaha di bumi. Orang yang tidak mengetahuinya mengira bahwa mereka adalah orang-orang kaya karena mereka memelihara diri dari mengemis. Engkau (Nabi Muhammad) mengenal mereka dari ciri-cirinya (karena) mereka tidak meminta secara paksa kepada orang lain. Kebaikan apa pun yang kamu infakkan, sesungguhnya Allah Maha Tahu tentang itu.
+          - generic [ref=f2e6062]:
+            - generic [ref=f2e6063]:
+              - generic [ref=f2e6064]:
+                - generic [ref=f2e6065]: "274"
+                - generic [ref=f2e6066]: "QS. Al-Baqarah: 274"
+              - generic [ref=f2e6067]:
+                - button "Putar audio ayat 274" [ref=f2e6068] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6071] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6074] [cursor=pointer]:
+                  - generic [ref=f2e6075]: 📖
+                  - generic [ref=f2e6076]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6077] [cursor=pointer]
+            - generic [ref=f2e6080]:
+              - text: اَلَّذِيْنَ يُنْفِقُوْنَ اَمْوَالَهُمْ بِالَّيْلِ وَالنَّهَارِ سِرًّا وَّعَلَانِيَةً فَلَهُمْ اَجْرُهُمْ عِنْدَ رَبِّهِمْۚ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُوْنَ
+              - generic [ref=f2e6081]: ۝٢٧٤
+            - paragraph [ref=f2e6082]: Allażīna yunfiqūna amwālahum bil-laili wan-nahāri sirraw wa ‘alāniyatan falahum ajruhum ‘inda rabbihim, wa lā khaufun ‘alaihim wa lā hum yaḥzanūn(a).
+            - paragraph [ref=f2e6083]: Orang-orang yang menginfakkan hartanya pada malam dan siang hari, baik secara rahasia maupun terang-terangan, mereka mendapat pahala di sisi Tuhannya. Tidak ada rasa takut pada mereka dan tidak (pula) mereka bersedih.
+          - generic [ref=f2e6084]:
+            - generic [ref=f2e6085]:
+              - generic [ref=f2e6086]:
+                - generic [ref=f2e6087]: "275"
+                - generic [ref=f2e6088]: "QS. Al-Baqarah: 275"
+              - generic [ref=f2e6089]:
+                - button "Putar audio ayat 275" [ref=f2e6090] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6093] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6096] [cursor=pointer]:
+                  - generic [ref=f2e6097]: 📖
+                  - generic [ref=f2e6098]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6099] [cursor=pointer]
+            - generic [ref=f2e6102]:
+              - text: اَلَّذِيْنَ يَأْكُلُوْنَ الرِّبٰوا لَا يَقُوْمُوْنَ اِلَّا كَمَا يَقُوْمُ الَّذِيْ يَتَخَبَّطُهُ الشَّيْطٰنُ مِنَ الْمَسِّۗ ذٰلِكَ بِاَنَّهُمْ قَالُوْٓا اِنَّمَا الْبَيْعُ مِثْلُ الرِّبٰواۘ وَاَحَلَّ اللّٰهُ الْبَيْعَ وَحَرَّمَ الرِّبٰواۗ فَمَنْ جَاۤءَهٗ مَوْعِظَةٌ مِّنْ رَّبِّهٖ فَانْتَهٰى فَلَهٗ مَا سَلَفَۗ وَاَمْرُهٗٓ اِلَى اللّٰهِ ۗ وَمَنْ عَادَ فَاُولٰۤىِٕكَ اَصْحٰبُ النَّارِ ۚ هُمْ فِيْهَا خٰلِدُوْنَ
+              - generic [ref=f2e6103]: ۝٢٧٥
+            - paragraph [ref=f2e6104]: Allażīna ya'kulūnar-ribā lā yaqūmūna illā kamā yaqūmul-lażī yatakhabbaṭuhusy-syaiṭānu minal-mass(i), żālika bi'annahum qālū innamal-bai‘u miṡlur-ribā, wa aḥallallāhul-bai‘a wa ḥarramar-ribā, faman jā'ahū mau‘iẓatum mir rabbihī fantahā falahū mā salaf(a), wa amruhū ilallāh(i), wa man ‘āda fa ulā'ika aṣḥābun-nār(i), hum fīhā khālidūn(a).
+            - paragraph [ref=f2e6105]: Orang-orang yang memakan (bertransaksi dengan) riba tidak dapat berdiri, kecuali seperti orang yang berdiri sempoyongan karena kesurupan setan. Demikian itu terjadi karena mereka berkata bahwa jual beli itu sama dengan riba. Padahal, Allah telah menghalalkan jual beli dan mengharamkan riba. Siapa pun yang telah sampai kepadanya peringatan dari Tuhannya (menyangkut riba), lalu dia berhenti sehingga apa yang telah diperolehnya dahulu menjadi miliknya dan urusannya (terserah) kepada Allah. Siapa yang mengulangi (transaksi riba), mereka itulah penghuni neraka. Mereka kekal di dalamnya.
+          - generic [ref=f2e6106]:
+            - generic [ref=f2e6107]:
+              - generic [ref=f2e6108]:
+                - generic [ref=f2e6109]: "276"
+                - generic [ref=f2e6110]: "QS. Al-Baqarah: 276"
+              - generic [ref=f2e6111]:
+                - button "Putar audio ayat 276" [ref=f2e6112] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6115] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6118] [cursor=pointer]:
+                  - generic [ref=f2e6119]: 📖
+                  - generic [ref=f2e6120]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6121] [cursor=pointer]
+            - generic [ref=f2e6124]:
+              - text: يَمْحَقُ اللّٰهُ الرِّبٰوا وَيُرْبِى الصَّدَقٰتِ ۗ وَاللّٰهُ لَا يُحِبُّ كُلَّ كَفَّارٍ اَثِيْمٍ
+              - generic [ref=f2e6125]: ۝٢٧٦
+            - paragraph [ref=f2e6126]: Yamḥaqullāhur-ribā wa yurbiṣ-ṣadaqāt(i), wallāhu lā yuḥibbu kulla kaffārin aṡīm(in).
+            - paragraph [ref=f2e6127]: Allah menghilangkan (keberkahan dari) riba dan menyuburkan sedekah. Allah tidak menyukai setiap orang yang sangat kufur lagi bergelimang dosa.
+          - generic [ref=f2e6128]:
+            - generic [ref=f2e6129]:
+              - generic [ref=f2e6130]:
+                - generic [ref=f2e6131]: "277"
+                - generic [ref=f2e6132]: "QS. Al-Baqarah: 277"
+              - generic [ref=f2e6133]:
+                - button "Putar audio ayat 277" [ref=f2e6134] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6137] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6140] [cursor=pointer]:
+                  - generic [ref=f2e6141]: 📖
+                  - generic [ref=f2e6142]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6143] [cursor=pointer]
+            - generic [ref=f2e6146]:
+              - text: اِنَّ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَاَقَامُوا الصَّلٰوةَ وَاٰتَوُا الزَّكٰوةَ لَهُمْ اَجْرُهُمْ عِنْدَ رَبِّهِمْۚ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُوْنَ
+              - generic [ref=f2e6147]: ۝٢٧٧
+            - paragraph [ref=f2e6148]: Innal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa aqāmuṣ-ṣalāta wa ātuz-zakāta lahum ajruhum ‘inda rabbihim, wa lā khaufun ‘alaihim wa lā hum yaḥzanūn(a).
+            - paragraph [ref=f2e6149]: Sesungguhnya orang-orang yang beriman, beramal saleh, menegakkan salat, dan menunaikan zakat, mereka mendapat pahala di sisi Tuhannya. Tidak ada rasa takut pada mereka dan tidak (pula) mereka bersedih.
+          - generic [ref=f2e6150]:
+            - generic [ref=f2e6151]:
+              - generic [ref=f2e6152]:
+                - generic [ref=f2e6153]: "278"
+                - generic [ref=f2e6154]: "QS. Al-Baqarah: 278"
+              - generic [ref=f2e6155]:
+                - button "Putar audio ayat 278" [ref=f2e6156] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6159] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6162] [cursor=pointer]:
+                  - generic [ref=f2e6163]: 📖
+                  - generic [ref=f2e6164]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6165] [cursor=pointer]
+            - generic [ref=f2e6168]:
+              - text: يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا اتَّقُوا اللّٰهَ وَذَرُوْا مَا بَقِيَ مِنَ الرِّبٰوٓا اِنْ كُنْتُمْ مُّؤْمِنِيْنَ
+              - generic [ref=f2e6169]: ۝٢٧٨
+            - paragraph [ref=f2e6170]: Yā ayyuhal-lażīna āmanuttaqullāha wa żarū mā baqiya minar-ribā in kuntum mu'minīn(a).
+            - paragraph [ref=f2e6171]: Wahai orang-orang yang beriman, bertakwalah kepada Allah dan tinggalkan sisa riba (yang belum dipungut) jika kamu orang-orang mukmin.
+          - generic [ref=f2e6172]:
+            - generic [ref=f2e6173]:
+              - generic [ref=f2e6174]:
+                - generic [ref=f2e6175]: "279"
+                - generic [ref=f2e6176]: "QS. Al-Baqarah: 279"
+              - generic [ref=f2e6177]:
+                - button "Putar audio ayat 279" [ref=f2e6178] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6181] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6184] [cursor=pointer]:
+                  - generic [ref=f2e6185]: 📖
+                  - generic [ref=f2e6186]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6187] [cursor=pointer]
+            - generic [ref=f2e6190]:
+              - text: فَاِنْ لَّمْ تَفْعَلُوْا فَأْذَنُوْا بِحَرْبٍ مِّنَ اللّٰهِ وَرَسُوْلِهٖۚ وَاِنْ تُبْتُمْ فَلَكُمْ رُءُوْسُ اَمْوَالِكُمْۚ لَا تَظْلِمُوْنَ وَلَا تُظْلَمُوْنَ
+              - generic [ref=f2e6191]: ۝٢٧٩
+            - paragraph [ref=f2e6192]: Fa'illam taf‘alū fa'żanū biḥarbim minallāhi wa rasūlih(ī), wa in tubtum falakum ru'ūsu amwālikum, lā taẓlimūna wa lā tuẓlamūn(a).
+            - paragraph [ref=f2e6193]: Jika kamu tidak melaksanakannya, ketahuilah akan terjadi perang (dahsyat) dari Allah dan Rasul-Nya. Akan tetapi, jika kamu bertobat, kamu berhak atas pokok hartamu. Kamu tidak berbuat zalim (merugikan) dan tidak dizalimi (dirugikan).
+          - generic [ref=f2e6194]:
+            - generic [ref=f2e6195]:
+              - generic [ref=f2e6196]:
+                - generic [ref=f2e6197]: "280"
+                - generic [ref=f2e6198]: "QS. Al-Baqarah: 280"
+              - generic [ref=f2e6199]:
+                - button "Putar audio ayat 280" [ref=f2e6200] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6203] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6206] [cursor=pointer]:
+                  - generic [ref=f2e6207]: 📖
+                  - generic [ref=f2e6208]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6209] [cursor=pointer]
+            - generic [ref=f2e6212]:
+              - text: وَاِنْ كَانَ ذُوْ عُسْرَةٍ فَنَظِرَةٌ اِلٰى مَيْسَرَةٍ ۗ وَاَنْ تَصَدَّقُوْا خَيْرٌ لَّكُمْ اِنْ كُنْتُمْ تَعْلَمُوْنَ
+              - generic [ref=f2e6213]: ۝٢٨٠
+            - paragraph [ref=f2e6214]: Wa in kāna żū ‘usratin fanaẓiratun ilā maisarah(tin), wa an taṣaddaqū khairul lakum in kuntum ta‘lamūn(a).
+            - paragraph [ref=f2e6215]: Jika dia (orang yang berutang itu) dalam kesulitan, berilah tenggang waktu sampai dia memperoleh kelapangan. Kamu bersedekah (membebaskan utang) itu lebih baik bagimu apabila kamu mengetahui(-nya).
+          - generic [ref=f2e6216]:
+            - generic [ref=f2e6217]:
+              - generic [ref=f2e6218]:
+                - generic [ref=f2e6219]: "281"
+                - generic [ref=f2e6220]: "QS. Al-Baqarah: 281"
+              - generic [ref=f2e6221]:
+                - button "Putar audio ayat 281" [ref=f2e6222] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6225] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6228] [cursor=pointer]:
+                  - generic [ref=f2e6229]: 📖
+                  - generic [ref=f2e6230]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6231] [cursor=pointer]
+            - generic [ref=f2e6234]:
+              - text: وَاتَّقُوْا يَوْمًا تُرْجَعُوْنَ فِيْهِ اِلَى اللّٰهِ ۗثُمَّ تُوَفّٰى كُلُّ نَفْسٍ مَّا كَسَبَتْ وَهُمْ لَا يُظْلَمُوْنَ ࣖ
+              - generic [ref=f2e6235]: ۝٢٨١
+            - paragraph [ref=f2e6236]: Wattaqū yauman turja‘ūna fīhi ilallāh(i), ṡumma tuwaffā kullu nafsim mā kasabat wa hum lā yuẓlamūn(a).
+            - paragraph [ref=f2e6237]: Waspadalah terhadap suatu hari (kiamat) yang padanya kamu semua dikembalikan kepada Allah. Kemudian, setiap orang diberi balasan yang sempurna sesuai dengan apa yang telah dilakukannya dan mereka tidak dizalimi.
+          - generic [ref=f2e6238]:
+            - generic [ref=f2e6239]:
+              - generic [ref=f2e6240]:
+                - generic [ref=f2e6241]: "282"
+                - generic [ref=f2e6242]: "QS. Al-Baqarah: 282"
+              - generic [ref=f2e6243]:
+                - button "Putar audio ayat 282" [ref=f2e6244] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6247] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6250] [cursor=pointer]:
+                  - generic [ref=f2e6251]: 📖
+                  - generic [ref=f2e6252]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6253] [cursor=pointer]
+            - generic [ref=f2e6256]:
+              - text: يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِذَا تَدَايَنْتُمْ بِدَيْنٍ اِلٰٓى اَجَلٍ مُّسَمًّى فَاكْتُبُوْهُۗ وَلْيَكْتُبْ بَّيْنَكُمْ كَاتِبٌۢ بِالْعَدْلِۖ وَلَا يَأْبَ كَاتِبٌ اَنْ يَّكْتُبَ كَمَا عَلَّمَهُ اللّٰهُ فَلْيَكْتُبْۚ وَلْيُمْلِلِ الَّذِيْ عَلَيْهِ الْحَقُّ وَلْيَتَّقِ اللّٰهَ رَبَّهٗ وَلَا يَبْخَسْ مِنْهُ شَيْـًٔاۗ فَاِنْ كَانَ الَّذِيْ عَلَيْهِ الْحَقُّ سَفِيْهًا اَوْ ضَعِيْفًا اَوْ لَا يَسْتَطِيْعُ اَنْ يُّمِلَّ هُوَ فَلْيُمْلِلْ وَلِيُّهٗ بِالْعَدْلِۗ وَاسْتَشْهِدُوْا شَهِيْدَيْنِ مِنْ رِّجَالِكُمْۚ فَاِنْ لَّمْ يَكُوْنَا رَجُلَيْنِ فَرَجُلٌ وَّامْرَاَتٰنِ مِمَّنْ تَرْضَوْنَ مِنَ الشُّهَدَۤاءِ اَنْ تَضِلَّ اِحْدٰىهُمَا فَتُذَكِّرَ اِحْدٰىهُمَا الْاُخْرٰىۗ وَلَا يَأْبَ الشُّهَدَۤاءُ اِذَا مَا دُعُوْا ۗ وَلَا تَسْـَٔمُوْٓا اَنْ تَكْتُبُوْهُ صَغِيْرًا اَوْ كَبِيْرًا اِلٰٓى اَجَلِهٖۗ ذٰلِكُمْ اَقْسَطُ عِنْدَ اللّٰهِ وَاَقْوَمُ لِلشَّهَادَةِ وَاَدْنٰىٓ اَلَّا تَرْتَابُوْٓا اِلَّآ اَنْ تَكُوْنَ تِجَارَةً حَاضِرَةً تُدِيْرُوْنَهَا بَيْنَكُمْ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ اَلَّا تَكْتُبُوْهَاۗ وَاَشْهِدُوْٓا اِذَا تَبَايَعْتُمْ ۖ وَلَا يُضَاۤرَّ كَاتِبٌ وَّلَا شَهِيْدٌ ەۗ وَاِنْ تَفْعَلُوْا فَاِنَّهٗ فُسُوْقٌۢ بِكُمْ ۗ وَاتَّقُوا اللّٰهَ ۗ وَيُعَلِّمُكُمُ اللّٰهُ ۗ وَاللّٰهُ بِكُلِّ شَيْءٍ عَلِيْمٌ
+              - generic [ref=f2e6257]: ۝٢٨٢
+            - paragraph [ref=f2e6258]: Yā ayyuhal-lażīna āmanū iżā tadāyantum bidainin ilā ajalim musamman faktubūh(u), walyaktub bainakum kātibum bil-‘adl(i), wa lā ya'ba kātibun ay yaktuba kamā ‘allamahullāhu falyaktub, walyumlilil-lażī ‘alaihil-ḥaqqu walyattaqillāha rabbahū wa lā yabkhas minhu syai'ā(n), fa'in kānal-lażī ‘alaihil-ḥaqqu safīhan au ḍa‘īfan au lā yastaṭī‘u ay yumilla huwa falyumlil waliyyuhū bil-‘adl(i), wastasyhidū syahīdaini mir rijāliūkum, fa'illam yakūnā rajulaini farajuluw wamra'atāni mimman tarḍauna minasy-syuhadā'i an taḍilla iḥdāhumā fatużakkira iḥdāhumal-ukhrā, wa lā ya'basy-syuhadā'u iżā mā du‘ū, wa lā tas'amū an taktubūhu ṣagīran au kabīran ilā ajalih(ī), żālikum aqsaṭu ‘indallāhi wa aqwamu lisy-syahādati wa adnā allā tartābū illā an takūna tijāratan ḥāḍiratan tudīrūnahā bainakum falaisa ‘alaikum junāḥun allā taktubūhā, wa asyhidū iżā tabāya‘tum, wa lā yuḍārra kātibuw wa lā syahīd(un), wa in taf‘alū fa'innahū fusūqum bikum, wattaqullāh(a), wa yu‘allimukumullāh(u), wallāhu bikulli syai'in ‘alīm(un).
+            - paragraph [ref=f2e6259]: Wahai orang-orang yang beriman, apabila kamu berutang piutang untuk waktu yang ditentukan, hendaklah kamu mencatatnya. Hendaklah seorang pencatat di antara kamu menuliskannya dengan benar. Janganlah pencatat menolak untuk menuliskannya sebagaimana Allah telah mengajar-kan kepadanya. Hendaklah dia mencatat(-nya) dan orang yang berutang itu mendiktekan(-nya). Hendaklah dia bertakwa kepada Allah, Tuhannya, dan janganlah dia menguranginya sedikit pun. Jika yang berutang itu orang yang kurang akalnya, lemah (keadaannya), atau tidak mampu mendiktekan sendiri, hendaklah walinya mendiktekannya dengan benar. Mintalah kesaksian dua orang saksi laki-laki di antara kamu. Jika tidak ada (saksi) dua orang laki-laki, (boleh) seorang laki-laki dan dua orang perempuan di antara orang-orang yang kamu sukai dari para saksi (yang ada) sehingga jika salah seorang (saksi perempuan) lupa, yang lain mengingatkannya. Janganlah saksi-saksi itu menolak apabila dipanggil. Janganlah kamu bosan mencatatnya sampai batas waktunya, baik (utang itu) kecil maupun besar. Yang demikian itu lebih adil di sisi Allah, lebih dapat menguatkan kesaksian, dan lebih mendekatkan kamu pada ketidakraguan, kecuali jika hal itu merupakan perniagaan tunai yang kamu jalankan di antara kamu. Maka, tidak ada dosa bagi kamu jika kamu tidak mencatatnya. Ambillah saksi apabila kamu berjual beli dan janganlah pencatat mempersulit (atau dipersulit), begitu juga saksi. Jika kamu melakukan (yang demikian), sesungguhnya hal itu suatu kefasikan padamu. Bertakwalah kepada Allah, Allah memberikan pengajaran kepadamu dan Allah Maha Mengetahui segala sesuatu.
+          - generic [ref=f2e6260]:
+            - generic [ref=f2e6261]:
+              - generic [ref=f2e6262]:
+                - generic [ref=f2e6263]: "283"
+                - generic [ref=f2e6264]: "QS. Al-Baqarah: 283"
+              - generic [ref=f2e6265]:
+                - button "Putar audio ayat 283" [ref=f2e6266] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6269] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6272] [cursor=pointer]:
+                  - generic [ref=f2e6273]: 📖
+                  - generic [ref=f2e6274]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6275] [cursor=pointer]
+            - generic [ref=f2e6278]:
+              - text: ۞ وَاِنْ كُنْتُمْ عَلٰى سَفَرٍ وَّلَمْ تَجِدُوْا كَاتِبًا فَرِهٰنٌ مَّقْبُوْضَةٌ ۗفَاِنْ اَمِنَ بَعْضُكُمْ بَعْضًا فَلْيُؤَدِّ الَّذِى اؤْتُمِنَ اَمَانَتَهٗ وَلْيَتَّقِ اللّٰهَ رَبَّهٗ ۗ وَلَا تَكْتُمُوا الشَّهَادَةَۗ وَمَنْ يَّكْتُمْهَا فَاِنَّهٗٓ اٰثِمٌ قَلْبُهٗ ۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ عَلِيْمٌ ࣖ
+              - generic [ref=f2e6279]: ۝٢٨٣
+            - paragraph [ref=f2e6280]: Wa in kuntum ‘alā safariw wa lam tajidū kātiban fa riḥānum maqbūḍah(tun), fa'in amina ba‘ḍukum ba‘ḍan falyu'addil-lażi'tumina amānatahū walyattaqillāha rabbah(ū), wa lā taktumusy syahādah(ta), wa may yaktumhā fa'innahū āṡimun qalbuh(ū), wallāhu bimā ta‘malūna ‘alīm(un).
+            - paragraph [ref=f2e6281]: Jika kamu dalam perjalanan, sedangkan kamu tidak mendapatkan seorang pencatat, hendaklah ada barang jaminan yang dipegang. Akan tetapi, jika sebagian kamu memercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya (utangnya) dan hendaklah dia bertakwa kepada Allah, Tuhannya. Janganlah kamu menyembunyikan kesaksian karena siapa yang menyembunyikannya, sesungguhnya hatinya berdosa. Allah Maha Mengetahui apa yang kamu kerjakan.
+          - generic [ref=f2e6282]:
+            - generic [ref=f2e6283]:
+              - generic [ref=f2e6284]:
+                - generic [ref=f2e6285]: "284"
+                - generic [ref=f2e6286]: "QS. Al-Baqarah: 284"
+              - generic [ref=f2e6287]:
+                - button "Putar audio ayat 284" [ref=f2e6288] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6291] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6294] [cursor=pointer]:
+                  - generic [ref=f2e6295]: 📖
+                  - generic [ref=f2e6296]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6297] [cursor=pointer]
+            - generic [ref=f2e6300]:
+              - text: لِلّٰهِ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِ ۗ وَاِنْ تُبْدُوْا مَا فِيْٓ اَنْفُسِكُمْ اَوْ تُخْفُوْهُ يُحَاسِبْكُمْ بِهِ اللّٰهُ ۗ فَيَغْفِرُ لِمَنْ يَّشَاۤءُ وَيُعَذِّبُ مَنْ يَّشَاۤءُ ۗ وَاللّٰهُ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ
+              - generic [ref=f2e6301]: ۝٢٨٤
+            - paragraph [ref=f2e6302]: Lillāhi mā fis-samāwāti wa mā fil-arḍ(i), wa in tubdū mā fī anfusikum au tukhfūhu yuḥāsibkum bihillāh(u), fayagfiru limay yasyā'u wa yu‘ażżibu may yasyā'(u), wallāhu ‘alā kulli syai'in qadīr(un).
+            - paragraph [ref=f2e6303]: Milik Allahlah apa yang ada di langit dan apa yang ada di bumi. Jika kamu menyatakan apa yang ada di dalam hatimu atau kamu menyembunyikannya, niscaya Allah memperhitungkannya bagimu. Dia mengampuni siapa saja yang Dia kehendaki dan mengazab siapa pun yang Dia kehendaki. Allah Maha Kuasa atas segala sesuatu.
+          - generic [ref=f2e6304]:
+            - generic [ref=f2e6305]:
+              - generic [ref=f2e6306]:
+                - generic [ref=f2e6307]: "285"
+                - generic [ref=f2e6308]: "QS. Al-Baqarah: 285"
+              - generic [ref=f2e6309]:
+                - button "Putar audio ayat 285" [ref=f2e6310] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6313] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6316] [cursor=pointer]:
+                  - generic [ref=f2e6317]: 📖
+                  - generic [ref=f2e6318]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6319] [cursor=pointer]
+            - generic [ref=f2e6322]:
+              - text: اٰمَنَ الرَّسُوْلُ بِمَآ اُنْزِلَ اِلَيْهِ مِنْ رَّبِّهٖ وَالْمُؤْمِنُوْنَۗ كُلٌّ اٰمَنَ بِاللّٰهِ وَمَلٰۤىِٕكَتِهٖ وَكُتُبِهٖ وَرُسُلِهٖۗ لَا نُفَرِّقُ بَيْنَ اَحَدٍ مِّنْ رُّسُلِهٖ ۗ وَقَالُوْا سَمِعْنَا وَاَطَعْنَا غُفْرَانَكَ رَبَّنَا وَاِلَيْكَ الْمَصِيْرُ
+              - generic [ref=f2e6323]: ۝٢٨٥
+            - paragraph [ref=f2e6324]: Āmanar-rasūlu bimā unzila ilaihi mir rabbihī wal-mu'minūn(a), kullun āmana billāhi wa malā'ikatihī wa kutubihī wa rusulih(ī), lā nufarriqu baina aḥadim mir rusulih(ī), wa qālū sami‘nā wa aṭa‘nā, gufrānaka rabbanā wa ilaikal-maṣīr(u).
+            - paragraph [ref=f2e6325]: Rasul (Muhammad) beriman pada apa (Al-Qur’an) yang diturunkan kepadanya dari Tuhannya, demikian pula orang-orang mukmin. Masing-masing beriman kepada Allah, malaikat-malaikat-Nya, kitab kitab-Nya, dan rasul-rasul-Nya. (Mereka berkata,) “Kami tidak membeda-bedakan seorang pun dari rasul-rasul-Nya.” Mereka juga berkata, “Kami dengar dan kami taat. Ampunilah kami, wahai Tuhan kami. Hanya kepada-Mu tempat (kami) kembali.”
+          - generic [ref=f2e6326]:
+            - generic [ref=f2e6327]:
+              - generic [ref=f2e6328]:
+                - generic [ref=f2e6329]: "286"
+                - generic [ref=f2e6330]: "QS. Al-Baqarah: 286"
+              - generic [ref=f2e6331]:
+                - button "Putar audio ayat 286" [ref=f2e6332] [cursor=pointer]
+                - button "Salin Ayat & Terjemahan" [ref=f2e6335] [cursor=pointer]
+                - button "📖 Tafsir" [ref=f2e6338] [cursor=pointer]:
+                  - generic [ref=f2e6339]: 📖
+                  - generic [ref=f2e6340]: Tafsir
+                - button "Bagikan Ayat" [ref=f2e6341] [cursor=pointer]
+            - generic [ref=f2e6344]:
+              - text: لَا يُكَلِّفُ اللّٰهُ نَفْسًا اِلَّا وُسْعَهَا ۗ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ اِنْ نَّسِيْنَآ اَوْ اَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ اِصْرًا كَمَا حَمَلْتَهٗ عَلَى الَّذِيْنَ مِنْ قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهٖۚ وَاعْفُ عَنَّاۗ وَاغْفِرْ لَنَاۗ وَارْحَمْنَا ۗ اَنْتَ مَوْلٰىنَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكٰفِرِيْنَ ࣖ
+              - generic [ref=f2e6345]: ۝٢٨٦
+            - paragraph [ref=f2e6346]: Lā yukallifullāhu nafsan illā wus‘ahā, lahā mā kasabat wa ‘alaihā maktasabat, rabbanā lā tu'ākhiżnā in nasīnā au akhṭa'nā, rabbanā wa lā taḥmil ‘alainā iṣran kamā ḥamaltahū ‘alal-lażīna min qablinā, rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bih(ī), wa‘fu ‘annā, wagfir lanā, warḥamnā, anta maulānā fanṣurnā ‘alal qaumil-kāfirīn(a).
+            - paragraph [ref=f2e6347]: Allah tidak membebani seseorang, kecuali menurut kesanggupannya. Baginya ada sesuatu (pahala) dari (kebajikan) yang diusahakannya dan terhadapnya ada (pula) sesuatu (siksa) atas (kejahatan) yang diperbuatnya. (Mereka berdoa,) “Wahai Tuhan kami, janganlah Engkau hukum kami jika kami lupa atau kami salah. Wahai Tuhan kami, janganlah Engkau bebani kami dengan beban yang berat sebagaimana Engkau bebankan kepada orang-orang sebelum kami. Wahai Tuhan kami, janganlah Engkau pikulkan kepada kami apa yang tidak sanggup kami memikulnya. Maafkanlah kami, ampunilah kami, dan rahmatilah kami. Engkaulah pelindung kami. Maka, tolonglah kami dalam menghadapi kaum kafir.”
+        - generic [ref=f2e6348]:
+          - link "← Surah Sebelumnya Al-Fatihah" [ref=f2e6349] [cursor=pointer]:
+            - /url: /quran/1
+            - generic [ref=f2e6350]: ←
+            - generic [ref=f2e6351]:
+              - generic [ref=f2e6352]: Surah Sebelumnya
+              - generic [ref=f2e6353]: Al-Fatihah
+          - link "Surah Selanjutnya Ali 'Imran →" [ref=f2e6354] [cursor=pointer]:
+            - /url: /quran/3
+            - generic [ref=f2e6355]:
+              - generic [ref=f2e6356]: Surah Selanjutnya
+              - generic [ref=f2e6357]: Ali 'Imran
+            - generic [ref=f2e6358]: →
+    - contentinfo [ref=f2e6359]:
+      - generic [ref=f2e6360]:
+        - generic [ref=f2e6361]:
+          - generic [ref=f2e6362]:
+            - generic [ref=f2e6363]: Saku Muslim
+            - paragraph [ref=f2e6368]: Platform pendamping ibadah umat muslim untuk mempermudah pelaksanaan sholat tepat waktu, membaca dan menghafal Al-Qur'an, menemukan arah kiblat, serta menunaikan zakat.
+          - generic [ref=f2e6369]:
+            - heading "Fitur Utama" [level=4] [ref=f2e6370]
+            - generic [ref=f2e6371]:
+              - link "Jadwal Sholat" [ref=f2e6372] [cursor=pointer]:
+                - /url: /jadwal-sholat
+              - link "Al-Qur'an Digital" [ref=f2e6373] [cursor=pointer]:
+                - /url: /quran
+              - link "Arah Kiblat" [ref=f2e6374] [cursor=pointer]:
+                - /url: /kiblat
+              - link "Doa & Dzikir" [ref=f2e6375] [cursor=pointer]:
+                - /url: /doa-dzikir
+              - link "99 Asmaul Husna" [ref=f2e6376] [cursor=pointer]:
+                - /url: /asmaul-husna
+              - link "Kalkulator Zakat" [ref=f2e6377] [cursor=pointer]:
+                - /url: /zakat
+              - link "Kalender Hijriah" [ref=f2e6378] [cursor=pointer]:
+                - /url: /kalender-hijriah
+          - generic [ref=f2e6379]:
+            - heading "Standar & Rujukan" [level=4] [ref=f2e6380]
+            - paragraph [ref=f2e6381]: Perhitungan waktu sholat mengacu pada standar Kementerian Agama Republik Indonesia (Kemenag RI) dengan sudut Subuh -20° dan Isya -18°. Arah kiblat dihitung menggunakan formula trigonometri bola koordinat Ka'bah Makkah Al-Mukarramah.
+        - generic [ref=f2e6382]:
+          - paragraph [ref=f2e6383]: © 2026 Saku Muslim. Seluruh hak cipta dilindungi.
+          - paragraph [ref=f2e6384]: "\"Sesungguhnya sholat itu adalah fardhu yang ditentukan waktunya atas orang-orang yang beriman.\" (QS. An-Nisa: 103)"
+    - navigation [ref=f2e6385]:
+      - generic [ref=f2e6386]:
+        - link "Beranda" [ref=f2e6387] [cursor=pointer]:
+          - /url: /
+        - link "Sholat" [ref=f2e6392] [cursor=pointer]:
+          - /url: /jadwal-sholat
+        - link "Al-Qur'an" [ref=f2e6397] [cursor=pointer]:
+          - /url: /quran
+        - link "Kiblat" [ref=f2e6402] [cursor=pointer]:
+          - /url: /kiblat
+        - link "Doa" [ref=f2e6407] [cursor=pointer]:
+          - /url: /doa-dzikir
+  - alert [ref=f2e6412]
+```
+
+# Test source
+
+```ts
+  420 |     await expect(ring).toHaveAttribute("data-target", "33");
+  421 |     await expect(ring).toHaveAttribute("data-mode", "bounded");
+  422 |     await expect(ring).toHaveAttribute("data-progress-pct", "0");
+  423 | 
+  424 |     for (let t = 1; t <= 3; t++) {
+  425 |       await tapCircle.click();
+  426 |     }
+  427 |     await expect(ring).toHaveAttribute("data-count", "3");
+  428 |     await expect(ring).toHaveAttribute("data-progress-pct", "9");
+  429 | 
+  430 |     // Switch to Free mode (Bebas / target=0)
+  431 |     await page.getByRole("button", { name: "Bebas", exact: true }).click();
+  432 |     await expect(ring).toHaveAttribute("data-target", "0");
+  433 |     await expect(ring).toHaveAttribute("data-mode", "free");
+  434 |     await expect(ring).toHaveAttribute("data-progress-pct", "0");
+  435 |     const ringHtml = await ring.evaluate((el) => el.outerHTML);
+  436 |     expect(ringHtml).not.toContain("NaN");
+  437 |     expect(ringHtml).not.toContain("Infinity");
+  438 | 
+  439 |     // Test wrap-around at 33 (seed 32, reload, click 1x)
+  440 |     await page.evaluate(() => localStorage.setItem("tasbih_count", "32"));
+  441 |     await page.reload({ waitUntil: "networkidle" });
+  442 |     await page.getByRole("tab", { name: /Tasbih Digital/i }).click();
+  443 |     await expect(ring).toHaveAttribute("data-count", "32");
+  444 |     await tapCircle.click();
+  445 |     await expect(ring).toHaveAttribute("data-count", "0");
+  446 |     await expect(page.getByText(/Putaran Selesai: 1x putaran/i)).toBeVisible();
+  447 | 
+  448 |     await page.getByRole("button", { name: "Reset Hitungan" }).click();
+  449 |     await expect(ring).toHaveAttribute("data-count", "0");
+  450 | 
+  451 |     // 3. QiblaAlignmentHalo on /kiblat + Dark aligned proof
+  452 |     await page.goto("/kiblat", { waitUntil: "networkidle" });
+  453 |     await setDesktopTheme(page, "dark");
+  454 |     const halo = page.locator('svg[data-illustration="qibla-alignment-halo"]');
+  455 |     const alignedContainers = page.locator("[data-qibla-aligned]");
+  456 |     await expect(halo).toHaveAttribute("data-aligned", "false");
+  457 |     await expect(alignedContainers.first()).toHaveAttribute("data-qibla-aligned", "false");
+  458 | 
+  459 |     await page.getByRole("button", { name: "Arahkan ke Kiblat" }).click();
+  460 |     await expect(page.getByText("Anda Tepat Menghadap Kiblat!")).toBeVisible();
+  461 |     await expect(halo).toHaveAttribute("data-aligned", "true");
+  462 |     await expect(alignedContainers.first()).toHaveAttribute("data-qibla-aligned", "true");
+  463 |     await expect(page.locator(".animate-bounce")).toHaveCount(0);
+  464 |     await waitForEnterSettled(page);
+  465 |     await page.waitForTimeout(350);
+  466 |     await page.screenshot({
+  467 |       path: path.join(PROOF_DIR, "proof_kiblat_aligned_desktop_dark.png"),
+  468 |       fullPage: true,
+  469 |     });
+  470 | 
+  471 |     expect(consoleErrors).toEqual([]);
+  472 |     expect(pageErrors).toEqual([]);
+  473 |   });
+  474 | 
+  475 |   test("AC-06: Zero horizontal overflow (390/768/1280/1440), >=44px touch targets on 390px, zero console/page errors, and mobile visual proofs", async ({
+  476 |     page,
+  477 |   }) => {
+  478 |     test.setTimeout(120000);
+  479 |     const { consoleErrors, pageErrors } = trackErrors(page);
+  480 | 
+  481 |     const routes = [
+  482 |       "/jadwal-sholat",
+  483 |       "/quran",
+  484 |       "/quran/2",
+  485 |       "/kiblat",
+  486 |       "/doa-dzikir",
+  487 |       "/asmaul-husna",
+  488 |       "/zakat",
+  489 |       "/kalender-hijriah",
+  490 |     ];
+  491 |     const viewports = [
+  492 |       { width: 390, height: 844, name: "mobile-390" },
+  493 |       { width: 768, height: 1024, name: "tablet-768" },
+  494 |       { width: 1280, height: 900, name: "desktop-1280" },
+  495 |       { width: 1440, height: 900, name: "desktop-1440" },
+  496 |     ];
+  497 | 
+  498 |     const touchViolations: string[] = [];
+  499 | 
+  500 |     for (const vp of viewports) {
+  501 |       await page.setViewportSize({ width: vp.width, height: vp.height });
+  502 |       await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
+  503 | 
+  504 |       for (const route of routes) {
+  505 |         await page.goto(route, { waitUntil: "networkidle" });
+  506 |         await waitForEnterSettled(page);
+  507 | 
+  508 |         if (route === "/doa-dzikir") {
+  509 |           await page.getByRole("tab", { name: /Tasbih Digital/i }).click();
+  510 |           await page.waitForTimeout(100);
+  511 |         }
+  512 | 
+  513 |         const overflow = await page.evaluate(() => ({
+  514 |           scrollWidth: document.documentElement.scrollWidth,
+  515 |           clientWidth: document.documentElement.clientWidth,
+  516 |         }));
+  517 |         expect(
+  518 |           overflow.scrollWidth,
+  519 |           `Horizontal overflow on ${route} @ ${vp.name} (${overflow.scrollWidth} > ${overflow.clientWidth})`
+> 520 |         ).toBeLessThanOrEqual(overflow.clientWidth);
+      |           ^ Error: Horizontal overflow on /quran/2 @ mobile-390 (421 > 390)
+  521 | 
+  522 |         if (vp.width === 390) {
+  523 |           if (route === "/jadwal-sholat") {
+  524 |             await page.screenshot({
+  525 |               path: path.join(PROOF_DIR, "proof_mobile_390_jadwal_sholat.png"),
+  526 |               fullPage: false,
+  527 |             });
+  528 |           } else if (route === "/kiblat") {
+  529 |             await page.screenshot({
+  530 |               path: path.join(PROOF_DIR, "proof_mobile_390_kiblat.png"),
+  531 |               fullPage: true,
+  532 |             });
+  533 |           } else if (route === "/doa-dzikir") {
+  534 |             await page.screenshot({
+  535 |               path: path.join(PROOF_DIR, "proof_mobile_390_doa_tasbih.png"),
+  536 |               fullPage: true,
+  537 |             });
+  538 |           }
+  539 | 
+  540 |           // Collect >=44px touch targets for touched controls on this route
+  541 |           const targets = await page.evaluate((currentRoute) => {
+  542 |             const list: { label: string; width: number; height: number }[] = [];
+  543 |             const push = (label: string, el: Element | null) => {
+  544 |               if (!el) return;
+  545 |               const r = el.getBoundingClientRect();
+  546 |               if (r.width === 0 && r.height === 0) return;
+  547 |               list.push({ label: `${currentRoute}:${label}`, width: r.width, height: r.height });
+  548 |             };
+  549 | 
+  550 |             if (currentRoute === "/jadwal-sholat") {
+  551 |               push("city-select", document.querySelector("#city-select"));
+  552 |               for (const b of document.querySelectorAll("main button")) {
+  553 |                 if (
+  554 |                   /Adzan|Subuh|Dzuhur|Ashar|Maghrib|Isya/i.test(b.textContent ?? "")
+  555 |                 ) {
+  556 |                   push(`btn:${(b.textContent ?? "").trim().slice(0, 18)}`, b);
+  557 |                 }
+  558 |               }
+  559 |             } else if (currentRoute === "/quran") {
+  560 |               for (const tab of document.querySelectorAll('main button[role="tab"]')) {
+  561 |                 push(`tab:${(tab.textContent ?? "").trim()}`, tab);
+  562 |               }
+  563 |             } else if (currentRoute === "/kiblat") {
+  564 |               push(
+  565 |                 "city-select",
+  566 |                 document.querySelector('select[aria-label="Pilih Kota untuk Kiblat"]')
+  567 |               );
+  568 |               for (const b of document.querySelectorAll("main button")) {
+  569 |                 if (/Deteksi GPS|Arahkan ke Kiblat/i.test(b.textContent ?? "")) {
+  570 |                   push(`btn:${(b.textContent ?? "").trim()}`, b);
+  571 |                 }
+  572 |               }
+  573 |             } else if (currentRoute === "/doa-dzikir") {
+  574 |               for (const tab of document.querySelectorAll('main button[role="tab"]')) {
+  575 |                 push(`tab:${(tab.textContent ?? "").trim()}`, tab);
+  576 |               }
+  577 |               for (const b of document.querySelectorAll("main button")) {
+  578 |                 if (/33x|99x|100x|Bebas|Suara|Getar|Reset Hitungan/i.test(b.textContent ?? "")) {
+  579 |                   push(`btn:${(b.textContent ?? "").trim().slice(0, 18)}`, b);
+  580 |                 }
+  581 |               }
+  582 |             } else if (currentRoute === "/asmaul-husna") {
+  583 |               for (const b of document.querySelectorAll("main button")) {
+  584 |                 if (/Putar Lantunan/i.test(b.textContent ?? "")) {
+  585 |                   push("audio-btn", b);
+  586 |                 }
+  587 |               }
+  588 |             } else if (currentRoute === "/zakat") {
+  589 |               for (const b of document.querySelectorAll("main button")) {
+  590 |                 if (/Zakat Penghasilan|Zakat Maal|Zakat Fitrah/i.test(b.textContent ?? "")) {
+  591 |                   push(`tab:${(b.textContent ?? "").trim().slice(0, 18)}`, b);
+  592 |                 }
+  593 |               }
+  594 |             }
+  595 |             return list;
+  596 |           }, route);
+  597 | 
+  598 |           for (const item of targets) {
+  599 |             if (item.height < 44 || item.width < 44) {
+  600 |               touchViolations.push(
+  601 |                 `${item.label}: ${Math.round(item.width)}x${Math.round(item.height)}px`
+  602 |               );
+  603 |             }
+  604 |           }
+  605 |         }
+  606 |       }
+  607 |     }
+  608 | 
+  609 |     expect(
+  610 |       touchViolations,
+  611 |       `Touch target violations (<44px): ${touchViolations.join("; ")}`
+  612 |     ).toEqual([]);
+  613 |     expect(consoleErrors).toEqual([]);
+  614 |     expect(pageErrors).toEqual([]);
+  615 |   });
+  616 | });
+  617 | 
+```

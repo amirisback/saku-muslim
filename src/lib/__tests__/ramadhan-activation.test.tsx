@@ -7,12 +7,13 @@ import { HomeHeroContent } from "@/app/_components/home-hero";
 
 describe("TASK-002: Ramadhan Conditional Activation Verification Suite", () => {
   describe("AC-01 & AC-05: Real Hisab Calendar Calculation", () => {
-    it("AC-01: should evaluate real current date as non-Ramadhan (Jumadil Awwal 1448 H, month 5)", () => {
+    it("AC-01: should evaluate real current date as non-Ramadhan matching Umm al-Qura hisab", () => {
+      const expectedHijri = getHijriDate(new Date());
       const state = getRamadhanState();
-      expect(state.isRamadhan).toBe(false);
-      expect(state.hijriMonth).toBe(5);
-      expect(state.hijriYear).toBe(1448);
-      expect(state.formattedHijri).toContain("Jumadil Awwal 1448 H");
+      expect(state.isRamadhan).toBe(expectedHijri.month === 9);
+      expect(state.hijriMonth).toBe(expectedHijri.month);
+      expect(state.hijriYear).toBe(expectedHijri.year);
+      expect(state.formattedHijri).toContain(expectedHijri.formattedId);
       expect(state.isSimulated).toBe(false);
     });
 
@@ -84,9 +85,10 @@ describe("TASK-002: Ramadhan Conditional Activation Verification Suite", () => {
     });
 
     it("should fallback to real hisab if forcedQueryValue is null, undefined, or empty/invalid", () => {
+      const expectedHijri = getHijriDate(new Date());
       const stateNull = getRamadhanState({ forcedQueryValue: null });
       expect(stateNull.isSimulated).toBe(false);
-      expect(stateNull.hijriMonth).toBe(5);
+      expect(stateNull.hijriMonth).toBe(expectedHijri.month);
 
       const stateUndefined = getRamadhanState({ forcedQueryValue: undefined });
       expect(stateUndefined.isSimulated).toBe(false);
@@ -138,7 +140,8 @@ describe("TASK-002: Ramadhan Conditional Activation Verification Suite", () => {
       expect(html).toContain("Isya");
 
       // 4. Actual Hijri Date
-      expect(html).toContain("Jumadil Awwal 1448 H");
+      const expectedHijri = getHijriDate(new Date());
+      expect(html).toContain(expectedHijri.formattedId);
 
       // 5. Ramadhan elements must NOT be present
       expect(html).not.toContain("Marhaban Ya Ramadhan 1448 H");

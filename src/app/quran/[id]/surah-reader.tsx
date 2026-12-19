@@ -6,6 +6,12 @@ import { SurahDetailFull, AyahDetail } from "@/lib/quran-service";
 import { QURAN_SURAHS } from "@/data/quran-surahs";
 import { getSurahJuzInfo, toEasternArabicNumerals } from "@/data/quran-juz";
 import { AudioPlayer } from "@/components/shared/audio-player";
+import {
+  HeroGeometricGrid,
+  QuickMenuCornerAccent,
+  VerseDividerRule,
+} from "@/components/shared/home-illustrations";
+import { BismillahFrameOrnament } from "@/components/shared/menu-illustrations";
 
 interface SurahReaderProps {
   surah: SurahDetailFull;
@@ -258,56 +264,63 @@ export function SurahReader({ surah }: SurahReaderProps) {
       </div>
 
       {/* Surah Meta Header Banner */}
-      <div className="relative overflow-hidden flex flex-col items-center justify-center text-center p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-emerald-900 via-emerald-800 to-teal-950 text-white shadow-xl border border-emerald-700/50">
-        {/* Meta badges */}
-        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-xs font-semibold tracking-wider uppercase">
-          <span>Surah {surah.revelationType}</span>
-          <span>•</span>
-          <span>{juzInfo.label}</span>
-          <span>•</span>
-          <span>{surah.numberOfAyahs} Ayat</span>
+      <div className="relative overflow-hidden flex flex-col items-center justify-center text-center p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-emerald-900 via-emerald-800 to-teal-950 text-white shadow-xl border border-emerald-700/50 animate-home-enter animate-delay-0">
+        <HeroGeometricGrid className="absolute -left-10 -top-10 z-0 w-52 h-52 sm:w-64 sm:h-64 text-teal-200 opacity-[0.05]" />
+        <HeroGeometricGrid className="absolute -right-10 -bottom-10 z-0 w-52 h-52 sm:w-64 sm:h-64 text-emerald-200 opacity-[0.06] rotate-180" />
+
+        <div className="relative z-10 flex flex-col items-center">
+          {/* Meta badges */}
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-xs font-semibold tracking-wider uppercase">
+            <span>Surah {surah.revelationType}</span>
+            <span>•</span>
+            <span>{juzInfo.label}</span>
+            <span>•</span>
+            <span>{surah.numberOfAyahs} Ayat</span>
+          </div>
+
+          {/* Calligraphy Arabic Name */}
+          <span className="font-arabic text-5xl sm:text-6xl lg:text-7xl font-black my-4 text-white drop-shadow-sm" dir="rtl">
+            {surah.nameArabic}
+          </span>
+
+          {/* Latin Title & Meaning */}
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white">
+            Surah {surah.nameLatin}
+          </h1>
+          <p className="text-sm sm:text-base text-emerald-100 mt-1 max-w-xl">
+            {surah.nameIndonesian}
+          </p>
+
+          {/* Full Surah Audio Player Trigger */}
+          <button
+            type="button"
+            onClick={() =>
+              setPlayingAudio({
+                title: `Surah ${surah.nameLatin} (${surah.nameArabic})`,
+                url: surah.audioFullSurah,
+              })
+            }
+            className="mt-6 inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-amber-950 font-bold text-xs sm:text-sm px-5 py-2.5 min-h-[44px] rounded-xl shadow-md transition-all cursor-pointer motion-safe:hover:scale-[1.02] active:scale-[0.98]"
+          >
+            <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+            <span>Putar Murottal Full Surah (Syeikh Mishary Rashid Alafasy)</span>
+          </button>
         </div>
-
-        {/* Calligraphy Arabic Name */}
-        <span className="font-arabic text-5xl sm:text-6xl lg:text-7xl font-black my-4 text-white drop-shadow-sm" dir="rtl">
-          {surah.nameArabic}
-        </span>
-
-        {/* Latin Title & Meaning */}
-        <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white">
-          Surah {surah.nameLatin}
-        </h1>
-        <p className="text-sm sm:text-base text-emerald-100 mt-1 max-w-xl">
-          {surah.nameIndonesian}
-        </p>
-
-        {/* Full Surah Audio Player Trigger */}
-        <button
-          type="button"
-          onClick={() =>
-            setPlayingAudio({
-              title: `Surah ${surah.nameLatin} (${surah.nameArabic})`,
-              url: surah.audioFullSurah,
-            })
-          }
-          className="mt-6 inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-amber-950 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-md transition-all cursor-pointer hover:scale-[1.02]"
-        >
-          <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M8 5v14l11-7z" />
-          </svg>
-          <span>Putar Murottal Full Surah (Syeikh Mishary Rashid Alafasy)</span>
-        </button>
       </div>
 
       {/* Bismillah Ornament (Suppressed for Surah 9 At-Taubah, and handled cleanly for Surah 1) */}
       {surah.bismillahPre && surah.number !== 1 && (
-        <div className="flex flex-col items-center justify-center py-6 sm:py-8 text-center border-b border-border/60">
+        <div className="flex flex-col items-center justify-center py-6 sm:py-8 text-center border-b border-border/60 animate-home-enter animate-delay-70">
+          <BismillahFrameOrnament className="w-full max-w-md h-7 mx-auto mb-4 text-emerald-600/35 dark:text-emerald-400/40 opacity-70" />
           <span className="font-arabic text-3xl sm:text-4xl lg:text-5xl text-emerald-800 dark:text-emerald-300 font-bold leading-relaxed" dir="rtl">
             بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
           </span>
           <span className="text-xs sm:text-sm text-muted-foreground mt-2 italic">
             &quot;Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang&quot;
           </span>
+          <BismillahFrameOrnament className="w-full max-w-md h-7 mx-auto mt-4 rotate-180 text-emerald-600/35 dark:text-emerald-400/40 opacity-70" />
         </div>
       )}
 
@@ -356,7 +369,7 @@ export function SurahReader({ surah }: SurahReaderProps) {
                       }
                       className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
                         isCurrentlyPlaying
-                          ? "bg-primary text-primary-foreground animate-pulse"
+                          ? "bg-primary text-primary-foreground motion-safe:animate-pulse"
                           : "text-muted-foreground hover:bg-muted hover:text-primary"
                       }`}
                       aria-label={`Putar audio ayat ${ayah.numberInSurah}`}
@@ -429,6 +442,10 @@ export function SurahReader({ surah }: SurahReaderProps) {
                 </span>
               </div>
 
+              {(showLatin || showTranslation) && (
+                <VerseDividerRule className="w-full max-w-[200px] h-3 text-emerald-600/25 dark:text-emerald-400/30" />
+              )}
+
               {/* Latin Transliteration */}
               {showLatin && (
                 <p className="text-xs sm:text-sm font-medium text-emerald-700 dark:text-emerald-300 italic leading-relaxed">
@@ -473,12 +490,13 @@ export function SurahReader({ surah }: SurahReaderProps) {
         {surah.previousSurah ? (
           <Link
             href={`/quran/${surah.previousSurah.number}`}
-            className="flex items-center gap-3.5 p-4 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md transition-all group cursor-pointer"
+            className="relative overflow-hidden flex items-center gap-3.5 p-4 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md transition-all group cursor-pointer"
           >
-            <div className="h-10 w-10 rounded-xl bg-secondary text-secondary-foreground font-bold flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-colors shrink-0">
+            <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-12 h-12 text-primary opacity-[0.04] group-hover:opacity-[0.09] transition-opacity duration-200" />
+            <div className="relative z-10 h-10 w-10 rounded-xl bg-secondary text-secondary-foreground font-bold flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-colors shrink-0">
               &larr;
             </div>
-            <div className="flex flex-col">
+            <div className="relative z-10 flex flex-col">
               <span className="text-[11px] font-semibold text-muted-foreground">Surah Sebelumnya</span>
               <span className="text-sm font-bold text-foreground group-hover:text-primary transition-colors">
                 {surah.previousSurah.nameLatin}
@@ -492,15 +510,16 @@ export function SurahReader({ surah }: SurahReaderProps) {
         {surah.nextSurah ? (
           <Link
             href={`/quran/${surah.nextSurah.number}`}
-            className="flex items-center justify-end text-right gap-3.5 p-4 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md transition-all group cursor-pointer sm:col-start-2"
+            className="relative overflow-hidden flex items-center justify-end text-right gap-3.5 p-4 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md transition-all group cursor-pointer sm:col-start-2"
           >
-            <div className="flex flex-col">
+            <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-12 h-12 text-primary opacity-[0.04] group-hover:opacity-[0.09] transition-opacity duration-200" />
+            <div className="relative z-10 flex flex-col">
               <span className="text-[11px] font-semibold text-muted-foreground">Surah Selanjutnya</span>
               <span className="text-sm font-bold text-foreground group-hover:text-primary transition-colors">
                 {surah.nextSurah.nameLatin}
               </span>
             </div>
-            <div className="h-10 w-10 rounded-xl bg-secondary text-secondary-foreground font-bold flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-colors shrink-0">
+            <div className="relative z-10 h-10 w-10 rounded-xl bg-secondary text-secondary-foreground font-bold flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-colors shrink-0">
               &rarr;
             </div>
           </Link>
@@ -598,7 +617,7 @@ export function SurahReader({ surah }: SurahReaderProps) {
                       setIsAyahModalOpen(false);
                       scrollToAyah(num);
                     }}
-                    className="h-11 rounded-xl border border-border bg-card hover:bg-primary hover:text-primary-foreground font-bold text-xs flex items-center justify-center transition-all cursor-pointer shadow-2xs hover:scale-105"
+                    className="h-11 rounded-xl border border-border bg-card hover:bg-primary hover:text-primary-foreground font-bold text-xs flex items-center justify-center transition-all cursor-pointer shadow-2xs motion-safe:hover:scale-105"
                   >
                     {num}
                   </button>

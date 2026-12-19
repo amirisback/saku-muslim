@@ -1,9 +1,11 @@
 {
   "config": {
     "argv": [
-      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\nvm4w\\nodejs\\node.exe",
       "D:\\Project\\saku-muslim\\node_modules\\@playwright\\test\\cli.js",
-      "test"
+      "test",
+      "e2e/menu-illustrations.spec.ts",
+      "e2e/homepage-illustrations.spec.ts"
     ],
     "configFile": "D:\\Project\\saku-muslim\\playwright.config.ts",
     "rootDir": "D:/Project/saku-muslim/e2e",
@@ -58,22 +60,23 @@
           "baseURL": "http://localhost:3100",
           "trace": "on-first-retry",
           "screenshot": "only-on-failure",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
           "viewport": {
             "width": 1280,
             "height": 720
           },
-          "screen": {
-            "width": 1920,
-            "height": 1080
-          },
           "deviceScaleFactor": 1,
           "isMobile": false,
           "hasTouch": false,
-          "defaultBrowserType": "chromium"
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
         },
         "dependencies": [],
         "ignoreSnapshots": false,
+        "webServer": [],
         "__projectId": "chromium"
       }
     ],
@@ -98,7 +101,7 @@
     "tags": [],
     "updateSnapshots": "default",
     "updateSourceMethod": "patch",
-    "version": "1.64.1",
+    "version": "1.66.1",
     "workers": 1,
     "webServer": {
       "command": "bun run start -- -p 3100",
@@ -112,20 +115,20 @@
   },
   "suites": [
     {
-      "title": "quran-nu-alignment-theme.spec.ts",
-      "file": "quran-nu-alignment-theme.spec.ts",
+      "title": "homepage-illustrations.spec.ts",
+      "file": "homepage-illustrations.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
-          "title": "TASK-003: Al-Qur'an NU Online Alignment & Theme Switcher E2E",
-          "file": "quran-nu-alignment-theme.spec.ts",
-          "line": 3,
+          "title": "TASK-005: Homepage Supportive Illustrations & Calm Animations E2E",
+          "file": "homepage-illustrations.spec.ts",
+          "line": 43,
           "column": 6,
           "specs": [
             {
-              "title": "AC-01: Directory tabs (Surah, Juz, Urutan Turun) and Sort toggle",
+              "title": "AC-01: Regular homepage renders all bespoke SVG illustrations with a11y attributes, zero inline styles, and Light/Dark visual proof",
               "ok": true,
               "tags": [],
               "tests": [
@@ -140,12 +143,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1828,
+                      "duration": 3324,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-10-20T17:39:07.188Z",
+                      "startTime": "2026-12-19T14:51:16.376Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -153,13 +156,13 @@
                   "status": "expected"
                 }
               ],
-              "id": "2e2b39075037eb558d5d-025e5e832e11c3c40a08",
-              "file": "quran-nu-alignment-theme.spec.ts",
-              "line": 4,
-              "column": 7
+              "id": "c57b664f4853e81c5bc1-14c199ef92a541deabe6",
+              "file": "homepage-illustrations.spec.ts",
+              "line": 44,
+              "column": 3
             },
             {
-              "title": "AC-02: Smart coordinate search (2:255) and Popular Surah pills",
+              "title": "AC-02: PrayerProgressArc dynamically advances step classes (0..5), animates calmly, and persists in localStorage",
               "ok": true,
               "tags": [],
               "tests": [
@@ -174,12 +177,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1372,
+                      "duration": 3059,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-10-20T17:39:09.176Z",
+                      "startTime": "2026-12-19T14:51:20.135Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -187,13 +190,13 @@
                   "status": "expected"
                 }
               ],
-              "id": "2e2b39075037eb558d5d-ff0b7fe426aa974f84b1",
-              "file": "quran-nu-alignment-theme.spec.ts",
-              "line": 35,
-              "column": 7
+              "id": "c57b664f4853e81c5bc1-190639cb36d6ae7b0217",
+              "file": "homepage-illustrations.spec.ts",
+              "line": 117,
+              "column": 3
             },
             {
-              "title": "AC-03 & AC-04: Reader Sticky Bar, full verses, and tafsir toggle",
+              "title": "AC-03: Reduced-motion disables entrance & ambient animations with immediate full visibility (Regular & Ramadhan)",
               "ok": true,
               "tags": [],
               "tests": [
@@ -208,12 +211,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1921,
+                      "duration": 1148,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-10-20T17:39:10.577Z",
+                      "startTime": "2026-12-19T14:51:23.200Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -221,13 +224,13 @@
                   "status": "expected"
                 }
               ],
-              "id": "2e2b39075037eb558d5d-7e3d813c709d723e4924",
-              "file": "quran-nu-alignment-theme.spec.ts",
-              "line": 53,
-              "column": 7
+              "id": "c57b664f4853e81c5bc1-d0ab823a2b419d8d5eb9",
+              "file": "homepage-illustrations.spec.ts",
+              "line": 188,
+              "column": 3
             },
             {
-              "title": "AC-05: Global Theme Switcher toggles dark and light mode",
+              "title": "AC-04: Regular vs Ramadhan visual mode separation, zero string leakage, and Ramadhan visual proof",
               "ok": true,
               "tags": [],
               "tests": [
@@ -242,12 +245,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1235,
+                      "duration": 3842,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-10-20T17:39:12.523Z",
+                      "startTime": "2026-12-19T14:51:24.355Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -255,35 +258,69 @@
                   "status": "expected"
                 }
               ],
-              "id": "2e2b39075037eb558d5d-10999b55ff2ed20d6e08",
-              "file": "quran-nu-alignment-theme.spec.ts",
-              "line": 80,
-              "column": 7
+              "id": "c57b664f4853e81c5bc1-5effa569a5809d307c4c",
+              "file": "homepage-illustrations.spec.ts",
+              "line": 244,
+              "column": 3
+            },
+            {
+              "title": "AC-05: Zero horizontal overflow across 390/768/1280/1440, >=44px touch targets, zero console/page errors, and mobile visual proof",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4421,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-19T14:51:28.204Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c57b664f4853e81c5bc1-53734cdb24e9ee357cb7",
+              "file": "homepage-illustrations.spec.ts",
+              "line": 314,
+              "column": 3
             }
           ]
         }
       ]
     },
     {
-      "title": "saku-muslim.spec.ts",
-      "file": "saku-muslim.spec.ts",
+      "title": "menu-illustrations.spec.ts",
+      "file": "menu-illustrations.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
-          "title": "Saku Muslim - Comprehensive E2E Verification Suite",
-          "file": "saku-muslim.spec.ts",
-          "line": 3,
+          "title": "TASK-006: All-Menu Supportive Illustrations & Calm Animations E2E",
+          "file": "menu-illustrations.spec.ts",
+          "line": 98,
           "column": 6,
           "specs": [
             {
-              "title": "1. Beranda: Brand title, countdown, Ramadhan tracker & du'a tabs",
-              "ok": true,
+              "title": "AC-01 & AC-02 & AC-05: All 7 menu routes + Quran 1/2/9 render bespoke SVGs with a11y, zero inline styles, and Light/Dark visual proofs",
+              "ok": false,
               "tags": [],
               "tests": [
                 {
-                  "timeout": 30000,
+                  "timeout": 90000,
                   "annotations": [],
                   "expectedStatus": "passed",
                   "projectId": "chromium",
@@ -292,28 +329,63 @@
                     {
                       "workerIndex": 0,
                       "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 788,
-                      "errors": [],
+                      "status": "failed",
+                      "duration": 20501,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"[http://localhost:3100/kiblat] Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"[http://localhost:3100/kiblat] Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts:287:24",
+                        "location": {
+                          "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                          "column": 24,
+                          "line": 287
+                        },
+                        "snippet": " \u001b[90m 285 |\u001b[39m\n \u001b[90m 286 |\u001b[39m     expect(consoleErrors)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 287 |\u001b[39m     expect(pageErrors)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 288 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 289 |\u001b[39m\n \u001b[90m 290 |\u001b[39m   test(\u001b[32m\"AC-03: Reduced-motion disables all entrance, ambient, and progress transitions; zero animate-bounce or ungated animate-pulse\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                            "column": 24,
+                            "line": 287
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"[http://localhost:3100/kiblat] Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  285 |\n  286 |     expect(consoleErrors).toEqual([]);\n> 287 |     expect(pageErrors).toEqual([]);\n      |                        ^\n  288 |   });\n  289 |\n  290 |   test(\"AC-03: Reduced-motion disables all entrance, ambient, and progress transitions; zero animate-bounce or ungated animate-pulse\", async ({\n    at D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts:287:24"
+                        }
+                      ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-10-20T17:39:13.789Z",
+                      "startTime": "2026-12-19T14:51:32.651Z",
                       "annotations": [],
-                      "attachments": []
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Project\\saku-muslim\\test-results\\menu-illustrations-TASK-00-08d10-nd-Light-Dark-visual-proofs-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Project\\saku-muslim\\test-results\\menu-illustrations-TASK-00-08d10-nd-Light-Dark-visual-proofs-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                        "column": 24,
+                        "line": 287
+                      }
                     }
                   ],
-                  "status": "expected"
+                  "status": "unexpected"
                 }
               ],
-              "id": "84e24a5b656d7b6e47c9-eeeb70a89db4498b8627",
-              "file": "saku-muslim.spec.ts",
-              "line": 4,
-              "column": 7
+              "id": "e1923e6aa02c4709c2f5-6dad2c232dbdaf81dde2",
+              "file": "menu-illustrations.spec.ts",
+              "line": 99,
+              "column": 3
             },
             {
-              "title": "2. Jadwal Sholat: Prayer schedule table and checklist toggle",
-              "ok": true,
+              "title": "AC-03: Reduced-motion disables all entrance, ambient, and progress transitions; zero animate-bounce or ungated animate-pulse",
+              "ok": false,
               "tags": [],
               "tests": [
                 {
@@ -324,30 +396,65 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 777,
-                      "errors": [],
+                      "status": "failed",
+                      "duration": 784,
+                      "error": {
+                        "message": "Error: /jadwal-sholat ungated animate-pulse count\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m",
+                        "stack": "Error: /jadwal-sholat ungated animate-pulse count\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n    at D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts:369:74",
+                        "location": {
+                          "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                          "column": 74,
+                          "line": 369
+                        },
+                        "snippet": " \u001b[90m 367 |\u001b[39m       expect(audit\u001b[33m.\u001b[39mactiveAnimations\u001b[33m,\u001b[39m \u001b[32m`${route} active animations under reduce`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m 368 |\u001b[39m       expect(audit\u001b[33m.\u001b[39mbounceCount\u001b[33m,\u001b[39m \u001b[32m`${route} .animate-bounce count`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 369 |\u001b[39m       expect(audit\u001b[33m.\u001b[39mungatedPulse\u001b[33m,\u001b[39m \u001b[32m`${route} ungated animate-pulse count`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 370 |\u001b[39m       \u001b[36mif\u001b[39m (audit\u001b[33m.\u001b[39marcTransition \u001b[33m!==\u001b[39m \u001b[36mnull\u001b[39m) {\n \u001b[90m 371 |\u001b[39m         expect(audit\u001b[33m.\u001b[39marcTransition\u001b[33m,\u001b[39m \u001b[32m`${route} prayer-arc transitionDuration`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m\"0s\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 372 |\u001b[39m       }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                            "column": 74,
+                            "line": 369
+                          },
+                          "message": "Error: /jadwal-sholat ungated animate-pulse count\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n  367 |       expect(audit.activeAnimations, `${route} active animations under reduce`).toEqual([]);\n  368 |       expect(audit.bounceCount, `${route} .animate-bounce count`).toBe(0);\n> 369 |       expect(audit.ungatedPulse, `${route} ungated animate-pulse count`).toBe(0);\n      |                                                                          ^\n  370 |       if (audit.arcTransition !== null) {\n  371 |         expect(audit.arcTransition, `${route} prayer-arc transitionDuration`).toBe(\"0s\");\n  372 |       }\n    at D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts:369:74"
+                        }
+                      ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-10-20T17:39:14.600Z",
+                      "startTime": "2026-12-19T14:51:53.765Z",
                       "annotations": [],
-                      "attachments": []
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Project\\saku-muslim\\test-results\\menu-illustrations-TASK-00-3c911-ce-or-ungated-animate-pulse-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Project\\saku-muslim\\test-results\\menu-illustrations-TASK-00-3c911-ce-or-ungated-animate-pulse-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                        "column": 74,
+                        "line": 369
+                      }
                     }
                   ],
-                  "status": "expected"
+                  "status": "unexpected"
                 }
               ],
-              "id": "84e24a5b656d7b6e47c9-f2e273d42de3c471518a",
-              "file": "saku-muslim.spec.ts",
-              "line": 30,
-              "column": 7
+              "id": "e1923e6aa02c4709c2f5-8d75cd4b1ba3a39b5b3a",
+              "file": "menu-illustrations.spec.ts",
+              "line": 290,
+              "column": 3
             },
             {
-              "title": "3. Al-Qur'an: Directory, search filter, and Surah Al-Fatihah reader",
-              "ok": true,
+              "title": "AC-04: Interactive visualizers sync state cleanly (PrayerProgressArc, TasbihProgressRing, QiblaAlignmentHalo + Dark aligned proof)",
+              "ok": false,
               "tags": [],
               "tests": [
                 {
@@ -358,196 +465,130 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 2,
                       "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1060,
-                      "errors": [],
+                      "status": "failed",
+                      "duration": 9920,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"[http://localhost:3100/jadwal-sholat] Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+   \"[http://localhost:3100/kiblat] Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"[http://localhost:3100/jadwal-sholat] Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+   \"[http://localhost:3100/kiblat] Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts:472:24",
+                        "location": {
+                          "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                          "column": 24,
+                          "line": 472
+                        },
+                        "snippet": " \u001b[90m 470 |\u001b[39m\n \u001b[90m 471 |\u001b[39m     expect(consoleErrors)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 472 |\u001b[39m     expect(pageErrors)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 473 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 474 |\u001b[39m\n \u001b[90m 475 |\u001b[39m   test(\u001b[32m\"AC-06: Zero horizontal overflow (390/768/1280/1440), >=44px touch targets on 390px, zero console/page errors, and mobile visual proofs\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                            "column": 24,
+                            "line": 472
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"[http://localhost:3100/jadwal-sholat] Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+   \"[http://localhost:3100/kiblat] Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  470 |\n  471 |     expect(consoleErrors).toEqual([]);\n> 472 |     expect(pageErrors).toEqual([]);\n      |                        ^\n  473 |   });\n  474 |\n  475 |   test(\"AC-06: Zero horizontal overflow (390/768/1280/1440), >=44px touch targets on 390px, zero console/page errors, and mobile visual proofs\", async ({\n    at D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts:472:24"
+                        }
+                      ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-10-20T17:39:15.398Z",
+                      "startTime": "2026-12-19T14:51:55.244Z",
                       "annotations": [],
-                      "attachments": []
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Project\\saku-muslim\\test-results\\menu-illustrations-TASK-00-c65c4-entHalo-Dark-aligned-proof--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Project\\saku-muslim\\test-results\\menu-illustrations-TASK-00-c65c4-entHalo-Dark-aligned-proof--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                        "column": 24,
+                        "line": 472
+                      }
                     }
                   ],
-                  "status": "expected"
+                  "status": "unexpected"
                 }
               ],
-              "id": "84e24a5b656d7b6e47c9-24f83585cd25ce0593cd",
-              "file": "saku-muslim.spec.ts",
-              "line": 48,
-              "column": 7
+              "id": "e1923e6aa02c4709c2f5-69c3217bb0ae9a93c004",
+              "file": "menu-illustrations.spec.ts",
+              "line": 379,
+              "column": 3
             },
             {
-              "title": "4. Kiblat: Compass direction and city switcher",
-              "ok": true,
+              "title": "AC-06: Zero horizontal overflow (390/768/1280/1440), >=44px touch targets on 390px, zero console/page errors, and mobile visual proofs",
+              "ok": false,
               "tags": [],
               "tests": [
                 {
-                  "timeout": 30000,
+                  "timeout": 120000,
                   "annotations": [],
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 3,
                       "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 613,
-                      "errors": [],
+                      "status": "failed",
+                      "duration": 4253,
+                      "error": {
+                        "message": "Error: Horizontal overflow on /quran/2 @ mobile-390 (421 > 390)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m390\u001b[39m\nReceived:    \u001b[31m421\u001b[39m",
+                        "stack": "Error: Horizontal overflow on /quran/2 @ mobile-390 (421 > 390)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m390\u001b[39m\nReceived:    \u001b[31m421\u001b[39m\n    at D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts:520:11",
+                        "location": {
+                          "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                          "column": 11,
+                          "line": 520
+                        },
+                        "snippet": " \u001b[90m 518 |\u001b[39m           overflow\u001b[33m.\u001b[39mscrollWidth\u001b[33m,\u001b[39m\n \u001b[90m 519 |\u001b[39m           \u001b[32m`Horizontal overflow on ${route} @ ${vp.name} (${overflow.scrollWidth} > ${overflow.clientWidth})`\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 520 |\u001b[39m         )\u001b[33m.\u001b[39mtoBeLessThanOrEqual(overflow\u001b[33m.\u001b[39mclientWidth)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 521 |\u001b[39m\n \u001b[90m 522 |\u001b[39m         \u001b[36mif\u001b[39m (vp\u001b[33m.\u001b[39mwidth \u001b[33m===\u001b[39m \u001b[35m390\u001b[39m) {\n \u001b[90m 523 |\u001b[39m           \u001b[36mif\u001b[39m (route \u001b[33m===\u001b[39m \u001b[32m\"/jadwal-sholat\"\u001b[39m) {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                            "column": 11,
+                            "line": 520
+                          },
+                          "message": "Error: Horizontal overflow on /quran/2 @ mobile-390 (421 > 390)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m390\u001b[39m\nReceived:    \u001b[31m421\u001b[39m\n\n  518 |           overflow.scrollWidth,\n  519 |           `Horizontal overflow on ${route} @ ${vp.name} (${overflow.scrollWidth} > ${overflow.clientWidth})`\n> 520 |         ).toBeLessThanOrEqual(overflow.clientWidth);\n      |           ^\n  521 |\n  522 |         if (vp.width === 390) {\n  523 |           if (route === \"/jadwal-sholat\") {\n    at D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts:520:11"
+                        }
+                      ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-10-20T17:39:16.480Z",
+                      "startTime": "2026-12-19T14:52:05.928Z",
                       "annotations": [],
-                      "attachments": []
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Project\\saku-muslim\\test-results\\menu-illustrations-TASK-00-dbc7c-rs-and-mobile-visual-proofs-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Project\\saku-muslim\\test-results\\menu-illustrations-TASK-00-dbc7c-rs-and-mobile-visual-proofs-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Project\\saku-muslim\\e2e\\menu-illustrations.spec.ts",
+                        "column": 11,
+                        "line": 520
+                      }
                     }
                   ],
-                  "status": "expected"
+                  "status": "unexpected"
                 }
               ],
-              "id": "84e24a5b656d7b6e47c9-95191326b8a0bf6b23d4",
-              "file": "saku-muslim.spec.ts",
-              "line": 67,
-              "column": 7
-            },
-            {
-              "title": "5. Doa & Dzikir: Digital Tasbih increment, reset, and audio safety",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1059,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-20T17:39:17.117Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "84e24a5b656d7b6e47c9-7050bf6dfecaa1a97379",
-              "file": "saku-muslim.spec.ts",
-              "line": 82,
-              "column": 7
-            },
-            {
-              "title": "6. 99 Asmaul Husna: Search, modal open, and Escape key close",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 843,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-20T17:39:18.196Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "84e24a5b656d7b6e47c9-3270239383f06da01834",
-              "file": "saku-muslim.spec.ts",
-              "line": 112,
-              "column": 7
-            },
-            {
-              "title": "7. Kalkulator Zakat: Calculation reactivity and input sanitization",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 608,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-20T17:39:19.061Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "84e24a5b656d7b6e47c9-2ba1c41efc5f34f3097a",
-              "file": "saku-muslim.spec.ts",
-              "line": 131,
-              "column": 7
-            },
-            {
-              "title": "8. Kalender Hijriah: Calendar grid and Islamic holidays",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 563,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-20T17:39:19.688Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "84e24a5b656d7b6e47c9-ddf6b69d927fc6b0eb67",
-              "file": "saku-muslim.spec.ts",
-              "line": 143,
-              "column": 7
+              "id": "e1923e6aa02c4709c2f5-ccef1ce5a0e27b1cf2b1",
+              "file": "menu-illustrations.spec.ts",
+              "line": 475,
+              "column": 3
             }
           ]
         }
@@ -556,11 +597,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-10-20T17:39:05.609Z",
-    "duration": 15100.409000000001,
-    "expected": 12,
+    "startTime": "2026-12-19T14:51:12.177Z",
+    "duration": 58947.19300000001,
+    "expected": 5,
     "skipped": 0,
-    "unexpected": 0,
+    "unexpected": 4,
     "flaky": 0
   }
 }

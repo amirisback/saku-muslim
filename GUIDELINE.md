@@ -9,14 +9,14 @@
 | Key            | Value                                    |
 | -------------- | ---------------------------------------- |
 | **App Name**   | Saku Muslim                              |
-| **Framework**  | Next.js 16.3.6 (App Router)              |
-| **React**      | React 19.3.0                             |
+| **Framework**  | Next.js 16.5.3 (App Router)              |
+| **React**      | React 19.3.1                             |
 | **Language**   | TypeScript 6.0.3 (Strict Mode)           |
-| **Styling**    | Tailwind CSS v4.3.3                      |
-| **PWA**        | Serwist v9.5.12                          |
-| **Linting**    | ESLint v9.39.5 + eslint-config-next 16.3.6|
+| **Styling**    | Tailwind CSS v4.3.5                      |
+| **PWA**        | Serwist v9.6.0                           |
+| **Linting**    | ESLint v9.39.5 + eslint-config-next 16.5.3|
 | **Node**       | ≥ 18                                     |
-| **Package Mgr**| Bun v1.4.2                               |
+| **Package Mgr**| Bun v1.4.4                               |
 
 ---
 
@@ -199,7 +199,7 @@ Setiap pengerjaan UI, layout, komponen, dan styling **WAJIB** memanfaatkan & men
 ## 7. PWA (Progressive Web App)
 
 ### Setup:
-- **Serwist v9.5.12** untuk Service Worker
+- **Serwist v9.6.0** untuk Service Worker
 - `src/app/sw.ts` — Service Worker source
 - `src/app/manifest.ts` — Web App Manifest
 - PWA di-disable saat development (`next.config.ts`)
@@ -389,4 +389,4 @@ style(ui): adjust header spacing
 
 ---
 
-> 📅 Last updated: 2026-09-28
+> 📅 Last updated: 2026-12-19

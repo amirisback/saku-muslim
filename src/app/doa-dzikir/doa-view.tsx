@@ -2,6 +2,15 @@
 
 import { useState } from "react";
 import { DUA_ITEMS, DUA_CATEGORIES, DuaItem } from "@/data/doa-dzikir";
+import {
+  HeroGeometricGrid,
+  VerseDividerRule,
+  VerseOrnamentIllustration,
+} from "@/components/shared/home-illustrations";
+import {
+  DuaBannerOrnament,
+  TasbihProgressRing,
+} from "@/components/shared/menu-illustrations";
 
 // Singleton AudioContext to avoid exhausting browser audio hardware
 let sharedAudioCtx: AudioContext | null = null;
@@ -149,8 +158,11 @@ export function DoaDzikirView() {
   return (
     <div className="flex flex-col gap-6 max-w-4xl mx-auto">
       {/* Header Banner */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-emerald-800 to-teal-900 text-white shadow-lg">
-        <div className="flex flex-col gap-1">
+      <div className="relative overflow-hidden flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-emerald-800 to-teal-900 text-white shadow-lg animate-home-enter animate-delay-0">
+        <HeroGeometricGrid className="absolute -left-10 -top-10 z-0 w-44 h-44 text-teal-200 opacity-[0.05]" />
+        <DuaBannerOrnament className="absolute right-2 sm:right-6 bottom-0 z-0 w-44 sm:w-52 h-auto text-emerald-200 opacity-[0.09] sm:opacity-[0.12]" />
+
+        <div className="relative z-10 flex flex-col gap-1">
           <span className="text-xs uppercase tracking-wider text-emerald-300 font-semibold">
             Hisnul Muslim & Dzikir Harian
           </span>
@@ -166,7 +178,7 @@ export function DoaDzikirView() {
         <div
           role="tablist"
           aria-label="Mode Pilihan"
-          className="flex items-center gap-1.5 p-1 rounded-2xl bg-white/10 border border-white/20 self-start sm:self-auto"
+          className="relative z-10 flex items-center gap-1.5 p-1 rounded-2xl bg-white/10 border border-white/20 self-start sm:self-auto"
         >
           <button
             role="tab"
@@ -219,10 +231,10 @@ export function DoaDzikirView() {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Cari doa (misal: tidur, makan, masjid)..."
-                className="w-full rounded-xl border border-border bg-card px-4 py-2.5 pl-10 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-primary shadow-sm"
+                className="w-full min-h-[44px] rounded-xl border border-border bg-card px-4 py-2.5 pl-10 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-primary shadow-sm"
               />
               <svg
-                className="absolute left-3 top-3 h-4 w-4 text-muted-foreground"
+                className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -237,7 +249,7 @@ export function DoaDzikirView() {
               aria-label="Pilih Kategori Doa"
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value)}
-              className="rounded-xl border border-border bg-card px-3 py-2 text-xs sm:text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer w-full sm:w-auto"
+              className="rounded-xl border border-border bg-card px-3 py-2 min-h-[44px] text-xs sm:text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer w-full sm:w-auto"
             >
               {DUA_CATEGORIES.map((cat) => (
                 <option key={cat.id} value={cat.id}>
@@ -252,53 +264,58 @@ export function DoaDzikirView() {
             {filteredDuas.map((dua) => (
               <div
                 key={dua.id}
-                className="flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm hover:border-primary/40 transition-all"
+                className="relative overflow-hidden flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm hover:border-primary/40 transition-all"
               >
-                {/* Header: Title & Copy Button */}
-                <div className="flex items-center justify-between pb-3 border-b border-border/60">
-                  <div className="flex flex-col">
-                    <span className="text-[10px] uppercase font-bold tracking-wider text-emerald-600 dark:text-emerald-400">
-                      {dua.source}
-                    </span>
-                    <h3 className="font-bold text-base text-foreground mt-0.5">
-                      {dua.titleId}
-                    </h3>
+                <VerseOrnamentIllustration className="absolute -right-3 -top-3 z-0 w-20 h-20 text-emerald-700 opacity-[0.04] dark:text-emerald-300 dark:opacity-[0.06]" />
+                <div className="relative z-10 flex flex-col">
+                  {/* Header: Title & Copy Button */}
+                  <div className="flex items-center justify-between gap-3 pb-3 border-b border-border/60">
+                    <div className="flex flex-col">
+                      <span className="text-[10px] uppercase font-bold tracking-wider text-emerald-600 dark:text-emerald-400">
+                        {dua.source}
+                      </span>
+                      <h3 className="font-bold text-base text-foreground mt-0.5">
+                        {dua.titleId}
+                      </h3>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => copyDua(dua)}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[44px] shrink-0 rounded-lg border border-border bg-muted/40 text-xs font-semibold text-muted-foreground hover:bg-muted hover:text-foreground transition-colors cursor-pointer"
+                    >
+                      {copiedId === dua.id ? (
+                        <span className="text-emerald-600 font-bold">✓ Tersalin</span>
+                      ) : (
+                        <>
+                          <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                          </svg>
+                          Salin
+                        </>
+                      )}
+                    </button>
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() => copyDua(dua)}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-border bg-muted/40 text-xs font-semibold text-muted-foreground hover:bg-muted hover:text-foreground transition-colors cursor-pointer"
-                  >
-                    {copiedId === dua.id ? (
-                      <span className="text-emerald-600 font-bold">✓ Tersalin</span>
-                    ) : (
-                      <>
-                        <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                        </svg>
-                        Salin
-                      </>
-                    )}
-                  </button>
+                  {/* Arabic Text */}
+                  <div className="py-5 text-right" dir="rtl">
+                    <span className="font-arabic text-2xl sm:text-3xl font-bold leading-loose text-foreground">
+                      {dua.arabic}
+                    </span>
+                  </div>
+
+                  <VerseDividerRule className="w-full max-w-[180px] h-3 mb-2 text-emerald-600/30 dark:text-emerald-400/35" />
+
+                  {/* Latin Transliteration */}
+                  <p className="text-xs sm:text-sm font-medium text-emerald-700 dark:text-emerald-300 italic mb-1.5">
+                    {dua.latin}
+                  </p>
+
+                  {/* Translation */}
+                  <p className="text-xs sm:text-sm text-foreground/90 leading-relaxed">
+                    &quot;{dua.translationId}&quot;
+                  </p>
                 </div>
-
-                {/* Arabic Text */}
-                <div className="py-5 text-right" dir="rtl">
-                  <span className="font-arabic text-2xl sm:text-3xl font-bold leading-loose text-foreground">
-                    {dua.arabic}
-                  </span>
-                </div>
-
-                {/* Latin Transliteration */}
-                <p className="text-xs sm:text-sm font-medium text-emerald-700 dark:text-emerald-300 italic mb-1.5">
-                  {dua.latin}
-                </p>
-
-                {/* Translation */}
-                <p className="text-xs sm:text-sm text-foreground/90 leading-relaxed">
-                  &quot;{dua.translationId}&quot;
-                </p>
               </div>
             ))}
 
@@ -315,7 +332,7 @@ export function DoaDzikirView() {
           id="panel-tasbih"
           role="tabpanel"
           aria-labelledby="tab-tasbih"
-          className="flex flex-col items-center gap-8 p-6 sm:p-10 rounded-3xl border border-border bg-card shadow-sm"
+          className="flex flex-col items-center gap-8 p-6 sm:p-10 rounded-3xl border border-border bg-card shadow-sm animate-home-enter animate-delay-70"
         >
           {/* Dhikr Preset Selector */}
           <div className="w-full flex flex-col gap-2">
@@ -355,26 +372,36 @@ export function DoaDzikirView() {
             </span>
           </div>
 
-          {/* Giant Interactive Tap Circle */}
+          {/* Giant Interactive Tap Circle with Functional Radial Progress Ring */}
           <div className="flex flex-col items-center justify-center my-4">
-            <button
-              type="button"
-              onClick={incrementTasbih}
-              className="relative w-52 h-52 sm:w-64 sm:h-64 rounded-full bg-gradient-to-tr from-emerald-600 to-teal-500 text-white flex flex-col items-center justify-center shadow-2xl hover:scale-105 active:scale-95 transition-all cursor-pointer select-none border-8 border-emerald-100 dark:border-emerald-950/80 group"
-            >
-              <span className="text-xs uppercase tracking-wider text-emerald-100 font-semibold mb-1">
-                Hitungan
-              </span>
-              <span className="text-5xl sm:text-6xl font-black font-mono tracking-tight text-white drop-shadow">
-                {tasbihCount}
-              </span>
-              <span className="text-xs text-emerald-100 font-medium mt-1">
-                {tasbihTarget > 0 ? `Target: ${tasbihTarget}` : "Bebas"}
-              </span>
-              <span className="mt-3 text-[11px] font-bold text-amber-200 bg-black/20 px-3 py-1 rounded-full group-hover:bg-black/30">
-                SENTUH UNTUK HITUNG
-              </span>
-            </button>
+            <div className="relative flex items-center justify-center w-[15rem] h-[15rem] sm:w-[18.5rem] sm:h-[18.5rem]">
+              <TasbihProgressRing
+                count={tasbihCount}
+                target={tasbihTarget}
+                className="absolute inset-0 z-0 w-full h-full"
+              />
+              <button
+                type="button"
+                onClick={incrementTasbih}
+                className="relative z-10 w-52 h-52 sm:w-64 sm:h-64 rounded-full bg-gradient-to-tr from-emerald-600 to-teal-500 text-white flex flex-col items-center justify-center shadow-2xl motion-safe:hover:scale-[1.02] active:scale-[0.97] transition-all cursor-pointer select-none border-8 border-emerald-100 dark:border-emerald-950/80 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                <span className="text-xs uppercase tracking-wider text-emerald-100 font-semibold mb-1">
+                  Hitungan
+                </span>
+                <span
+                  className="text-5xl sm:text-6xl font-black font-mono tracking-tight text-white drop-shadow"
+                  suppressHydrationWarning
+                >
+                  {tasbihCount}
+                </span>
+                <span className="text-xs text-emerald-100 font-medium mt-1">
+                  {tasbihTarget > 0 ? `Target: ${tasbihTarget}` : "Bebas"}
+                </span>
+                <span className="mt-3 text-[11px] font-bold text-amber-200 bg-black/20 px-3 py-1 rounded-full group-hover:bg-black/30">
+                  SENTUH UNTUK HITUNG
+                </span>
+              </button>
+            </div>
 
             {/* Rounds completed */}
             {tasbihRound > 0 && (
@@ -387,14 +414,14 @@ export function DoaDzikirView() {
           {/* Target & Feedback Settings */}
           <div className="flex flex-wrap items-center justify-center gap-4 w-full pt-4 border-t border-border">
             {/* Target Select */}
-            <div className="flex items-center gap-2 text-xs">
+            <div className="flex flex-wrap items-center justify-center gap-2 text-xs">
               <span className="text-muted-foreground font-medium">Target:</span>
               {[33, 99, 100, 0].map((t) => (
                 <button
                   key={t}
                   type="button"
                   onClick={() => setTasbihTarget(t)}
-                  className={`px-3 py-1.5 rounded-lg border text-xs font-bold transition-all cursor-pointer ${
+                  className={`px-3 py-1.5 min-h-[44px] rounded-lg border text-xs font-bold transition-all cursor-pointer ${
                     tasbihTarget === t
                       ? "bg-primary text-primary-foreground border-primary"
                       : "border-border text-foreground hover:bg-muted"
@@ -406,11 +433,11 @@ export function DoaDzikirView() {
             </div>
 
             {/* Sound & Vibrate toggles */}
-            <div className="flex items-center gap-3 text-xs">
+            <div className="flex flex-wrap items-center justify-center gap-3 text-xs">
               <button
                 type="button"
                 onClick={() => setSoundEnabled(!soundEnabled)}
-                className={`px-2.5 py-1.5 rounded-lg border transition-all cursor-pointer ${
+                className={`px-2.5 py-1.5 min-h-[44px] rounded-lg border transition-all cursor-pointer ${
                   soundEnabled
                     ? "bg-secondary text-secondary-foreground border-emerald-300 font-semibold"
                     : "border-border text-muted-foreground"
@@ -422,7 +449,7 @@ export function DoaDzikirView() {
               <button
                 type="button"
                 onClick={() => setVibrationEnabled(!vibrationEnabled)}
-                className={`px-2.5 py-1.5 rounded-lg border transition-all cursor-pointer ${
+                className={`px-2.5 py-1.5 min-h-[44px] rounded-lg border transition-all cursor-pointer ${
                   vibrationEnabled
                     ? "bg-secondary text-secondary-foreground border-emerald-300 font-semibold"
                     : "border-border text-muted-foreground"
@@ -435,7 +462,7 @@ export function DoaDzikirView() {
               <button
                 type="button"
                 onClick={resetTasbih}
-                className="px-3 py-1.5 rounded-lg bg-red-50 text-red-700 dark:bg-red-950/50 dark:text-red-300 border border-red-200 dark:border-red-900 font-semibold hover:bg-red-100 transition-colors cursor-pointer"
+                className="px-3 py-1.5 min-h-[44px] rounded-lg bg-red-50 text-red-700 dark:bg-red-950/50 dark:text-red-300 border border-red-200 dark:border-red-900 font-semibold hover:bg-red-100 transition-colors cursor-pointer"
               >
                 Reset Hitungan
               </button>

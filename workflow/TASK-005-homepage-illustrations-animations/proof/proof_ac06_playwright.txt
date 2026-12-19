@@ -1,0 +1,28 @@
+$ playwright test
+[WebServer] $ next start -p "3100"
+
+Running 21 tests using 1 worker
+
+  ok  1 [chromium] › e2e\header-ui-polish.spec.ts:15:3 › TASK-004: Header Navigation & Theme Switcher UI Polish E2E › AC-01 & AC-03: Desktop header stays single-row, zero-wrap, zero-overflow across 1024/1280/1440 (regular & Ramadhan) (7.1s)
+  ok  2 [chromium] › e2e\header-ui-polish.spec.ts:192:3 › TASK-004: Header Navigation & Theme Switcher UI Polish E2E › AC-04: Desktop SVG ThemeSwitcher toggles Light/Dark cleanly and captures visual proof (2.2s)
+  ok  3 [chromium] › e2e\header-ui-polish.spec.ts:243:3 › TASK-004: Header Navigation & Theme Switcher UI Polish E2E › AC-02: Desktop Lainnya disclosure dropdown semantics, Escape/outside-click dismiss, and /zakat active state (2.4s)
+  ok  4 [chromium] › e2e\header-ui-polish.spec.ts:307:3 › TASK-004: Header Navigation & Theme Switcher UI Polish E2E › AC-05: Mobile drawer navigation, 44px touch targets, SVG ThemeSwitcher, and Escape dismissal (1.6s)
+  ok  5 [chromium] › e2e\homepage-illustrations.spec.ts:44:3 › TASK-005: Homepage Supportive Illustrations & Calm Animations E2E › AC-01: Regular homepage renders all bespoke SVG illustrations with a11y attributes, zero inline styles, and Light/Dark visual proof (2.7s)
+  ok  6 [chromium] › e2e\homepage-illustrations.spec.ts:117:3 › TASK-005: Homepage Supportive Illustrations & Calm Animations E2E › AC-02: PrayerProgressArc dynamically advances step classes (0..5), animates calmly, and persists in localStorage (3.7s)
+  ok  7 [chromium] › e2e\homepage-illustrations.spec.ts:188:3 › TASK-005: Homepage Supportive Illustrations & Calm Animations E2E › AC-03: Reduced-motion disables entrance & ambient animations with immediate full visibility (Regular & Ramadhan) (1.3s)
+  ok  8 [chromium] › e2e\homepage-illustrations.spec.ts:244:3 › TASK-005: Homepage Supportive Illustrations & Calm Animations E2E › AC-04: Regular vs Ramadhan visual mode separation, zero string leakage, and Ramadhan visual proof (3.3s)
+  ok  9 [chromium] › e2e\homepage-illustrations.spec.ts:314:3 › TASK-005: Homepage Supportive Illustrations & Calm Animations E2E › AC-05: Zero horizontal overflow across 390/768/1280/1440, >=44px touch targets, zero console/page errors, and mobile visual proof (3.9s)
+  ok 10 [chromium] › e2e\quran-nu-alignment-theme.spec.ts:4:3 › TASK-003: Al-Qur'an NU Online Alignment & Theme Switcher E2E › AC-01: Directory tabs (Surah, Juz, Urutan Turun) and Sort toggle (1.2s)
+  ok 11 [chromium] › e2e\quran-nu-alignment-theme.spec.ts:35:3 › TASK-003: Al-Qur'an NU Online Alignment & Theme Switcher E2E › AC-02: Smart coordinate search (2:255) and Popular Surah pills (959ms)
+  ok 12 [chromium] › e2e\quran-nu-alignment-theme.spec.ts:53:3 › TASK-003: Al-Qur'an NU Online Alignment & Theme Switcher E2E › AC-03 & AC-04: Reader Sticky Bar, full verses, and tafsir toggle (1.7s)
+  ok 13 [chromium] › e2e\quran-nu-alignment-theme.spec.ts:80:3 › TASK-003: Al-Qur'an NU Online Alignment & Theme Switcher E2E › AC-05: Global Theme Switcher toggles dark and light mode (1.4s)
+  ok 14 [chromium] › e2e\saku-muslim.spec.ts:4:3 › Saku Muslim - Comprehensive E2E Verification Suite › 1. Beranda: Brand title, countdown, Ramadhan tracker & du'a tabs (1.3s)
+  ok 15 [chromium] › e2e\saku-muslim.spec.ts:30:3 › Saku Muslim - Comprehensive E2E Verification Suite › 2. Jadwal Sholat: Prayer schedule table and checklist toggle (838ms)
+  ok 16 [chromium] › e2e\saku-muslim.spec.ts:48:3 › Saku Muslim - Comprehensive E2E Verification Suite › 3. Al-Qur'an: Directory, search filter, and Surah Al-Fatihah reader (1.3s)
+  ok 17 [chromium] › e2e\saku-muslim.spec.ts:67:3 › Saku Muslim - Comprehensive E2E Verification Suite › 4. Kiblat: Compass direction and city switcher (819ms)
+  ok 18 [chromium] › e2e\saku-muslim.spec.ts:82:3 › Saku Muslim - Comprehensive E2E Verification Suite › 5. Doa & Dzikir: Digital Tasbih increment, reset, and audio safety (924ms)
+  ok 19 [chromium] › e2e\saku-muslim.spec.ts:112:3 › Saku Muslim - Comprehensive E2E Verification Suite › 6. 99 Asmaul Husna: Search, modal open, and Escape key close (842ms)
+  ok 20 [chromium] › e2e\saku-muslim.spec.ts:131:3 › Saku Muslim - Comprehensive E2E Verification Suite › 7. Kalkulator Zakat: Calculation reactivity and input sanitization (638ms)
+  ok 21 [chromium] › e2e\saku-muslim.spec.ts:143:3 › Saku Muslim - Comprehensive E2E Verification Suite › 8. Kalender Hijriah: Calendar grid and Islamic holidays (676ms)
+
+  21 passed (44.1s)

@@ -107,17 +107,17 @@ flowchart TD
 
 | Kategori | Teknologi | Deskripsi |
 |---|---|---|
-| **Framework** | [Next.js 16.3.6](https://nextjs.org/) | App Router, React Server Components (RSC), Metadata API |
-| **UI Library** | [React 19.3.0](https://react.dev/) | React terbaru dengan arsitektur aksi server dan hooks modern |
+| **Framework** | [Next.js 16.5.3](https://nextjs.org/) | App Router, React Server Components (RSC), Metadata API |
+| **UI Library** | [React 19.3.1](https://react.dev/) | React terbaru dengan arsitektur aksi server dan hooks modern |
 | **Language** | [TypeScript 6.0.3](https://www.typescriptlang.org/) | Strict Type Safety, tanpa `any` liar |
-| **Styling** | [Tailwind CSS v4.3.3](https://tailwindcss.com/) | CSS Variables `@theme inline`, dark mode class-based, ultra-fast engine |
-| **PWA** | [Serwist v9.5.13](https://serwist.pages.dev/) | Service Worker modern untuk Next.js dengan dukungan cache luring (*offline*) |
+| **Styling** | [Tailwind CSS v4.3.5](https://tailwindcss.com/) | CSS Variables `@theme inline`, dark mode class-based, ultra-fast engine |
+| **PWA** | [Serwist v9.6.0](https://serwist.pages.dev/) | Service Worker modern untuk Next.js dengan dukungan cache luring (*offline*) |
 | **Theme** | [next-themes v0.4.6](https://github.com/pacocoursey/next-themes) | Pengalih tema Dark 🌙, Light ☀️, dan System 💻 bebas FOUC |
 | **ID Security** | [Sqids v0.3.0](https://sqids.org/) & Node.js Crypto | Penyamaran ID database dan enkripsi kriptografis autentikasi AES-256-GCM |
-| **Unit Testing** | [Vitest v5.0.5](https://vitest.dev/) | Framework testing cepat berbasis ESM untuk verifikasi logika dan utilitas |
-| **E2E Testing** | [Playwright v1.64.1](https://playwright.dev/) | Otomasi pengujian peramban lintas rute dan interaksi antarmuka |
+| **Unit Testing** | [Vitest v5.1.2](https://vitest.dev/) | Framework testing cepat berbasis ESM untuk verifikasi logika dan utilitas |
+| **E2E Testing** | [Playwright v1.66.1](https://playwright.dev/) | Otomasi pengujian peramban lintas rute dan interaksi antarmuka |
 | **Linter** | [ESLint v9.39.5](https://eslint.org/) | Standar kualitas kode Next.js tanpa kompromi lint warning |
-| **Package Manager** | [Bun v1.4.2](https://bun.sh/) | Eksekusi cepat untuk manajemen paket, skrip, dan pengujian |
+| **Package Manager** | [Bun v1.4.4](https://bun.sh/) | Eksekusi cepat untuk manajemen paket, skrip, dan pengujian |
 
 ---
 

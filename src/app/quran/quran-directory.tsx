@@ -5,6 +5,12 @@ import Link from "next/link";
 import { QURAN_SURAHS, SurahMeta } from "@/data/quran-surahs";
 import { QURAN_JUZ_LIST, JuzItem } from "@/data/quran-juz";
 import { AudioPlayer } from "@/components/shared/audio-player";
+import {
+  HeroGeometricGrid,
+  QuickMenuCornerAccent,
+  VerseDividerRule,
+} from "@/components/shared/home-illustrations";
+import { MushafBannerIllustration } from "@/components/shared/menu-illustrations";
 
 type TabMode = "surah" | "juz" | "nuzul";
 type FilterType = "all" | "Makkiyah" | "Madaniyah";
@@ -141,7 +147,10 @@ export function QuranDirectory() {
   return (
     <div className="flex flex-col gap-6 sm:gap-8">
       {/* Hero Banner Component (QuranHeroBanner) */}
-      <div className="relative overflow-hidden flex flex-col md:flex-row md:items-center justify-between gap-6 p-6 sm:p-8 lg:p-10 rounded-3xl bg-gradient-to-br from-emerald-900 via-emerald-800 to-teal-950 text-white shadow-xl border border-emerald-700/50">
+      <div className="relative overflow-hidden flex flex-col md:flex-row md:items-center justify-between gap-6 p-6 sm:p-8 lg:p-10 rounded-3xl bg-gradient-to-br from-emerald-900 via-emerald-800 to-teal-950 text-white shadow-xl border border-emerald-700/50 animate-home-enter animate-delay-0">
+        <HeroGeometricGrid className="absolute -right-12 -top-12 z-0 w-56 h-56 sm:w-64 sm:h-64 text-teal-200 opacity-[0.06]" />
+        <MushafBannerIllustration className="hidden sm:block absolute right-6 md:right-12 bottom-0 z-0 w-48 lg:w-60 h-auto text-emerald-200 opacity-[0.09] lg:opacity-[0.12]" />
+
         <div className="relative z-10 flex flex-col gap-1.5 max-w-2xl">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-[11px] font-bold tracking-widest uppercase w-fit">
             <span>Kitab Suci Umat Islam</span>
@@ -159,9 +168,9 @@ export function QuranDirectory() {
         {lastRead && (
           <Link
             href={`/quran/${lastRead.number}#ayah-${lastRead.ayah}`}
-            className="relative z-10 flex items-center gap-3.5 p-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/20 transition-all text-white self-start md:self-auto shadow-md group cursor-pointer"
+            className="relative z-10 flex items-center gap-3.5 p-4 min-h-[44px] rounded-2xl bg-white/10 hover:bg-white/15 border border-white/20 transition-all text-white self-start md:self-auto shadow-md group cursor-pointer"
           >
-            <div className="w-11 h-11 rounded-xl bg-amber-400 text-amber-950 flex items-center justify-center font-bold text-base shadow-xs group-hover:scale-105 transition-transform">
+            <div className="w-11 h-11 rounded-xl bg-amber-400 text-amber-950 flex items-center justify-center font-bold text-base shadow-xs motion-safe:group-hover:scale-105 transition-transform">
               📖
             </div>
             <div className="flex flex-col">
@@ -176,17 +185,17 @@ export function QuranDirectory() {
       </div>
 
       {/* Smart Search Box with Coordinate Detection */}
-      <div className="flex flex-col gap-3">
+      <div className="flex flex-col gap-3 animate-home-enter animate-delay-70">
         <div className="relative w-full">
           <input
             type="text"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Cari surah (misal: Al-Fatihah, Yasin, 18, atau 2:255)..."
-            className="w-full rounded-2xl border border-border bg-card px-4 py-3.5 pl-11 pr-10 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary shadow-xs transition-all"
+            className="w-full rounded-2xl border border-border bg-card px-4 py-3.5 pl-11 pr-12 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary shadow-xs transition-all"
           />
           <svg
-            className="absolute left-4 top-4 h-4 w-4 text-muted-foreground"
+            className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground"
             fill="none"
             viewBox="0 0 24 24"
             stroke="currentColor"
@@ -198,7 +207,7 @@ export function QuranDirectory() {
             <button
               type="button"
               onClick={() => setSearch("")}
-              className="absolute right-4 top-3.5 h-6 w-6 rounded-full flex items-center justify-center text-xs text-muted-foreground hover:text-foreground hover:bg-muted cursor-pointer transition-colors"
+              className="absolute right-1 top-1/2 -translate-y-1/2 min-h-[44px] min-w-[44px] rounded-full flex items-center justify-center text-xs text-muted-foreground hover:text-foreground hover:bg-muted cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               aria-label="Bersihkan pencarian"
             >
               ✕
@@ -224,7 +233,7 @@ export function QuranDirectory() {
                 </span>
               </div>
             </div>
-            <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 dark:text-emerald-300 group-hover:translate-x-1 transition-transform">
+            <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 dark:text-emerald-300 motion-safe:group-hover:translate-x-1 transition-transform">
               Buka Ayat &rarr;
             </span>
           </Link>
@@ -282,7 +291,7 @@ export function QuranDirectory() {
       </div>
 
       {/* Segmented Directory Tabs (NU Online Alignment) & Controls */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-border/80">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-border/80 animate-home-enter animate-delay-140">
         {/* Main 3 Tabs */}
         <div
           role="tablist"
@@ -293,7 +302,7 @@ export function QuranDirectory() {
             role="tab"
             aria-selected={activeTab === "surah"}
             onClick={() => setActiveTab("surah")}
-            className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+            className={`px-4 py-1.5 min-h-[44px] rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer ${
               activeTab === "surah"
                 ? "bg-card text-foreground shadow-xs"
                 : "text-muted-foreground hover:text-foreground"
@@ -307,7 +316,7 @@ export function QuranDirectory() {
             role="tab"
             aria-selected={activeTab === "juz"}
             onClick={() => setActiveTab("juz")}
-            className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+            className={`px-4 py-1.5 min-h-[44px] rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer ${
               activeTab === "juz"
                 ? "bg-card text-foreground shadow-xs"
                 : "text-muted-foreground hover:text-foreground"
@@ -321,7 +330,7 @@ export function QuranDirectory() {
             role="tab"
             aria-selected={activeTab === "nuzul"}
             onClick={() => setActiveTab("nuzul")}
-            className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+            className={`px-4 py-1.5 min-h-[44px] rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer ${
               activeTab === "nuzul"
                 ? "bg-card text-foreground shadow-xs"
                 : "text-muted-foreground hover:text-foreground"
@@ -361,7 +370,7 @@ export function QuranDirectory() {
               <button
                 type="button"
                 onClick={toggleSort}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-border bg-card text-xs font-semibold text-foreground hover:bg-muted transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[44px] rounded-xl border border-border bg-card text-xs font-semibold text-foreground hover:bg-muted transition-colors cursor-pointer"
                 title="Ubah Urutan Tampilan"
               >
                 <span>{sortLabel}</span>
@@ -384,11 +393,12 @@ export function QuranDirectory() {
             return (
               <div
                 key={surah.number}
-                className="flex items-center justify-between p-4 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md transition-all group"
+                className="relative overflow-hidden flex items-center justify-between p-4 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md motion-safe:hover:-translate-y-0.5 transition-all group"
               >
+                <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-12 h-12 text-primary opacity-[0.03] group-hover:opacity-[0.09] dark:opacity-[0.05] dark:group-hover:opacity-[0.11] transition-opacity duration-200" />
                 <Link
                   href={`/quran/${surah.number}`}
-                  className="flex items-center gap-3.5 flex-1 min-w-0"
+                  className="relative z-10 flex items-center gap-3.5 flex-1 min-w-0"
                 >
                   <div className="w-11 h-11 rounded-xl bg-secondary text-secondary-foreground font-bold text-xs flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-primary-foreground transition-colors shadow-2xs">
                     {surah.number}
@@ -406,7 +416,7 @@ export function QuranDirectory() {
                   </div>
                 </Link>
 
-                <div className="flex items-center gap-2.5 shrink-0 pl-2">
+                <div className="relative z-10 flex items-center gap-2.5 shrink-0 pl-2">
                   <span className="font-arabic text-xl sm:text-2xl font-bold text-foreground group-hover:text-primary transition-colors pr-1" dir="rtl">
                     {surah.nameArabic}
                   </span>
@@ -441,9 +451,10 @@ export function QuranDirectory() {
           {filteredJuzList.map((juz: JuzItem) => (
             <div
               key={juz.juzNumber}
-              className="flex flex-col p-5 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md transition-all gap-3.5 group"
+              className="relative overflow-hidden flex flex-col p-5 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md motion-safe:hover:-translate-y-0.5 transition-all gap-3.5 group"
             >
-              <div className="flex items-center justify-between">
+              <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-12 h-12 text-primary opacity-[0.03] group-hover:opacity-[0.09] dark:opacity-[0.05] dark:group-hover:opacity-[0.11] transition-opacity duration-200" />
+              <div className="relative z-10 flex items-center justify-between">
                 <span className="px-3 py-1 rounded-lg bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 font-extrabold text-xs tracking-wider uppercase">
                   {juz.name}
                 </span>
@@ -452,7 +463,7 @@ export function QuranDirectory() {
                 </span>
               </div>
 
-              <div className="flex flex-col gap-1">
+              <div className="relative z-10 flex flex-col gap-1">
                 <span className="text-sm font-bold text-foreground group-hover:text-primary transition-colors">
                   QS. {juz.startSurahName}: {juz.startAyah} – QS. {juz.endSurahName}: {juz.endAyah}
                 </span>
@@ -463,7 +474,7 @@ export function QuranDirectory() {
 
               <Link
                 href={`/quran/${juz.startSurahNumber}#ayah-${juz.startAyah}`}
-                className="inline-flex items-center justify-center gap-2 w-full py-2 px-3 rounded-xl bg-secondary hover:bg-primary hover:text-primary-foreground text-secondary-foreground text-xs font-bold transition-all cursor-pointer mt-1"
+                className="relative z-10 inline-flex items-center justify-center gap-2 w-full py-2 min-h-[44px] px-3 rounded-xl bg-secondary hover:bg-primary hover:text-primary-foreground text-secondary-foreground text-xs font-bold transition-all cursor-pointer mt-1"
               >
                 <span>Buka {juz.name}</span>
                 <span>&rarr;</span>
@@ -480,9 +491,10 @@ export function QuranDirectory() {
             <Link
               key={surah.number}
               href={`/quran/${surah.number}`}
-              className="flex items-center justify-between p-4 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md transition-all group cursor-pointer"
+              className="relative overflow-hidden flex items-center justify-between p-4 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md motion-safe:hover:-translate-y-0.5 transition-all group cursor-pointer"
             >
-              <div className="flex items-center gap-3.5 flex-1 min-w-0">
+              <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-12 h-12 text-primary opacity-[0.03] group-hover:opacity-[0.09] dark:opacity-[0.05] dark:group-hover:opacity-[0.11] transition-opacity duration-200" />
+              <div className="relative z-10 flex items-center gap-3.5 flex-1 min-w-0">
                 <div className="w-11 h-11 rounded-xl bg-amber-100 text-amber-900 dark:bg-amber-950/80 dark:text-amber-300 font-extrabold text-xs flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-primary-foreground transition-colors shadow-2xs">
                   #{surah.revelationOrder}
                 </div>
@@ -512,7 +524,7 @@ export function QuranDirectory() {
                 </div>
               </div>
 
-              <div className="shrink-0 pl-2">
+              <div className="relative z-10 shrink-0 pl-2">
                 <span className="font-arabic text-xl sm:text-2xl font-bold text-foreground group-hover:text-primary transition-colors" dir="rtl">
                   {surah.nameArabic}
                 </span>
@@ -527,6 +539,7 @@ export function QuranDirectory() {
         (activeTab === "juz" && filteredJuzList.length === 0) ||
         (activeTab === "nuzul" && nuzulSurahs.length === 0)) && (
         <div className="text-center py-12 p-6 rounded-3xl border border-dashed border-border text-muted-foreground">
+          <VerseDividerRule className="w-40 h-3.5 mx-auto mb-2 text-muted-foreground/40" />
           <p className="text-sm">Tidak ditemukan hasil dengan kata kunci &quot;{search}&quot;.</p>
         </div>
       )}

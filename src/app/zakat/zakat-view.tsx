@@ -8,6 +8,12 @@ import {
   DEFAULT_GOLD_PRICE_PER_GRAM,
   DEFAULT_RICE_PRICE_PER_KG,
 } from "@/lib/zakat-calculator";
+import {
+  HeroGeometricGrid,
+  QuickMenuCornerAccent,
+  QuickMenuHeaderAccent,
+} from "@/components/shared/home-illustrations";
+import { ZakatScalesBackdrop } from "@/components/shared/menu-illustrations";
 
 export function ZakatView() {
   const [activeTab, setActiveTab] = useState<"income" | "maal" | "fitrah">("income");
@@ -56,8 +62,11 @@ export function ZakatView() {
   return (
     <div className="flex flex-col gap-6 max-w-4xl mx-auto">
       {/* Header Banner */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-emerald-800 to-teal-900 text-white shadow-lg">
-        <div className="flex flex-col gap-1 max-w-xl">
+      <div className="relative overflow-hidden flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-emerald-800 to-teal-900 text-white shadow-lg animate-home-enter animate-delay-0">
+        <HeroGeometricGrid className="absolute -left-10 -top-10 z-0 w-44 h-44 text-teal-200 opacity-[0.05]" />
+        <ZakatScalesBackdrop className="absolute right-2 sm:right-6 bottom-0 z-0 w-44 sm:w-56 h-auto text-emerald-200 opacity-[0.09] sm:opacity-[0.12]" />
+
+        <div className="relative z-10 flex flex-col gap-1 max-w-xl">
           <span className="text-xs uppercase tracking-wider text-emerald-300 font-semibold">
             Rukun Islam Ketiga
           </span>
@@ -70,7 +79,7 @@ export function ZakatView() {
         </div>
 
         {/* Current Gold Standard Pill */}
-        <div className="flex flex-col bg-white/10 p-3.5 rounded-2xl border border-white/20 self-start md:self-auto text-xs">
+        <div className="relative z-10 flex flex-col bg-white/10 p-3.5 rounded-2xl border border-white/20 self-start md:self-auto text-xs">
           <span className="text-emerald-200">Acuan Nisab Emas (85g):</span>
           <span className="font-bold font-mono text-sm text-amber-300">
             {formatRp(85 * goldPrice)}
@@ -82,7 +91,7 @@ export function ZakatView() {
       </div>
 
       {/* Tabs Selector */}
-      <div className="flex items-center gap-1.5 p-1 rounded-2xl bg-muted/60 border border-border">
+      <div className="flex items-center gap-1.5 p-1 rounded-2xl bg-muted/60 border border-border animate-home-enter animate-delay-70">
         {[
           { id: "income", label: "💼 Zakat Penghasilan" },
           { id: "maal", label: "💰 Zakat Maal & Emas" },
@@ -92,7 +101,7 @@ export function ZakatView() {
             key={tab.id}
             type="button"
             onClick={() => setActiveTab(tab.id as typeof activeTab)}
-            className={`flex-1 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+            className={`flex-1 py-2.5 min-h-[44px] rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
               activeTab === tab.id
                 ? "bg-card text-foreground shadow-sm"
                 : "text-muted-foreground hover:text-foreground"
@@ -105,7 +114,7 @@ export function ZakatView() {
 
       {/* Tab 1: Zakat Penghasilan */}
       {activeTab === "income" && (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div key="income" className="grid grid-cols-1 md:grid-cols-2 gap-6 animate-home-enter">
           {/* Inputs Card */}
           <div className="flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm gap-4">
             <h3 className="font-bold text-base text-foreground border-b border-border pb-3">
@@ -117,12 +126,12 @@ export function ZakatView() {
                 Gaji / Penghasilan Pokok per Bulan:
               </label>
               <div className="relative">
-                <span className="absolute left-3 top-2.5 text-xs text-muted-foreground font-semibold">Rp</span>
+                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs text-muted-foreground font-semibold">Rp</span>
                 <input
                   type="number"
                   value={monthlyIncome}
                   onChange={(e) => setMonthlyIncome(Math.max(0, parseInt(e.target.value) || 0))}
-                  className="w-full rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
@@ -132,12 +141,12 @@ export function ZakatView() {
                 Penghasilan Tambahan / Bonus / Tunjangan:
               </label>
               <div className="relative">
-                <span className="absolute left-3 top-2.5 text-xs text-muted-foreground font-semibold">Rp</span>
+                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs text-muted-foreground font-semibold">Rp</span>
                 <input
                   type="number"
                   value={otherIncome}
                   onChange={(e) => setOtherIncome(Math.max(0, parseInt(e.target.value) || 0))}
-                  className="w-full rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
@@ -147,12 +156,12 @@ export function ZakatView() {
                 Pengeluaran Kebutuhan Pokok & Utang Jatuh Tempo:
               </label>
               <div className="relative">
-                <span className="absolute left-3 top-2.5 text-xs text-muted-foreground font-semibold">Rp</span>
+                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs text-muted-foreground font-semibold">Rp</span>
                 <input
                   type="number"
                   value={monthlyExpenses}
                   onChange={(e) => setMonthlyExpenses(Math.max(0, parseInt(e.target.value) || 0))}
-                  className="w-full rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
@@ -162,22 +171,26 @@ export function ZakatView() {
                 Harga Emas per Gram Saat Ini:
               </label>
               <div className="relative">
-                <span className="absolute left-3 top-2.5 text-xs text-muted-foreground font-semibold">Rp</span>
+                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs text-muted-foreground font-semibold">Rp</span>
                 <input
                   type="number"
                   value={goldPrice}
                   onChange={(e) => setGoldPrice(Math.max(100000, parseInt(e.target.value) || DEFAULT_GOLD_PRICE_PER_GRAM))}
-                  className="w-full rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
           </div>
 
           {/* Results Card */}
-          <div className="flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm justify-between">
-            <div className="flex flex-col gap-4">
+          <div className="relative overflow-hidden flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm justify-between">
+            <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-16 h-16 text-primary opacity-[0.04] dark:opacity-[0.06]" />
+            <div className="relative z-10 flex flex-col gap-4">
               <div className="flex items-center justify-between border-b border-border pb-3">
-                <h3 className="font-bold text-base text-foreground">Hasil Hitung Zakat</h3>
+                <div className="flex items-center gap-2">
+                  <QuickMenuHeaderAccent className="w-3.5 h-3.5 text-primary/80 shrink-0" />
+                  <h3 className="font-bold text-base text-foreground">Hasil Hitung Zakat</h3>
+                </div>
                 <span
                   className={`text-xs px-2.5 py-1 rounded-full font-bold ${
                     incomeResult.isObligated
@@ -227,7 +240,7 @@ export function ZakatView() {
 
       {/* Tab 2: Zakat Maal & Emas */}
       {activeTab === "maal" && (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div key="maal" className="grid grid-cols-1 md:grid-cols-2 gap-6 animate-home-enter">
           <div className="flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm gap-4">
             <h3 className="font-bold text-base text-foreground border-b border-border pb-3">
               Rincian Harta Simpanan & Emas (Haul 1 Tahun)
@@ -238,12 +251,12 @@ export function ZakatView() {
                 Total Tabungan, Deposito & Giro (Rp):
               </label>
               <div className="relative">
-                <span className="absolute left-3 top-2.5 text-xs text-muted-foreground font-semibold">Rp</span>
+                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs text-muted-foreground font-semibold">Rp</span>
                 <input
                   type="number"
                   value={savings}
                   onChange={(e) => setSavings(Math.max(0, parseInt(e.target.value) || 0))}
-                  className="w-full rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
@@ -257,9 +270,9 @@ export function ZakatView() {
                   type="number"
                   value={goldGrams}
                   onChange={(e) => setGoldGrams(Math.max(0, parseInt(e.target.value) || 0))}
-                  className="w-full rounded-xl border border-border bg-background px-3 py-2 pr-14 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] rounded-xl border border-border bg-background px-3 py-2 pr-14 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                 />
-                <span className="absolute right-3 top-2.5 text-xs text-muted-foreground font-semibold">gram</span>
+                <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-muted-foreground font-semibold">gram</span>
               </div>
             </div>
 
@@ -268,21 +281,25 @@ export function ZakatView() {
                 Harga Emas per Gram Saat Ini:
               </label>
               <div className="relative">
-                <span className="absolute left-3 top-2.5 text-xs text-muted-foreground font-semibold">Rp</span>
+                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs text-muted-foreground font-semibold">Rp</span>
                 <input
                   type="number"
                   value={goldPrice}
                   onChange={(e) => setGoldPrice(Math.max(100000, parseInt(e.target.value) || DEFAULT_GOLD_PRICE_PER_GRAM))}
-                  className="w-full rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
           </div>
 
-          <div className="flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm justify-between">
-            <div className="flex flex-col gap-4">
+          <div className="relative overflow-hidden flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm justify-between">
+            <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-16 h-16 text-primary opacity-[0.04] dark:opacity-[0.06]" />
+            <div className="relative z-10 flex flex-col gap-4">
               <div className="flex items-center justify-between border-b border-border pb-3">
-                <h3 className="font-bold text-base text-foreground">Hasil Hitung Zakat Maal</h3>
+                <div className="flex items-center gap-2">
+                  <QuickMenuHeaderAccent className="w-3.5 h-3.5 text-primary/80 shrink-0" />
+                  <h3 className="font-bold text-base text-foreground">Hasil Hitung Zakat Maal</h3>
+                </div>
                 <span
                   className={`text-xs px-2.5 py-1 rounded-full font-bold ${
                     maalResult.isObligated
@@ -331,7 +348,7 @@ export function ZakatView() {
 
       {/* Tab 3: Zakat Fitrah */}
       {activeTab === "fitrah" && (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div key="fitrah" className="grid grid-cols-1 md:grid-cols-2 gap-6 animate-home-enter">
           <div className="flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm gap-4">
             <h3 className="font-bold text-base text-foreground border-b border-border pb-3">
               Keluarga & Nilai Beras
@@ -346,7 +363,7 @@ export function ZakatView() {
                 min="1"
                 value={familyMembers}
                 onChange={(e) => setFamilyMembers(Math.max(1, parseInt(e.target.value) || 1))}
-                className="w-full rounded-xl border border-border bg-background px-3 py-2 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+                className="w-full min-h-[44px] rounded-xl border border-border bg-background px-3 py-2 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
               />
             </div>
 
@@ -355,22 +372,26 @@ export function ZakatView() {
                 Harga Beras yang Dikonsumsi per Kg (Rp):
               </label>
               <div className="relative">
-                <span className="absolute left-3 top-2.5 text-xs text-muted-foreground font-semibold">Rp</span>
+                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs text-muted-foreground font-semibold">Rp</span>
                 <input
                   type="number"
                   value={ricePrice}
                   onChange={(e) => setRicePrice(Math.max(1000, parseInt(e.target.value) || DEFAULT_RICE_PRICE_PER_KG))}
-                  className="w-full rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] rounded-xl border border-border bg-background px-3 py-2 pl-9 text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
           </div>
 
-          <div className="flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm justify-between">
-            <div className="flex flex-col gap-4">
-              <h3 className="font-bold text-base text-foreground border-b border-border pb-3">
-                Kewajiban Zakat Fitrah
-              </h3>
+          <div className="relative overflow-hidden flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm justify-between">
+            <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-16 h-16 text-primary opacity-[0.04] dark:opacity-[0.06]" />
+            <div className="relative z-10 flex flex-col gap-4">
+              <div className="flex items-center gap-2 border-b border-border pb-3">
+                <QuickMenuHeaderAccent className="w-3.5 h-3.5 text-primary/80 shrink-0" />
+                <h3 className="font-bold text-base text-foreground">
+                  Kewajiban Zakat Fitrah
+                </h3>
+              </div>
 
               <div className="flex flex-col gap-2.5 text-xs">
                 <div className="flex justify-between py-1 border-b border-border/40">

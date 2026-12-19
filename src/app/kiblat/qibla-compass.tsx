@@ -6,6 +6,12 @@ import {
   calculateQiblaDirection,
   calculateDistanceToKaaba,
 } from "@/lib/prayer-calculator";
+import { QuickMenuCornerAccent } from "@/components/shared/home-illustrations";
+import {
+  KaabaGeometricAccent,
+  QiblaAlignmentHalo,
+  QiblaDialOrnament,
+} from "@/components/shared/menu-illustrations";
 
 export function QiblaCompass() {
   const [selectedCity, setSelectedCity] = useState<CityLocation>(INDONESIA_CITIES[0]);
@@ -119,8 +125,9 @@ export function QiblaCompass() {
   return (
     <div className="flex flex-col gap-8 max-w-3xl mx-auto">
       {/* Header Info */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 sm:p-8 rounded-3xl border border-border bg-card shadow-sm">
-        <div className="flex flex-col gap-1">
+      <div className="relative overflow-hidden flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 sm:p-8 rounded-3xl border border-border bg-card shadow-sm animate-home-enter animate-delay-0">
+        <KaabaGeometricAccent className="absolute -right-6 -bottom-8 z-0 w-36 h-36 sm:w-44 sm:h-44 text-emerald-700 opacity-[0.06] dark:text-emerald-300 dark:opacity-[0.09]" />
+        <div className="relative z-10 flex flex-col gap-1">
           <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary">
             <span>Arah Ka&apos;bah Makkah</span>
             <span>•</span>
@@ -135,12 +142,12 @@ export function QiblaCompass() {
         </div>
 
         {/* City / GPS Picker */}
-        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+        <div className="relative z-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
           <select
             aria-label="Pilih Kota untuk Kiblat"
             value={isUsingGps ? "gps" : selectedCity.id}
             onChange={(e) => handleCityChange(e.target.value)}
-            className="rounded-xl border border-border bg-background px-3 py-2 text-xs sm:text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer"
+            className="rounded-xl border border-border bg-background px-3 py-2 min-h-[44px] text-xs sm:text-sm font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer"
           >
             {isUsingGps && <option value="gps">📍 Lokasi GPS Saya</option>}
             {INDONESIA_CITIES.map((c) => (
@@ -153,7 +160,7 @@ export function QiblaCompass() {
           <button
             type="button"
             onClick={handleGetLocation}
-            className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-secondary text-secondary-foreground text-xs font-semibold hover:bg-secondary/80 transition-colors cursor-pointer"
+            className="inline-flex items-center justify-center gap-1.5 px-3 py-2 min-h-[44px] rounded-xl bg-secondary text-secondary-foreground text-xs font-semibold hover:bg-secondary/80 transition-colors cursor-pointer"
           >
             <svg className="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -189,11 +196,11 @@ export function QiblaCompass() {
       )}
 
       {/* Main Interactive Compass Graphic */}
-      <div className="flex flex-col items-center justify-center p-8 sm:p-12 rounded-3xl border border-border bg-gradient-to-b from-card via-card to-muted/30 shadow-md">
+      <div className="relative overflow-hidden flex flex-col items-center justify-center p-6 sm:p-12 rounded-3xl border border-border bg-gradient-to-b from-card via-card to-muted/30 shadow-md animate-home-enter animate-delay-70">
         {/* Facing Status Banner */}
-        <div className="mb-8">
+        <div className="relative z-10 mb-8" data-qibla-aligned={isFacingQibla ? "true" : "false"}>
           {isFacingQibla ? (
-            <div className="flex items-center gap-2 px-5 py-2 rounded-full bg-emerald-500 text-white font-bold text-sm shadow-md animate-bounce">
+            <div className="flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald-600 dark:bg-emerald-500 text-white font-bold text-sm shadow-md ring-2 ring-emerald-400/40 motion-safe:animate-qibla-settle">
               <span>🕋</span>
               <span>Anda Tepat Menghadap Kiblat!</span>
             </div>
@@ -205,9 +212,18 @@ export function QiblaCompass() {
         </div>
 
         {/* The Compass Dial */}
-        <div className="relative w-64 h-64 sm:w-80 sm:h-80 flex items-center justify-center select-none">
+        <div
+          className="relative z-10 w-64 h-64 sm:w-80 sm:h-80 flex items-center justify-center select-none"
+          data-qibla-aligned={isFacingQibla ? "true" : "false"}
+        >
+          <QiblaAlignmentHalo
+            aligned={isFacingQibla}
+            className="absolute -inset-3 sm:-inset-4 z-0 w-[calc(100%+1.5rem)] h-[calc(100%+1.5rem)] sm:w-[calc(100%+2rem)] sm:h-[calc(100%+2rem)]"
+          />
+
           {/* Outer Ring */}
           <div className="absolute inset-0 rounded-full border-4 border-border bg-card/60 backdrop-blur-sm shadow-inner flex items-center justify-center">
+            <QiblaDialOrnament className="absolute inset-8 sm:inset-10 z-0 w-[calc(100%-4rem)] h-[calc(100%-4rem)] sm:w-[calc(100%-5rem)] sm:h-[calc(100%-5rem)] text-emerald-700/20 dark:text-emerald-300/20" />
             {/* Degree ticks */}
             {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => (
               <div
@@ -265,7 +281,7 @@ export function QiblaCompass() {
         </div>
 
         {/* Stats Row */}
-        <div className="grid grid-cols-2 gap-4 w-full mt-10 pt-6 border-t border-border">
+        <div className="relative z-10 grid grid-cols-2 gap-4 w-full mt-10 pt-6 border-t border-border">
           <div className="flex flex-col items-center justify-center p-3.5 rounded-2xl bg-muted/40 text-center">
             <span className="text-xs text-muted-foreground">Sudut Derajat Kiblat</span>
             <span className="text-2xl font-black font-mono text-foreground mt-0.5">
@@ -285,13 +301,13 @@ export function QiblaCompass() {
 
         {/* Manual heading adjustment slider if sensor not available */}
         {!sensorAvailable && (
-          <div className="w-full mt-6 pt-4 border-t border-border flex flex-col gap-2">
+          <div className="relative z-10 w-full mt-6 pt-4 border-t border-border flex flex-col gap-2">
             <div className="flex items-center justify-between text-xs text-muted-foreground">
               <span>Orientasi Perangkat Manual (Rotasi: {manualHeading}°):</span>
               <button
                 type="button"
                 onClick={() => setManualHeading(Math.round(qiblaAngle))}
-                className="text-primary font-semibold hover:underline cursor-pointer"
+                className="text-primary font-semibold hover:underline cursor-pointer min-h-[44px] inline-flex items-center px-2"
               >
                 Arahkan ke Kiblat
               </button>
@@ -309,25 +325,31 @@ export function QiblaCompass() {
       </div>
 
       {/* Guidance Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div className="p-5 rounded-2xl border border-border bg-card">
-          <h4 className="font-semibold text-sm text-foreground flex items-center gap-2">
-            <span>🧭</span>
-            <span>Cara Kalibrasi Kompas</span>
-          </h4>
-          <p className="text-xs text-muted-foreground mt-2 leading-relaxed">
-            Pegang ponsel secara mendatar dan gerakkan dalam pola angka delapan (8) di udara beberapa kali untuk mengkalibrasi sensor magnetometer perangkat Anda.
-          </p>
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 animate-home-enter animate-delay-140">
+        <div className="relative overflow-hidden p-5 rounded-2xl border border-border bg-card">
+          <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-14 h-14 text-primary opacity-[0.04] dark:opacity-[0.06]" />
+          <div className="relative z-10">
+            <h4 className="font-semibold text-sm text-foreground flex items-center gap-2">
+              <span>🧭</span>
+              <span>Cara Kalibrasi Kompas</span>
+            </h4>
+            <p className="text-xs text-muted-foreground mt-2 leading-relaxed">
+              Pegang ponsel secara mendatar dan gerakkan dalam pola angka delapan (8) di udara beberapa kali untuk mengkalibrasi sensor magnetometer perangkat Anda.
+            </p>
+          </div>
         </div>
 
-        <div className="p-5 rounded-2xl border border-border bg-card">
-          <h4 className="font-semibold text-sm text-foreground flex items-center gap-2">
-            <span>🕋</span>
-            <span>Rujukan Hisab Kiblat</span>
-          </h4>
-          <p className="text-xs text-muted-foreground mt-2 leading-relaxed">
-            Perhitungan arah kiblat menggunakan rumus Great Circle (lingkaran besar bola bumi) dengan titik koordinat Ka&apos;bah {KAABA_COORDINATES.latitude}° LU dan {KAABA_COORDINATES.longitude}° BT.
-          </p>
+        <div className="relative overflow-hidden p-5 rounded-2xl border border-border bg-card">
+          <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-14 h-14 text-primary opacity-[0.04] dark:opacity-[0.06]" />
+          <div className="relative z-10">
+            <h4 className="font-semibold text-sm text-foreground flex items-center gap-2">
+              <span>🕋</span>
+              <span>Rujukan Hisab Kiblat</span>
+            </h4>
+            <p className="text-xs text-muted-foreground mt-2 leading-relaxed">
+              Perhitungan arah kiblat menggunakan rumus Great Circle (lingkaran besar bola bumi) dengan titik koordinat Ka&apos;bah {KAABA_COORDINATES.latitude}° LU dan {KAABA_COORDINATES.longitude}° BT.
+            </p>
+          </div>
         </div>
       </div>
     </div>

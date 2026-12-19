@@ -3,6 +3,14 @@
 import { useState, useEffect } from "react";
 import { ASMAUL_HUSNA, AsmaulHusnaItem } from "@/data/asmaul-husna";
 import { AudioPlayer } from "@/components/shared/audio-player";
+import {
+  QuickMenuCornerAccent,
+  VerseDividerRule,
+} from "@/components/shared/home-illustrations";
+import {
+  AsmaulRosetteBackdrop,
+  ModalMedallionFrame,
+} from "@/components/shared/menu-illustrations";
 
 export function NamesView() {
   const [search, setSearch] = useState("");
@@ -33,8 +41,10 @@ export function NamesView() {
   return (
     <div className="flex flex-col gap-6">
       {/* Header Banner */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-emerald-800 to-teal-900 text-white shadow-lg">
-        <div className="flex flex-col gap-1 max-w-xl">
+      <div className="relative overflow-hidden flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-emerald-800 to-teal-900 text-white shadow-lg animate-home-enter animate-delay-0">
+        <AsmaulRosetteBackdrop className="absolute -right-8 -top-8 sm:right-4 sm:-top-10 z-0 w-48 h-48 sm:w-60 sm:h-60 text-emerald-200 opacity-[0.08] sm:opacity-[0.12]" />
+
+        <div className="relative z-10 flex flex-col gap-1 max-w-xl">
           <span className="text-xs uppercase tracking-wider text-emerald-300 font-semibold">
             Nama-Nama Terindah Allah SWT
           </span>
@@ -55,7 +65,7 @@ export function NamesView() {
               url: "https://www.islamcan.com/audio/99-names/99-names-of-allah.mp3",
             })
           }
-          className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-amber-950 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow transition-all cursor-pointer self-start md:self-auto"
+          className="relative z-10 inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-amber-950 font-bold text-xs sm:text-sm px-5 py-2.5 min-h-[44px] rounded-xl shadow transition-all active:scale-[0.98] cursor-pointer self-start md:self-auto"
         >
           <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
             <path d="M8 5v14l11-7z" />
@@ -71,10 +81,10 @@ export function NamesView() {
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder="Cari nama Allah (misal: Ar-Rahman, Al-Malik, 1)..."
-          className="w-full rounded-xl border border-border bg-card px-4 py-2.5 pl-10 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-primary shadow-sm"
+          className="w-full min-h-[44px] rounded-xl border border-border bg-card px-4 py-2.5 pl-10 pr-11 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-primary shadow-sm"
         />
         <svg
-          className="absolute left-3 top-3 h-4 w-4 text-muted-foreground"
+          className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground"
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
@@ -86,7 +96,8 @@ export function NamesView() {
           <button
             type="button"
             onClick={() => setSearch("")}
-            className="absolute right-3 top-3 text-xs text-muted-foreground hover:text-foreground cursor-pointer"
+            aria-label="Bersihkan pencarian"
+            className="absolute right-0 top-1/2 -translate-y-1/2 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl text-xs text-muted-foreground hover:text-foreground cursor-pointer"
           >
             ✕
           </button>
@@ -94,26 +105,27 @@ export function NamesView() {
       </div>
 
       {/* 99 Names Grid */}
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3.5">
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3.5 animate-home-enter animate-delay-70">
         {filteredNames.map((name) => (
           <button
             key={name.number}
             type="button"
             onClick={() => setSelectedName(name)}
-            className="flex flex-col items-center justify-between p-4 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md transition-all text-center cursor-pointer group"
+            className="relative overflow-hidden flex flex-col items-center justify-between p-4 rounded-2xl border border-border bg-card hover:border-primary/50 hover:shadow-md transition-all text-center cursor-pointer group"
           >
+            <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-10 h-10 text-primary opacity-[0.03] group-hover:opacity-[0.10] dark:opacity-[0.05] dark:group-hover:opacity-[0.12] transition-opacity duration-200" />
             {/* Number medallion */}
-            <div className="w-7 h-7 rounded-lg bg-secondary text-secondary-foreground text-[11px] font-bold flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
+            <div className="relative z-10 w-7 h-7 rounded-lg bg-secondary text-secondary-foreground text-[11px] font-bold flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
               {name.number}
             </div>
 
             {/* Arabic Script */}
-            <span className="font-arabic text-2xl font-bold text-foreground my-3 group-hover:scale-105 transition-transform" dir="rtl">
+            <span className="relative z-10 font-arabic text-2xl font-bold text-foreground my-3 motion-safe:group-hover:scale-[1.03] transition-transform" dir="rtl">
               {name.arabic}
             </span>
 
             {/* Latin Name & Meaning */}
-            <div className="flex flex-col">
+            <div className="relative z-10 flex flex-col">
               <span className="font-bold text-xs text-foreground group-hover:text-primary transition-colors">
                 {name.latin}
               </span>
@@ -138,50 +150,54 @@ export function NamesView() {
             role="dialog"
             aria-modal="true"
             aria-labelledby="modal-title"
-            className="relative w-full max-w-md rounded-3xl border border-border bg-card p-6 shadow-2xl text-foreground flex flex-col items-center text-center"
+            className="relative overflow-hidden w-full max-w-md rounded-3xl border border-border bg-card p-6 shadow-2xl text-foreground flex flex-col items-center text-center"
           >
+            <ModalMedallionFrame className="absolute top-6 left-1/2 -translate-x-1/2 z-0 w-44 h-44 text-emerald-700 opacity-[0.06] dark:text-emerald-300 dark:opacity-[0.09]" />
+
             {/* Close Button */}
             <button
               type="button"
               onClick={() => setSelectedName(null)}
               aria-label="Tutup Dialog Detail Asmaul Husna"
-              className="absolute right-4 top-4 text-muted-foreground hover:text-foreground cursor-pointer p-2 rounded-lg hover:bg-muted min-h-[44px] min-w-[44px] flex items-center justify-center"
+              className="absolute right-4 top-4 z-20 text-muted-foreground hover:text-foreground cursor-pointer p-2 rounded-lg hover:bg-muted min-h-[44px] min-w-[44px] flex items-center justify-center"
             >
               ✕
             </button>
 
             {/* Number */}
-            <div className="w-10 h-10 rounded-2xl bg-secondary text-secondary-foreground font-black text-sm flex items-center justify-center mb-3">
+            <div className="relative z-10 w-10 h-10 rounded-2xl bg-secondary text-secondary-foreground font-black text-sm flex items-center justify-center mb-3">
               #{selectedName.number}
             </div>
 
             {/* Big Arabic Calligraphy */}
-            <span className="font-arabic text-5xl font-black text-primary my-2" dir="rtl">
+            <span className="relative z-10 font-arabic text-5xl font-black text-primary my-2" dir="rtl">
               {selectedName.arabic}
             </span>
 
             {/* Latin Name */}
-            <h3 id="modal-title" className="text-xl font-extrabold text-foreground mt-1">
+            <h3 id="modal-title" className="relative z-10 text-xl font-extrabold text-foreground mt-1">
               {selectedName.latin}
             </h3>
 
             {/* Indonesian Meaning */}
-            <p className="text-sm font-semibold text-emerald-700 dark:text-emerald-300 mt-1">
+            <p className="relative z-10 text-sm font-semibold text-emerald-700 dark:text-emerald-300 mt-1">
               &quot;{selectedName.meaningId}&quot;
             </p>
 
-            <span className="text-xs text-muted-foreground italic mt-0.5">
+            <span className="relative z-10 text-xs text-muted-foreground italic mt-0.5">
               ({selectedName.meaningEn})
             </span>
 
-            <div className="w-full border-t border-border mt-5 pt-4 text-xs text-muted-foreground leading-relaxed">
+            <VerseDividerRule className="relative z-10 w-32 h-3 mx-auto mt-4 mb-1 text-emerald-600/30 dark:text-emerald-400/35" />
+
+            <div className="relative z-10 w-full pt-3 text-xs text-muted-foreground leading-relaxed">
               Memahami dan mengamalkan nama <strong>{selectedName.latin}</strong> mendatangkan ketenangan jiwa, memperkuat keyakinan tauhid, dan menumbuhkan rasa syukur serta pengagungan kepada Allah Subhanahu wa Ta&apos;ala.
             </div>
 
             <button
               type="button"
               onClick={() => setSelectedName(null)}
-              className="mt-6 w-full py-2.5 rounded-xl bg-primary text-primary-foreground font-semibold text-xs hover:opacity-90 transition-opacity cursor-pointer"
+              className="relative z-10 mt-6 w-full py-2.5 min-h-[44px] rounded-xl bg-primary text-primary-foreground font-semibold text-xs hover:opacity-90 transition-opacity cursor-pointer"
             >
               Tutup Penjelasan
             </button>

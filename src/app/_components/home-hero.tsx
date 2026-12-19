@@ -18,6 +18,16 @@ import {
 } from "@/components/shared/ramadhan-ornaments";
 import { RamadhanDuaSuite } from "@/app/_components/ramadhan-dua-suite";
 import { RamadhanWorshipTracker } from "@/app/_components/ramadhan-worship-tracker";
+import {
+  MosqueSkylineBackdrop,
+  CelestialStarAccent,
+  HeroGeometricGrid,
+  VerseOrnamentIllustration,
+  VerseDividerRule,
+  PrayerProgressArc,
+  QuickMenuCornerAccent,
+  QuickMenuHeaderAccent,
+} from "@/components/shared/home-illustrations";
 
 function parseTimeToSeconds(timeStr: string): number {
   const [h, m] = timeStr.split(":").map(Number);
@@ -142,16 +152,18 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
     { name: "Isya", key: "isha", time: schedule.isha },
   ];
 
+  const completedPrayersCount = Object.values(todayPrayerCheck).filter(Boolean).length;
+
   return (
     <div className="w-full flex flex-col gap-8">
       {/* Hero Card Container (Differentiated between Regular and Ramadhan State) */}
       <div
-        className={`relative overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-950 via-emerald-900 to-teal-950 text-white p-6 sm:p-8 lg:p-9 shadow-2xl transition-all ${
+        className={`relative overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-950 via-emerald-900 to-teal-950 text-white p-6 sm:p-8 lg:p-9 shadow-2xl transition-all animate-home-enter animate-delay-0 ${
           isRamadhan ? "border border-amber-400/20" : "border border-emerald-500/20"
         }`}
       >
-        {/* Ornaments rendered ONLY during Ramadhan */}
-        {isRamadhan && (
+        {/* Ornaments rendered ONLY during Ramadhan vs Bespoke Islamic Architecture in Regular Mode */}
+        {isRamadhan ? (
           <>
             {/* Subtle geometric pattern watermark */}
             <ArabesquePattern className="absolute -right-8 -top-8 w-80 h-80 opacity-[0.07] text-amber-300 pointer-events-none select-none" />
@@ -163,6 +175,21 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
                 glowing
               />
             </div>
+          </>
+        ) : (
+          <>
+            {/* Subtle emerald ambient radial halo (CSS-only, opacity breathe) */}
+            <div
+              aria-hidden="true"
+              data-illustration="hero-ambient-halo"
+              className="absolute -right-16 -top-16 z-0 w-64 h-64 sm:w-80 sm:h-80 rounded-full pointer-events-none select-none hero-radial-halo opacity-[0.10] animate-gentle-breathe"
+            />
+            {/* Delicate top-right architectural octagram lattice */}
+            <HeroGeometricGrid className="absolute -right-10 -top-10 z-0 w-48 h-48 sm:w-64 sm:h-64 lg:w-72 lg:h-72 text-teal-200 opacity-[0.05] sm:opacity-[0.06] lg:opacity-[0.07]" />
+            {/* Thin-stroke crescent & 8-point star sky accent */}
+            <CelestialStarAccent className="absolute right-5 top-6 sm:right-10 sm:top-[104px] lg:right-12 lg:top-[108px] z-0 w-10 h-10 sm:w-14 sm:h-14 text-emerald-200/35 sm:text-emerald-200/50 animate-celestial-drift" />
+            {/* Layered mosque architectural skyline silhouette */}
+            <MosqueSkylineBackdrop className="absolute inset-x-0 bottom-0 z-0 w-full h-24 sm:h-36 lg:h-44 text-emerald-200 opacity-[0.07] sm:opacity-[0.11] lg:opacity-[0.13]" />
           </>
         )}
 
@@ -198,7 +225,7 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
                     const found = INDONESIA_CITIES.find((c) => c.id === e.target.value);
                     if (found) setSelectedCity(found);
                   }}
-                  className={`bg-black/30 hover:bg-black/40 text-white font-medium text-xs sm:text-sm rounded-xl px-3 py-1.5 border border-white/20 focus:outline-none cursor-pointer transition-colors ${
+                  className={`bg-black/30 hover:bg-black/40 text-white font-medium text-xs sm:text-sm rounded-xl px-3 py-1.5 min-h-[44px] border border-white/20 focus:outline-none cursor-pointer transition-colors ${
                     isRamadhan ? "focus:ring-2 focus:ring-amber-400" : "focus:ring-2 focus:ring-emerald-400"
                   }`}
                 >
@@ -283,7 +310,7 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
                     </span>
                   </div>
                   {activeTarget === "Imsak" ? (
-                    <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-400 text-amber-950 animate-pulse">
+                    <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-400 text-amber-950 motion-safe:animate-pulse">
                       Fokus Menuju Imsak
                     </span>
                   ) : (
@@ -304,7 +331,10 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
                     <span className="text-[10px] text-emerald-200 block uppercase tracking-wider">
                       Hitung Mundur
                     </span>
-                    <span className="text-base sm:text-lg font-mono font-bold text-amber-300 tabular-nums">
+                    <span
+                      suppressHydrationWarning
+                      className="text-base sm:text-lg font-mono font-bold text-amber-300 tabular-nums"
+                    >
                       {formatCountdown(remainingImsakSec)}
                     </span>
                   </div>
@@ -333,7 +363,7 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
                     </span>
                   </div>
                   {activeTarget === "Maghrib" ? (
-                    <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-400 text-amber-950 animate-pulse">
+                    <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-400 text-amber-950 motion-safe:animate-pulse">
                       Fokus Buka Puasa
                     </span>
                   ) : (
@@ -356,7 +386,10 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
                     <span className="text-[10px] text-emerald-200 block uppercase tracking-wider">
                       Hitung Mundur
                     </span>
-                    <span className="text-base sm:text-lg font-mono font-bold text-amber-300 tabular-nums">
+                    <span
+                      suppressHydrationWarning
+                      className="text-base sm:text-lg font-mono font-bold text-amber-300 tabular-nums"
+                    >
                       {formatCountdown(remainingMaghribSec)}
                     </span>
                   </div>
@@ -420,11 +453,15 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
                     </span>
                     <span
                       aria-hidden="true"
+                      suppressHydrationWarning
                       className="text-2xl sm:text-3xl font-mono font-black text-emerald-300 tabular-nums mt-0.5 block"
                     >
                       {formatCountdown(nextPrayer ? nextPrayer.remainingSeconds : 0)}
                     </span>
-                    <span className="text-[11px] text-emerald-200/90">
+                    <span
+                      suppressHydrationWarning
+                      className="text-[11px] text-emerald-200/90"
+                    >
                       (tersisa {nextPrayer ? nextPrayer.formattedRemaining : "..."})
                     </span>
                   </div>
@@ -438,7 +475,7 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
                         url: "https://www.islamcan.com/audio/adhan/azan1.mp3",
                       })
                     }
-                    className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md transition-all cursor-pointer min-h-[44px] min-w-[44px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+                    className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md transition-all duration-150 cursor-pointer min-h-[44px] min-w-[44px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
                     aria-label={`Dengarkan Kumandang Adzan ${nextPrayer?.name || "Sholat"}`}
                   >
                     <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
@@ -465,7 +502,10 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
                   <span className="text-lg sm:text-xl font-mono font-bold text-amber-300">
                     {nextPrayer ? nextPrayer.time : "--:--"}
                   </span>
-                  <span className="text-xs text-emerald-100">
+                  <span
+                    suppressHydrationWarning
+                    className="text-xs text-emerald-100"
+                  >
                     (tersisa {nextPrayer ? nextPrayer.formattedRemaining : "..."})
                   </span>
                 </div>
@@ -480,7 +520,7 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
                     url: "https://www.islamcan.com/audio/adhan/azan1.mp3",
                   })
                 }
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-amber-950 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md transition-all self-start sm:self-auto cursor-pointer min-h-[44px] min-w-[44px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+                className="inline-flex items-center gap-2 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-amber-950 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md transition-all duration-150 self-start sm:self-auto cursor-pointer min-h-[44px] min-w-[44px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
                 aria-label="Dengarkan Kumandang Adzan"
               >
                 <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
@@ -498,11 +538,11 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
               return (
                 <div
                   key={p.name}
-                  className={`flex flex-col items-center justify-center p-2.5 sm:p-3 rounded-2xl transition-all ${
+                  className={`flex flex-col items-center justify-center p-2.5 sm:p-3 rounded-2xl transition-all duration-200 ${
                     isNext
                       ? isRamadhan
-                        ? "bg-white text-emerald-950 shadow-lg scale-105 font-bold ring-2 ring-amber-400"
-                        : "bg-white text-emerald-950 shadow-lg scale-105 font-bold ring-2 ring-emerald-400"
+                        ? "bg-white text-emerald-950 shadow-lg scale-[1.02] font-bold ring-2 ring-amber-400"
+                        : "bg-white text-emerald-950 shadow-lg scale-[1.02] font-bold ring-2 ring-emerald-400"
                       : "bg-white/10 text-white hover:bg-white/15"
                   }`}
                 >
@@ -524,11 +564,14 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
       </div>
 
       {/* Quick Action Menu Grid (7 core tools) */}
-      <div className="flex flex-col gap-3">
+      <div className="flex flex-col gap-3 animate-home-enter animate-delay-70">
         <div className="flex items-center justify-between">
-          <h3 className="text-base font-bold tracking-tight text-foreground">
-            Menu Utama Ibadah
-          </h3>
+          <div className="flex items-center gap-2">
+            <QuickMenuHeaderAccent className="w-3.5 h-3.5 text-primary/80 shrink-0" />
+            <h3 className="text-base font-bold tracking-tight text-foreground">
+              Menu Utama Ibadah
+            </h3>
+          </div>
           <span className="text-xs text-muted-foreground">7 Fitur Lengkap</span>
         </div>
 
@@ -650,17 +693,18 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
             <Link
               key={item.href}
               href={item.href}
-              className="flex flex-col p-4 rounded-2xl border border-border bg-card hover:border-primary/40 hover:shadow-md transition-all group min-h-[44px]"
+              className="relative overflow-hidden flex flex-col p-4 rounded-2xl border border-border bg-card transition-all duration-200 motion-safe:hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60 group min-h-[44px]"
             >
+              <QuickMenuCornerAccent className="absolute -right-2 -bottom-2 z-0 w-14 h-14 text-primary opacity-[0.04] group-hover:opacity-[0.10] dark:opacity-[0.06] dark:group-hover:opacity-[0.13] transition-opacity duration-200" />
               <div
-                className={`w-11 h-11 rounded-xl flex items-center justify-center mb-3 transition-transform group-hover:scale-110 ${item.color}`}
+                className={`relative z-10 w-11 h-11 rounded-xl flex items-center justify-center mb-3 transition-transform duration-200 motion-safe:group-hover:scale-105 ${item.color}`}
               >
                 {item.icon}
               </div>
-              <span className="font-semibold text-sm text-foreground group-hover:text-primary transition-colors">
+              <span className="relative z-10 font-semibold text-sm text-foreground group-hover:text-primary transition-colors">
                 {item.title}
               </span>
-              <span className="text-[11px] text-muted-foreground mt-0.5">
+              <span className="relative z-10 text-[11px] text-muted-foreground mt-0.5">
                 {item.desc}
               </span>
             </Link>
@@ -670,7 +714,7 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
 
       {/* SPECIAL RAMADHAN SUITE SECTION (Rendered ONLY when isRamadhan is true) */}
       {isRamadhan && (
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 animate-home-enter animate-delay-140">
           {/* Ramadhan Interactive Du'a Suite Card */}
           <RamadhanDuaSuite onPlayAudio={setPlayingAudio} />
 
@@ -680,118 +724,138 @@ export function HomeHeroContent({ forcedQuery }: { forcedQuery: string | null })
       )}
 
       {/* DUAL SECTION: DAILY VERSE & 5 DAILY PRAYER TRACKER (Direct Flow in Regular Mode) */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div
+        className={`grid grid-cols-1 lg:grid-cols-2 gap-6 animate-home-enter ${
+          isRamadhan ? "animate-delay-200" : "animate-delay-140"
+        }`}
+      >
         {/* Ayat Hari Ini (Daily Verse) */}
-        <div className="flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm">
-          <div className="flex items-center justify-between pb-3 border-b border-border">
-            <div className="flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-emerald-500" />
-              <h3 className="text-sm font-bold text-foreground">Ayat Hari Ini</h3>
+        <div className="relative overflow-hidden flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm">
+          {/* Manuscript corner filigree accents */}
+          <VerseOrnamentIllustration className="absolute -right-3 -top-3 z-0 w-24 h-24 sm:w-28 sm:h-28 text-emerald-700 opacity-[0.06] dark:text-emerald-300 dark:opacity-[0.09]" />
+          <VerseOrnamentIllustration className="hidden sm:block absolute -left-3 -bottom-3 z-0 w-16 h-16 rotate-180 text-emerald-700 opacity-[0.04] dark:text-emerald-300 dark:opacity-[0.06]" />
+
+          <div className="relative z-10 flex flex-col flex-1">
+            <div className="flex items-center justify-between pb-3 border-b border-border">
+              <div className="flex items-center gap-2">
+                <span className="h-2 w-2 rounded-full bg-emerald-500" />
+                <h3 className="text-sm font-bold text-foreground">Ayat Hari Ini</h3>
+              </div>
+              <Link
+                href="/quran"
+                className="text-xs font-semibold text-primary hover:underline min-h-[44px] inline-flex items-center"
+              >
+                Buka Al-Qur&apos;an &rarr;
+              </Link>
             </div>
-            <Link
-              href="/quran"
-              className="text-xs font-semibold text-primary hover:underline min-h-[44px] inline-flex items-center"
-            >
-              Buka Al-Qur&apos;an &rarr;
-            </Link>
-          </div>
 
-          <div className="mt-4 flex flex-col gap-3">
-            <span
-              className="text-right font-arabic text-2xl leading-loose text-foreground py-2"
-              dir="rtl"
-            >
-              أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ
-            </span>
-            <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400 italic">
-              &quot;Alaa bidzikrillaahi tathma-innul quluub&quot;
-            </p>
-            <p className="text-sm text-muted-foreground">
-              &quot;Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram.&quot; (QS. Ar-Ra&apos;d: 28)
-            </p>
-          </div>
+            <div className="mt-4 flex flex-col gap-3">
+              <span
+                className="text-right font-arabic text-2xl leading-loose text-foreground py-2"
+                dir="rtl"
+              >
+                أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ
+              </span>
+              <VerseDividerRule className="w-full h-3.5 my-0.5 text-emerald-600/30 dark:text-emerald-400/35" />
+              <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400 italic">
+                &quot;Alaa bidzikrillaahi tathma-innul quluub&quot;
+              </p>
+              <p className="text-sm text-muted-foreground">
+                &quot;Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram.&quot; (QS. Ar-Ra&apos;d: 28)
+              </p>
+            </div>
 
-          <div className="mt-5 pt-4 border-t border-border flex items-center justify-between">
-            <span className="text-xs text-muted-foreground">Surah Ar-Ra&apos;d, Ayat 28</span>
-            <button
-              type="button"
-              onClick={() =>
-                setPlayingAudio({
-                  title: "QS. Ar-Ra'd : 28",
-                  subtitle: "Syeikh Mishary Rashid Alafasy",
-                  url: "https://cdn.islamic.network/quran/audio/128/ar.alafasy/1735.mp3",
-                })
-              }
-              className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-2 rounded-xl bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors cursor-pointer min-h-[44px]"
-            >
-              <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M8 5v14l11-7z" />
-              </svg>
-              Dengarkan Ayat
-            </button>
+            <div className="mt-5 pt-4 border-t border-border flex items-center justify-between">
+              <span className="text-xs text-muted-foreground">Surah Ar-Ra&apos;d, Ayat 28</span>
+              <button
+                type="button"
+                onClick={() =>
+                  setPlayingAudio({
+                    title: "QS. Ar-Ra'd : 28",
+                    subtitle: "Syeikh Mishary Rashid Alafasy",
+                    url: "https://cdn.islamic.network/quran/audio/128/ar.alafasy/1735.mp3",
+                  })
+                }
+                className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-2 rounded-xl bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-all duration-150 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary cursor-pointer min-h-[44px]"
+              >
+                <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                Dengarkan Ayat
+              </button>
+            </div>
           </div>
         </div>
 
         {/* Pelacak Sholat 5 Waktu Harian */}
-        <div className="flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm">
-          <div className="flex items-center justify-between pb-3 border-b border-border">
-            <div className="flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-amber-500" />
-              <h3 className="text-sm font-bold text-foreground">
-                Pelacak Sholat Fardhu Hari Ini
-              </h3>
+        <div className="relative overflow-hidden flex flex-col p-6 rounded-3xl border border-border bg-card shadow-sm">
+          <div className="relative z-10 flex flex-col flex-1">
+            <div className="flex items-center justify-between pb-3 border-b border-border">
+              <div className="flex items-center gap-2">
+                <span className="h-2 w-2 rounded-full bg-amber-500" />
+                <h3 className="text-sm font-bold text-foreground">
+                  Pelacak Sholat Fardhu Hari Ini
+                </h3>
+              </div>
+              <span className="text-xs text-muted-foreground font-mono">
+                {completedPrayersCount}/5 Selesai
+              </span>
             </div>
-            <span className="text-xs text-muted-foreground font-mono">
-              {Object.values(todayPrayerCheck).filter(Boolean).length}/5 Selesai
-            </span>
-          </div>
 
-          <p className="text-xs text-muted-foreground mt-3">
-            Tandai sholat yang telah Anda kerjakan hari ini untuk menjaga kedisiplinan ibadah fardhu.
-          </p>
+            <p className="text-xs text-muted-foreground mt-3">
+              Tandai sholat yang telah Anda kerjakan hari ini untuk menjaga kedisiplinan ibadah fardhu.
+            </p>
 
-          <div className="grid grid-cols-5 gap-2 mt-4">
-            {["Subuh", "Dzuhur", "Ashar", "Maghrib", "Isya"].map((pName) => {
-              const isChecked = todayPrayerCheck[pName];
-              return (
-                <button
-                  key={pName}
-                  type="button"
-                  role="checkbox"
-                  aria-checked={isChecked}
-                  aria-label={`Tandai Sholat ${pName}`}
-                  onClick={() => togglePrayerCheck(pName)}
-                  className={`flex flex-col items-center justify-center p-3 rounded-2xl border transition-all cursor-pointer min-h-[44px] min-w-[44px] ${
-                    isChecked
-                      ? "border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-200"
-                      : "border-border bg-muted/40 text-muted-foreground hover:border-emerald-300"
-                  }`}
-                >
-                  <div
-                    className={`w-6 h-6 rounded-full flex items-center justify-center mb-1 text-xs transition-colors ${
+            {/* Celestial daylight prayer progress arc (0/5..5/5) */}
+            <PrayerProgressArc
+              completedCount={completedPrayersCount}
+              completedPrayers={todayPrayerCheck}
+              className="w-full max-w-[260px] sm:max-w-[280px] h-16 sm:h-[72px] mx-auto mt-3"
+            />
+
+            <div className="grid grid-cols-5 gap-2 mt-4">
+              {["Subuh", "Dzuhur", "Ashar", "Maghrib", "Isya"].map((pName) => {
+                const isChecked = todayPrayerCheck[pName];
+                return (
+                  <button
+                    key={pName}
+                    type="button"
+                    role="checkbox"
+                    aria-checked={isChecked}
+                    aria-label={`Tandai Sholat ${pName}`}
+                    onClick={() => togglePrayerCheck(pName)}
+                    className={`flex flex-col items-center justify-center p-3 rounded-2xl border transition-all duration-200 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary cursor-pointer min-h-[44px] min-w-[44px] ${
                       isChecked
-                        ? "bg-emerald-500 text-white"
-                        : "border border-muted-foreground/40 text-transparent"
+                        ? "border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-200"
+                        : "border-border bg-muted/40 text-muted-foreground hover:border-emerald-300"
                     }`}
                   >
-                    ✓
-                  </div>
-                  <span className="text-xs font-semibold">{pName}</span>
-                </button>
-              );
-            })}
-          </div>
+                    <div
+                      className={`w-6 h-6 rounded-full flex items-center justify-center mb-1 text-xs transition-colors ${
+                        isChecked
+                          ? "bg-emerald-500 text-white animate-check-pop"
+                          : "border border-muted-foreground/40 text-transparent"
+                      }`}
+                    >
+                      ✓
+                    </div>
+                    <span className="text-xs font-semibold">{pName}</span>
+                  </button>
+                );
+              })}
+            </div>
 
-          <div className="mt-5 pt-3 border-t border-border flex items-center justify-between">
-            <span className="text-[11px] text-muted-foreground">
-              Tersimpan otomatis di peramban Anda
-            </span>
-            <Link
-              href="/jadwal-sholat"
-              className="text-xs font-semibold text-primary hover:underline min-h-[44px] inline-flex items-center"
-            >
-              Lihat Selengkapnya &rarr;
-            </Link>
+            <div className="mt-5 pt-3 border-t border-border flex items-center justify-between">
+              <span className="text-[11px] text-muted-foreground">
+                Tersimpan otomatis di peramban Anda
+              </span>
+              <Link
+                href="/jadwal-sholat"
+                className="text-xs font-semibold text-primary hover:underline min-h-[44px] inline-flex items-center"
+              >
+                Lihat Selengkapnya &rarr;
+              </Link>
+            </div>
           </div>
         </div>
       </div>
